@@ -1,4 +1,4 @@
-This page is User hope Make a note. 
+This page is User hope Make a note.  
 ここでは、ユーザーの期待についてのメモを残していきます。 
 
 There are few options is There is nothing System. 
