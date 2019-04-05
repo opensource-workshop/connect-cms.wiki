@@ -1,4 +1,4 @@
-入力画面（input type=file）  
+入力画面（input type=file）  ↓  
 ↓  
 ↓  ・ファイル名（日本語もあり）  
 ↓  
@@ -10,7 +10,8 @@
 確認画面  
 ↓  
 ↓  ・hidden（tmp/テンポラリ・ファイル名）  
-↓  ・hidden  
+↓  ・< img src="tmp/テンポラリ・ファイル名" >  
+↓  ・< a href="file" >ファイル名< /a > tmp/テンポラリ・ファイル名  
 ↓  
 完了画面  
 ↓  
