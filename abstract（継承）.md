@@ -4,4 +4,12 @@
   * User/UserPluginBase.php
     * User/Contents/ContentsPlugin.php  
 
-* UserPluginの共通処理
+* UserPluginの共通処理  
+コンストラクタでpageオブジェクトとframeオブジェクトを生成
+
+* UserPluginのview関数
+以下を渡す  
+$page：ページオブジェクト  
+$frame：フレームオブジェクト  
+$page_id  
+$frame_id  
