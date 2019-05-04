@@ -7,8 +7,8 @@
 * UserPluginの共通処理  
 コンストラクタでpageオブジェクトとframeオブジェクトを生成
 
-* UserPluginのview関数
-以下を渡す  
+* UserPluginのview関数  
+以下を自動的にテンプレートに渡す  
 $page：ページオブジェクト  
 $frame：フレームオブジェクト  
 $page_id  
