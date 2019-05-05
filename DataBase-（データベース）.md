@@ -15,5 +15,7 @@
 
 #### データ抽出SQL  
 * フレームに配置されていないコンテンツ・プラグイン  
-
-`SELECT * FROM contents`
+~~~
+SELECT * FROM contents
+WHERE NOT EXISTS (SELECT * FROM frames WHEFE contents.bucket_id = frames.bucket_id )
+~~~
