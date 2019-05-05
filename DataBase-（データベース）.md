@@ -16,6 +16,11 @@
 #### データ抽出SQL  
 * フレームに配置されていないコンテンツ・プラグイン  
 ~~~
-SELECT * FROM contents
-WHERE NOT EXISTS (SELECT * FROM frames WHEFE contents.bucket_id = frames.bucket_id )
+SELECT contents.* FROM contents
+WHERE NOT EXISTS (SELECT frames.bucket_id FROM frames WHERE contents.bucket_id = frames.bucket_id )
+~~~
+* 紐づいていないコンテンツ・プラグインのbucketsデータ  
+~~~
+SELECT buckets.* FROM buckets 
+WHERE buckets.plugin_name = 'contents' AND NOT EXISTS (SELECT * FROM contents WHERE contents.bucket_id = buckets.id )
 ~~~
