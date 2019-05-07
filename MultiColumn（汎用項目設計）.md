@@ -1,8 +1,12 @@
 Multi culumn plugin's structure design.  
-Use session and form request.  
+（汎用的に項目を作成できるプラグインの項目設計）  
   
-* Base array.  
+Use session and form request.  
+（セッション及び画面項目で使用します）  
+  
+* Base array.（基本の配列）  
 plugin_name[frame_id][forms_id][row_no]  
+（プラグイン名からフレームID、フォームID、行番号）  
   
 * Row detail  
 ['columns_id']  DB Column-table Key (before database record is 0)  
