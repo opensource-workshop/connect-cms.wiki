@@ -5,9 +5,11 @@ Use session and form request.
 plugin_name[frame_id][forms_id][row_no]  
   
 * Row detail  
-['column_type']  型  
-['column_name']  項目名  
-['frame_col']    幅  
+['columns_id']  DB Column-table Key (before database record is 0)  
+['column_type']  group, text, textarea, radio, ....  
+['column_name']  Input Name  
+['required']  1:Required, 0:Null OK  
+['delete_flag']  1:Before saving delete column  
 
 * Overall example(plugin is forms)  
 forms[frame_id][forms_id][row_no]['column_type']  
