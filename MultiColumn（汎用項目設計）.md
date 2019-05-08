@@ -13,7 +13,7 @@ plugin_name[frame_id][forms_id][row_no]
 ['column_type'] --- group, text, textarea, radio, ....（入力形式の種類）  
 ['column_name'] --- Input Name（項目名）  
 ['required'] --- 1:Required, 0:Null OK（必須）  
-['delete_flag'] --- 1:Before saving delete column（1の場合は画面上削除されていてDB削除はまだのもの）  
+['delete_flag'] --- 1:Before saving delete column（1:画面上削除でDB削除はまだのもの）  
 ['frame_col'] --- Group Column is column count.（まとめ行の場合のまとめカラム数）  
 
 * Overall example(plugin is forms)  
