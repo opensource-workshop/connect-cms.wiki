@@ -15,7 +15,8 @@ plugin_name[frame_id][forms_id][row_no]
 ['required'] --- 1:Required, 0:Null OK（必須）  
 ['delete_flag'] --- 1:Before saving delete column（1:画面上削除でDB削除はまだのもの）  
 ['frame_col'] --- Group Column is column count.（まとめ行の場合のまとめカラム数）  
-['select']['']   
+['select']['no']['value']  
+['select']['no']['caption']  
 
 * Overall example(plugin is forms)  
 forms[frame_id][forms_id][row_no]['columns_id']  
