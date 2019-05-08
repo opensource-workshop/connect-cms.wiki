@@ -9,12 +9,12 @@ plugin_name[frame_id][forms_id][row_no]
 （プラグイン名からフレームID、フォームID、行番号）  
   
 * Row detail  
-['columns_id']  DB Column-table Key (before database record is 0)  
-['column_type']  group, text, textarea, radio, ....  
-['column_name']  Input Name  
-['required']  1:Required, 0:Null OK  
-['delete_flag']  1:Before saving delete column  
-['frame_col']  Group Column is column count.  
+['columns_id'] --- DB Column-table Key (before database record is 0)  
+['column_type'] --- group, text, textarea, radio, ....  
+['column_name'] --- Input Name  
+['required'] --- 1:Required, 0:Null OK  
+['delete_flag'] --- 1:Before saving delete column  
+['frame_col'] --- Group Column is column count.  
 
 * Overall example(plugin is forms)  
 forms[frame_id][forms_id][row_no]['columns_id']  
