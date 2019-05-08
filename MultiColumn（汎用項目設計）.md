@@ -17,6 +17,7 @@ plugin_name[frame_id][forms_id][row_no]
 ['frame_col'] --- Group Column is column count.（まとめ行の場合のまとめカラム数）  
 ['select']['no']['value']  
 ['select']['no']['caption']  
+['select']['no']['default']  
 
 * Overall example(plugin is forms)  
 forms[frame_id][forms_id][row_no]['columns_id']  
