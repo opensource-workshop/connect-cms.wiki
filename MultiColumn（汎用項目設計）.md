@@ -14,8 +14,11 @@ plugin_name[frame_id][forms_id][row_no]
 ['column_name']  Input Name  
 ['required']  1:Required, 0:Null OK  
 ['delete_flag']  1:Before saving delete column  
+['frame_col']  Group Column is column count.  
 
 * Overall example(plugin is forms)  
+forms[frame_id][forms_id][row_no]['columns_id']  
 forms[frame_id][forms_id][row_no]['column_type']  
 forms[frame_id][forms_id][row_no]['column_name']  
-forms[frame_id][forms_id][row_no]['frame_col']  
+forms[frame_id][forms_id][row_no]['required']  
+forms[frame_id][forms_id][row_no]['delete_flag']  
