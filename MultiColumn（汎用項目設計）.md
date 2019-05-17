@@ -5,7 +5,7 @@ Use session and form request.
 （セッション及び画面項目で使用します）  
   
 * Base array.（基本の配列）  
-plugin_name[frame_id][forms_id][row_no]  
+plugin_name[frame_id][row_no]  
 （プラグイン名からフレームID、フォームID、行番号）  
   
 * Row detail  
