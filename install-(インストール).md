@@ -4,17 +4,22 @@
     * mod_rewriteモジュール必要
   * git必要
 * インストール作業
-  * DB作成
-  * connect-cmsをgit clone
-  * apache設定
-  * composer インストール(ライブラリのダウンロード)
+  * [DB/ユーザ作成](#DB/ユーザ作成)
+  * [connect-cmsをgit clone](#connect-cmsをgit clone)
+  * [apache設定](#apache設定)
+  * [composer インストール(ライブラリのダウンロード)](#composer インストール(ライブラリのダウンロード))
   * laravel作業
-    * .envファイル作成
-    * アプリケーションキーの初期化(``# php artisan key:generate``)
-    * DBマイグレーション(``# php artisan migrate``)
-  * DBデータインポート（2019-08-08_iep_cc.sql）
+    * [.envファイル作成](#.envファイル作成)
+    * [アプリケーションキーの初期化(``# php artisan key:generate``)](#アプリケーションキーの初期化)
+    * [DBマイグレーション(``# php artisan migrate``)](#DBマイグレーション)
+  * [DBデータインポート](#DBデータインポート)
+  * [サイト表示確認](#サイト表示確認)
 
 # インストール作業
+
+## DB/ユーザ作成
+
+// あらかじめDBと接続ユーザを作っておく
 
 ## git clone
 
@@ -57,8 +62,8 @@ DocumentRoot /var/www/html/connect-cms/public
 Syntax OK
 # apachectl graceful
 ```
-
-## .envファイル作成
+## laravel作業
+### .envファイル作成
 
 ```
 cd /srv/public_html/iep-cc.opensource-workshop.jp/
@@ -80,13 +85,13 @@ DB_USERNAME=homestead     ← 同上
 DB_PASSWORD=secret        ← 同上
 ```
 
-## アプリケーションキーの初期化
+### アプリケーションキーの初期化
 
 ```
 # php artisan key:generate
 ```
 
-## DBマイグレーション
+### DBマイグレーション
 
 ```
 # php artisan migrate
