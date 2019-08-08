@@ -4,15 +4,15 @@
     * mod_rewriteモジュール必要
   * git必要
 * インストール作業
-  * [DB/ユーザ作成](#DB/ユーザ作成)
-  * [connect-cmsをgit clone](#connect-cmsをgit clone)
+  * [DB/ユーザ作成](#dbユーザ作成)
+  * [connect-cmsをgit clone](#git-clone)
+  * [composer インストール(ライブラリのダウンロード)](#composer-インストールライブラリのダウンロード)
   * [apache設定](#apache設定)
-  * [composer インストール(ライブラリのダウンロード)](#composer インストール(ライブラリのダウンロード))
   * laravel作業
-    * [.envファイル作成](#.envファイル作成)
+    * [.envファイル作成](#envファイル作成)
     * [アプリケーションキーの初期化(``# php artisan key:generate``)](#アプリケーションキーの初期化)
-    * [DBマイグレーション(``# php artisan migrate``)](#DBマイグレーション)
-  * [DBデータインポート](#DBデータインポート)
+    * [DBマイグレーション(``# php artisan migrate``)](#dbマイグレーション)
+  * [DBデータインポート](#dbデータインポート)
   * [サイト表示確認](#サイト表示確認)
 
 # インストール作業
@@ -55,7 +55,7 @@ DocumentRoot /var/www/html/connect-cms/public
 <Directory "/srv/public_html/iep-cc.opensource-workshop.jp/public">
 ```
 
-## apache再起動
+#### apache再起動
 
 ```
 # apachectl configtest
