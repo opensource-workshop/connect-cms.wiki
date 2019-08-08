@@ -1,8 +1,9 @@
 * 環境
-  * php7.2以上必要
-  * apache必要
-    * mod_rewriteモジュール必要
-  * git必要
+  * php7.2以上
+  * apache
+    * mod_rewriteモジュール
+  * git
+  * mysql
 * インストール作業
   * [DB/ユーザ作成](#dbユーザ作成)
   * [connect-cmsをgit clone](#git-clone)
