@@ -1,4 +1,4 @@
-Upload file directory policy  
+### Upload file directory policy  
 （アップロードファイル・ディレクトリの方針）  
 
 **Request**  
