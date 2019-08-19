@@ -11,4 +11,5 @@
 （条件付きデータクリーニング（管理機能））  
 ### Poicy（方針） 
 * History table for each function (WYSIWYG only)  
-機能ごとに履歴テーブル（WYSIWYGのみ）  
+（機能ごとに履歴テーブル（WYSIWYGのみ））  
+
