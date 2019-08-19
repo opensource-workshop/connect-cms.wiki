@@ -1,5 +1,4 @@
-### Upload file directory policy  
-（アップロードファイル・ディレクトリの方針）  
+### Upload file directory policy（アップロードファイル・ディレクトリの方針）  
 
 **Request**  
 **（要求）**
@@ -14,5 +13,5 @@
 （1ディレクトリ1000ファイルまで）  
 * Directory name starts with a number 1  
 （ディレクトリ名は数字で1から始まる）  
-* Directory 1 is file 1 to 1000  
+* ex. Directory 1 is file 1 to 1000  
 （ディレクトリ1はファイル1から1000まで）  
