@@ -1,5 +1,5 @@
 * [[home]]
 * [[install-(インストール)]]
 * File
-  * [[Upload-file-directory]]
+  * [[Upload-File-Directory]]
   * [[File-Upload（ファイルアップロード）]]
