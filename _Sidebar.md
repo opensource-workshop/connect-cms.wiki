@@ -2,4 +2,4 @@
 * [[install-(インストール)]]
 * File
   * [[Upload-File-Directory]]
-  * [[File-Upload（ファイルアップロード）]]
+  * [[File-Upload-with-confirm（確認画面付きファイルアップロード）]]
