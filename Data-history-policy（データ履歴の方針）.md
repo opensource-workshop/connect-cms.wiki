@@ -10,6 +10,6 @@
 * Conditional data cleaning (management function)  
 （条件付きデータクリーニング（管理機能））  
 ### Poicy（方針） 
-* History table for each function (WYSIWYG only)  
-（機能ごとに履歴テーブル（WYSIWYGのみ））  
+* Managed with Active flag (WYSIWYG only)  
+（Activeフラグで管理（WYSIWYGのみ））  
 
