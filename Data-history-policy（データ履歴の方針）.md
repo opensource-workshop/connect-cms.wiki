@@ -9,3 +9,6 @@
 （過去のデータを再利用（削除せずに履歴を追加））  
 * Conditional data cleaning (management function)  
 （条件付きデータクリーニング（管理機能））  
+### Poicy（方針） 
+* History table for each function (WYSIWYG only)  
+機能ごとに履歴テーブル（WYSIWYGのみ）  
