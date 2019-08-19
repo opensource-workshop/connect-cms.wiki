@@ -15,4 +15,4 @@ Poicy
 * Directory name starts with a number 1  
 （ディレクトリ名は数字で1から始まる）  
 * Directory 1 is file 1 to 1000  
-ディレクトリ1はファイル1から1000まで  
+（ディレクトリ1はファイル1から1000まで）  
