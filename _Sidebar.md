@@ -1,3 +1,3 @@
 * [[home]]
 * File
-  * [[Confirm pages File]]
+  * [[File-Upload（ファイルアップロード）]]
