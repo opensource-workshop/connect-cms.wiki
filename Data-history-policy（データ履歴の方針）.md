@@ -12,4 +12,11 @@
 ### Poicy（方針） 
 * Managed with Active flag (WYSIWYG only)  
 （Activeフラグで管理（WYSIWYGのみ））  
-
+### Implementation（実装）
+* Has an active flag  
+（アクティブフラグを持つ）
+* フラグ内容  
+1:Active（表示）,  
+2:Temporary（一時保存）,  
+3:Approval pending（承認待ち）,  
+0:History（履歴）
