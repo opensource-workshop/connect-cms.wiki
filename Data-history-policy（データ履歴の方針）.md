@@ -16,7 +16,7 @@
 * Has an active flag  
 （アクティブフラグを持つ）
 * Flag contents（フラグ内容  ）  
-0:Active（表示）,  
-1:Temporary（一時保存）,  
-2:Approval pending（承認待ち）,  
+0:Active（表示）  
+1:Temporary（一時保存）  
+2:Approval pending（承認待ち）  
 9:History（履歴）
