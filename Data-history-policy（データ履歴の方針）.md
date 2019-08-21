@@ -15,7 +15,7 @@
 ### Implementation（実装）
 * Has an active flag  
 （アクティブフラグを持つ）
-* フラグ内容  
+* Flag contents（フラグ内容  ）  
 1:Active（表示）,  
 2:Temporary（一時保存）,  
 3:Approval pending（承認待ち）,  
