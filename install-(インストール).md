@@ -99,11 +99,10 @@ DB_PASSWORD=secret        ← 同上
 ```
 
 ## DBデータインポート
-
-// 初期データがまだ用意できてない。準備中
+初期データ用のseeder作成済み
+~~// 初期データがまだ用意できてない。準備中~~
 ```
-- mysql -u dbuser -p --default-character-set=utf8 database < connect-cms-dump.sql
-seederを作成したので、割愛
+~~mysql -u dbuser -p --default-character-set=utf8 database < connect-cms-dump.sql~~
 ```
 
 ## サイト表示確認
