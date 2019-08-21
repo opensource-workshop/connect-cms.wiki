@@ -13,8 +13,8 @@
 * Managed with Active flag (WYSIWYG only)  
 （Activeフラグで管理（WYSIWYGのみ））  
 ### Implementation（実装）
-* Has an active flag  
-（アクティブフラグを持つ）
+* Has an Status flag  
+（状態フラグを持つ）
 * Flag contents（フラグ内容  ）  
 0:Active（表示）  
 1:Temporary（一時保存）  
