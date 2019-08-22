@@ -20,4 +20,8 @@ Register is Site default Theme.（登録すると、サイトの基本設定と�
 * Page setting（ページ設定）  
 Page manager > Theme（ページ管理 ＞ テーマ）  
 Settings are reflected in the lower hierarchy of this page.  
-（設定は、このページの下の階層に反映されます。）
+（設定は、このページの下の階層に反映されます。）  
+
+### Development（開発中）  
+* Theme input please directory name text.Goal is selectable.  
+（現在は、テーマにディレクトリ名を入力してください。目標は選択可能方式です。）
