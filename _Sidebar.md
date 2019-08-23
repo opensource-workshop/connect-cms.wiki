@@ -3,7 +3,7 @@
 * Data
   * [[Data history policy（データ履歴の方針）]]  
 * File Upload
-  * [[Upload File Directory]]
+  * [[Upload Directory（ディレクトリ）]]
   * [[File Upload with confirm（確認画面付きファイルアップロード）]]
 * Theme
   * [[Theme（テーマ）]]
