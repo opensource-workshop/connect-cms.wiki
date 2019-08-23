@@ -2,7 +2,7 @@
 * [[install (インストール)]]
 * Data
   * [[Data history policy（データ履歴の方針）]]  
-* File
+* File Upload
   * [[Upload File Directory]]
   * [[File Upload with confirm（確認画面付きファイルアップロード）]]
 * Theme
