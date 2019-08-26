@@ -52,8 +52,8 @@ vi /etc/httpd/conf/httpd.conf
 #DocumentRoot /var/www/html
 DocumentRoot /var/www/html/connect-cms/public
 
-#<Directory "/srv/public_html/iep-cc.opensource-workshop.jp">
-<Directory "/srv/public_html/iep-cc.opensource-workshop.jp/public">
+#<Directory "/var/www/html">
+<Directory "/var/www/html/public">
 ```
 
 #### apache再起動
@@ -67,7 +67,7 @@ Syntax OK
 ### .envファイル作成
 
 ```
-cd /srv/public_html/iep-cc.opensource-workshop.jp/
+cd /var/www/html/
 cp .env.example .env
 vi .env
 
