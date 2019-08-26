@@ -53,7 +53,7 @@ vi /etc/httpd/conf/httpd.conf
 DocumentRoot /var/www/html/connect-cms/public
 
 #<Directory "/var/www/html">
-<Directory "/var/www/html/public">
+<Directory "/var/www/html/connect-cms/public">
 ```
 
 #### apache再起動
@@ -67,7 +67,7 @@ Syntax OK
 ### .envファイル作成
 
 ```
-cd /var/www/html/
+cd /var/www/html/connect-cms/
 cp .env.example .env
 vi .env
 
