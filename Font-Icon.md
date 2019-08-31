@@ -5,7 +5,7 @@
 [https://fontawesome.com/icons/check?style=solid](https://fontawesome.com/icons/check?style=solid)  
 ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
-* Cancel（キャンセル）
+* Cancel（キャンセル）  
 `<button type="button" class="btn btn-secondary"><i class="fas fa-times"></i> キャンセル</button>`  
 [https://fontawesome.com/icons/times?style=solid](https://fontawesome.com/icons/times?style=solid)  
 
