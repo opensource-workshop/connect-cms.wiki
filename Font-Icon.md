@@ -1,8 +1,8 @@
 ### Font icon used（使用するフォントアイコン）  
 
 * Commit changes（変更の確定）  
-`<button type="submit" class="btn btn-primary"><i class="fas fa-check"></i> 変更確定</button>`
-[https://fontawesome.com/icons/check?style=solid](https://fontawesome.com/icons/check?style=solid)
+`<button type="submit" class="btn btn-primary"><i class="fas fa-check"></i> 変更確定</button>`  
+[https://fontawesome.com/icons/check?style=solid](https://fontawesome.com/icons/check?style=solid)  
 ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 * Temporary save（一時保存）  
