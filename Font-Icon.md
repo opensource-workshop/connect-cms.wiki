@@ -13,6 +13,6 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 `<button type="button" class="btn btn-info"><i class="far fa-save"></i> 一時保存</button>`  
 [https://fontawesome.com/icons/save?style=regular](https://fontawesome.com/icons/save?style=regular)  
 
-* Delete confirm（削除確認）
+* Delete confirm（削除確認）  
 `<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
 [https://fontawesome.com/icons/trash-alt?style=solid](https://fontawesome.com/icons/trash-alt?style=solid)
