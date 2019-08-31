@@ -1,1 +1,2 @@
-Font icon used
+Font icon used  
+（使用するフォントアイコン）
