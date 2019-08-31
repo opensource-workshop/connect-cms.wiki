@@ -15,4 +15,8 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 * Delete confirm（削除確認）  
 `<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
-[https://fontawesome.com/icons/trash-alt?style=solid](https://fontawesome.com/icons/trash-alt?style=solid)
+[https://fontawesome.com/icons/trash-alt?style=solid](https://fontawesome.com/icons/trash-alt?style=solid)  
+
+* Edit（編集）  
+`<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
+[https://fontawesome.com/icons/edit?style=regular](https://fontawesome.com/icons/edit?style=regular)  
