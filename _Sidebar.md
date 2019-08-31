@@ -5,5 +5,6 @@
 * File Upload
   * [[Upload Directory（ディレクトリ）]]
   * [[File Upload with confirm（確認画面付きファイルアップロード）]]
-* Theme
+* Design
   * [[Theme（テーマ）]]
+  * [[Font-Icon]]
