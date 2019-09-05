@@ -1,5 +1,5 @@
 * [[home]]
-* [[install (インストール)]]
+* [[Install (インストール)]]
 * Data
   * [[Data history policy（データ履歴の方針）]]  
 * File Upload
