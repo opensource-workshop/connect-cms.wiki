@@ -1,28 +1,29 @@
-* 環境
-  * php7.2以上
+* Environment(環境)
+  * php7.2 or higher
     * connect-cms
         * Laravel 5.5
   * apache
-    * mod_rewriteモジュール
+    * use mod_rewrite
   * git
   * mysql
-* インストール作業
-  * [DB/ユーザ作成](#dbユーザ作成)
-  * [connect-cmsをgit clone](#git-clone)
-  * [composer インストール(ライブラリのダウンロード)](#composer-インストールライブラリのダウンロード)
-  * [apache設定](#apache設定)
-  * Laravel作業
-    * [.envファイル作成](#envファイル作成)
-    * [アプリケーションキーの初期化(``# php artisan key:generate``)](#アプリケーションキーの初期化)
-    * [DBマイグレーション(``# php artisan migrate``)](#dbマイグレーション)
-  * [DBデータインポート](#dbデータインポート)
-  * [サイト表示確認](#サイト表示確認)
+* Installation(インストール作業)
+  * [DB/user creation(DB/ユーザ作成)](#db/user-creation-db/ユーザ作成)
+  * [git clone](#git-clone)
+  * [Download the library using composer(composerで利用ライブラリのダウンロード)](#download-the-library-using-composer-composerで利用ライブラリのダウンロード)
+  * [apache settings(apache設定)](#apache-settings-apache設定)
+  * Laravel
+    * [Create .env file(.envファイル作成)](#create-.env-file-.envファイル作成)
+    * [Application key initialization(アプリケーションキーの初期化)](#application-key-initialization-アプリケーションキーの初期化)
+    * [DB migration(DBマイグレーション)](#db-migration-dbマイグレーション)
+  * [DB data import(DBデータインポート)](#db-data-import-dbデータインポート)
+  * [Check site display(サイト表示確認)](#check-site-display-サイト表示確認)
 
-# インストール作業
+# Installation(インストール作業)
 
-## DB/ユーザ作成
+## DB/user creation(DB/ユーザ作成)
 
-// あらかじめDBと接続ユーザを作っておく
+// Create DB and connected user in advance
+// (あらかじめDBと接続ユーザを作っておく)
 
 ## git clone
 
@@ -31,7 +32,7 @@ cd /var/www/html
 git clone https://github.com/opensource-workshop/connect-cms.git
 ```
 
-## composer インストール(ライブラリのダウンロード)
+## Download the library using composer(composerで利用ライブラリのダウンロード)
 
 ```
 cd /var/www/html/connect-cms/
@@ -44,9 +45,10 @@ php -r "unlink('composer-setup.php');"
 php composer.phar install
 ```
 
-## apache設定
+## apache settings(apache設定)
 
-// laravelのデフォルトルートはpublic配下に変更
+// laravel default route changed to public
+// (laravelのデフォルトルートはpublic配下に変更)
 
 ```
 vi /etc/httpd/conf/httpd.conf
@@ -58,15 +60,15 @@ DocumentRoot /var/www/html/connect-cms/public
 <Directory "/var/www/html/connect-cms/public">
 ```
 
-#### apache再起動
+#### apache restart(apache再起動)
 
 ```
 # apachectl configtest
 Syntax OK
 # apachectl graceful
 ```
-## laravel作業
-### .envファイル作成
+## Laravel
+### Create .env file(.envファイル作成)
 
 ```
 cd /var/www/html/connect-cms/
@@ -75,38 +77,37 @@ vi .env
 
 APP_NAME=Laravel
 APP_ENV=local
-APP_KEY=               ←適当な文字列を入力
+APP_KEY=               ←Enter an appropriate string(適当な文字列を入力)
 APP_DEBUG=true
 APP_LOG_LEVEL=debug
 APP_URL=http://localhost    ← http://localhost:8000
 
 DB_CONNECTION=mysql
-DB_HOST=127.0.0.1      ← localhostに変更
+DB_HOST=127.0.0.1      ← Change to localhost(localhostに変更)
 DB_PORT=3306
-DB_DATABASE=homestead     ← 作成したDB、ユーザ、パスワードに変更
-DB_USERNAME=homestead     ← 同上
-DB_PASSWORD=secret        ← 同上
+DB_DATABASE=homestead     ← Change to created DB, user, password(作成したDB、ユーザ、パスワードに変更)
+DB_USERNAME=homestead     ← Same as above(同上)
+DB_PASSWORD=secret        ← Same as above(同上)
 ```
 
-### アプリケーションキーの初期化
+### Application key initialization(アプリケーションキーの初期化)
 
 ```
 # php artisan key:generate
 ```
 
-### DBマイグレーション
+### DB migration(DBマイグレーション)
 
 ```
 # php artisan migrate
 ```
 
-## DBデータインポート
-初期データ用のseeder作成済み
+## DB data import(DBデータインポート)
 
-~~// 初期データがまだ用意できてない。準備中~~
-~~mysql -u dbuser -p --default-character-set=utf8 database < connect-cms-dump.sql~~
+Created seeder for initial data
+(初期データ用のseeder作成済み)
 
-## サイト表示確認
+## Check site display(サイト表示確認)
 
 http://localhost:8000
 
