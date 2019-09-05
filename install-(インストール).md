@@ -7,16 +7,16 @@
   * git
   * mysql
 * Installation(インストール作業)
-  * [DB/user creation(DB/ユーザ作成)](#db/user-creation-db/ユーザ作成)
+  * [DB/user creation(DB/ユーザ作成)](#dbuser-creationdbユーザ作成)
   * [git clone](#git-clone)
-  * [Download the library using composer(composerで利用ライブラリのダウンロード)](#download-the-library-using-composer-composerで利用ライブラリのダウンロード)
-  * [apache settings(apache設定)](#apache-settings-apache設定)
+  * [Download the library using composer(composerで利用ライブラリのダウンロード)](#download-the-library-using-composercomposerで利用ライブラリのダウンロード)
+  * [apache settings(apache設定)](#apache-settingsapache設定)
   * Laravel
-    * [Create .env file(.envファイル作成)](#create-.env-file-.envファイル作成)
-    * [Application key initialization(アプリケーションキーの初期化)](#application-key-initialization-アプリケーションキーの初期化)
-    * [DB migration(DBマイグレーション)](#db-migration-dbマイグレーション)
-  * [DB data import(DBデータインポート)](#db-data-import-dbデータインポート)
-  * [Check site display(サイト表示確認)](#check-site-display-サイト表示確認)
+    * [Create .env file(.envファイル作成)](#create-.env-file.envファイル作成)
+    * [Application key initialization(アプリケーションキーの初期化)](#application-key-initializationアプリケーションキーの初期化)
+    * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
+  * [DB data import(DBデータインポート)](#db-data-importdbデータインポート)
+  * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
 
 # Installation(インストール作業)
 
