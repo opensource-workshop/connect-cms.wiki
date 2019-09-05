@@ -1,9 +1,9 @@
-* Environment(環境)
-  * php7.2 or higher(php7.2以上)
+* Requirements(必要条件)
+  * PHP7.2 or later(PHP7.2以上)
     * connect-cms
         * Laravel 5.5
   * apache
-    * use mod_rewrite
+    * mod_rewrite
   * git
   * mysql
 * Installation(インストール作業)
