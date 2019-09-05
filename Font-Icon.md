@@ -20,3 +20,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * Edit（編集）  
 `<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
 [https://fontawesome.com/icons/edit?style=regular](https://fontawesome.com/icons/edit?style=regular)  
+
+* Send（登録）  
+`<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
+[https://fontawesome.com/icons/facebook-messenger?style=brands](https://fontawesome.com/icons/facebook-messenger?style=brands)
