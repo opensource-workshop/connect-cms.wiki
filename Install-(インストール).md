@@ -1,5 +1,5 @@
 * Environment(環境)
-  * php7.2 or higher
+  * php7.2 or higher(php7.2以上)
     * connect-cms
         * Laravel 5.5
   * apache
