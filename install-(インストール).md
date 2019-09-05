@@ -12,7 +12,7 @@
   * [Download the library using composer(composerで利用ライブラリのダウンロード)](#download-the-library-using-composercomposerで利用ライブラリのダウンロード)
   * [apache settings(apache設定)](#apache-settingsapache設定)
   * Laravel
-    * [Create .env file(.envファイル作成)](#create-.env-file.envファイル作成)
+    * [Create .env file(.envファイル作成)](#create-env-fileenvファイル作成)
     * [Application key initialization(アプリケーションキーの初期化)](#application-key-initializationアプリケーションキーの初期化)
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
   * [DB data import(DBデータインポート)](#db-data-importdbデータインポート)
