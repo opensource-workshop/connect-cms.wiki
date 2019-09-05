@@ -1,5 +1,7 @@
 * 環境
   * php7.2以上
+    * connect-cms
+        * Laravel 5.5
   * apache
     * mod_rewriteモジュール
   * git
@@ -9,7 +11,7 @@
   * [connect-cmsをgit clone](#git-clone)
   * [composer インストール(ライブラリのダウンロード)](#composer-インストールライブラリのダウンロード)
   * [apache設定](#apache設定)
-  * laravel作業
+  * Laravel作業
     * [.envファイル作成](#envファイル作成)
     * [アプリケーションキーの初期化(``# php artisan key:generate``)](#アプリケーションキーの初期化)
     * [DBマイグレーション(``# php artisan migrate``)](#dbマイグレーション)
