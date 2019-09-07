@@ -28,3 +28,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * Information（通知）  
 `<div class="alert alert-info"><i class="fas fa-exclamation-circle"></i>ブログ設定を変更します。</div>`  
 [https://fontawesome.com/icons/exclamation-circle?style=solid](https://fontawesome.com/icons/exclamation-circle?style=solid)  
+
+* Add（追加）  
+`<i class="fas fa-plus"></i> <span class="hidden-sm hidden-xs">選択肢追加</span>`  
+[https://fontawesome.com/icons/plus?style=solid](https://fontawesome.com/icons/plus?style=solid)  
