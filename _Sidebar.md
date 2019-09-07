@@ -8,3 +8,5 @@
 * Design
   * [[Theme（テーマ）]]
   * [[Font-Icon]]
+* Policies  
+  * [[Policies（権限）]]  
