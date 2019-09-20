@@ -15,7 +15,7 @@
     * [Create .env file(.envファイル作成)](#create-env-fileenvファイル作成)
     * [Application key initialization(アプリケーションキーの初期化)](#application-key-initializationアプリケーションキーの初期化)
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
-  * [DB data import(DBデータインポート)](#db-data-importdbデータインポート)
+    * [Initial data import with seeder(seederで初期データインポート)](#initial-data-import-with-seederseederで初期データインポート)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
 
 # Installation(インストール作業)
@@ -102,10 +102,11 @@ DB_PASSWORD=secret        ← Same as above(同上)
 # php artisan migrate
 ```
 
-## DB data import(DBデータインポート)
+### Initial data import with seeder(seederで初期データインポート)
 
-Created seeder for initial data
-(初期データ用のseeder作成済み)
+```
+# php artisan db:seed
+```
 
 ## Check site display(サイト表示確認)
 
