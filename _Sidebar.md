@@ -11,4 +11,4 @@
 * Policies  
   * [[Policies（権限）]]  
 * Plugin  
-  * [[Opac（蔵書検索）]]
+  * [[Opac（蔵書管理）]]
