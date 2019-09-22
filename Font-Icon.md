@@ -36,3 +36,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * List（一覧）  
 `<i class="fas fa-list"></i> 一覧へ戻る`  
 [https://fontawesome.com/icons/list?style=solid](https://fontawesome.com/icons/list?style=solid)  
+  
+* Error（エラー）  
+`<i class="fas fa-exclamation-triangle"></i>`  
+[https://fontawesome.com/icons/exclamation-triangle?style=solid](https://fontawesome.com/icons/exclamation-triangle?style=solid)  
