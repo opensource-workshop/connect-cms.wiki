@@ -12,8 +12,40 @@
 <th nowrap>ArticleAdmin<br />（記事管理者）</th>
 </tr>
 <tr>
-<th nowrap>Frames<br />（フレーム</th>
+<th nowrap rowspan="5">Frames<br />（フレーム</th>
 <th nowrap>create（追加）</th>
+<th nowrap></th>
+<th nowrap>*</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>*</th>
+</tr>
+<tr>
+<th nowrap>Move（移動）</th>
+<th nowrap></th>
+<th nowrap>*</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>*</th>
+</tr>
+<tr>
+<th nowrap>Edit（編集）</th>
+<th nowrap></th>
+<th nowrap>*</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>*</th>
+</tr>
+<tr>
+<th nowrap>Delete（削除）</th>
+<th nowrap></th>
+<th nowrap>*</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>*</th>
+</tr>
+<tr>
+<th nowrap>Change（選択）</th>
 <th nowrap></th>
 <th nowrap>*</th>
 <th nowrap></th>
