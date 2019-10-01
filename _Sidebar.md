@@ -10,6 +10,6 @@
   * [[Font-Icon]]
 * Policies  
   * [[Policies（権限）]]  
-  * [[Policies（ページ）]]
+  * [[Page Policies（ページ）]]
 * Plugin  
   * [[Opac（蔵書管理）]]
