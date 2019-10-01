@@ -15,7 +15,7 @@ Base（基本）
 </thead>
 <tbody>
 <tr>
-<th nowrap rowspan="5">Frames<br />（フレーム</th>
+<th nowrap rowspan="5">Frames<br />（フレーム）</th>
 <th nowrap>create<br />（追加）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
