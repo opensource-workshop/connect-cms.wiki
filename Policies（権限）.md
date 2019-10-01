@@ -11,4 +11,13 @@
 <th nowrap>Article<br />（記事修正）</th>
 <th nowrap>ArticleAdmin<br />（記事管理者）</th>
 </tr>
+<tr>
+<th nowrap>Frames<br />（フレーム</th>
+<th nowrap>create（追加）</th>
+<th nowrap></th>
+<th nowrap>*</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>*</th>
+</tr>
 </table>
