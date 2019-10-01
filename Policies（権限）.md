@@ -1,6 +1,6 @@
 * Authority and roles（権限と役割）  
-[Base（基本）]  
   
+Base（基本）  
 <table>
 <thead>
 <tr>
@@ -51,6 +51,23 @@
 <th nowrap>Change（選択）</th>
 <th nowrap></th>
 <th nowrap>*</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>*</th>
+</tr>
+<tr>
+<th nowrap rowspan="2">Buckets<br />（バケツ）</th>
+<th nowrap>Create（作成）</th>
+<th nowrap></th>
+<th nowrap>*</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>*</th>
+</tr>
+<tr>
+<th nowrap>Delete（削除）</th>
+<th nowrap></th>
+<th nowrap>My</th>
 <th nowrap></th>
 <th nowrap></th>
 <th nowrap>*</th>
