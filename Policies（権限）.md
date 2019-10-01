@@ -16,7 +16,7 @@ Base（基本）
 <tbody>
 <tr>
 <th nowrap rowspan="5">Frames<br />（フレーム</th>
-<th nowrap>create（追加）</th>
+<th nowrap>create<br />（追加）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -24,7 +24,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Move（移動）</th>
+<th nowrap>Move<br />（移動）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -32,7 +32,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Edit（編集）</th>
+<th nowrap>Edit<br />（編集）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -40,7 +40,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Delete（削除）</th>
+<th nowrap>Delete<br />（削除）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -48,7 +48,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Change（選択）</th>
+<th nowrap>Change<br />（選択）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -57,7 +57,7 @@ Base（基本）
 </tr>
 <tr>
 <th nowrap rowspan="2">Buckets<br />（バケツ）</th>
-<th nowrap>Create（作成）</th>
+<th nowrap>Create<br />（作成）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -65,7 +65,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Delete（削除）</th>
+<th nowrap>Delete<br />（削除）</th>
 <th nowrap></th>
 <th nowrap>Own OK</th>
 <th nowrap></th>
