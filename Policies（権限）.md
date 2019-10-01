@@ -1,3 +1,1 @@
-
-* ユーザ管理  
-ユーザー一覧
+* Authority and roles（権限と役割）  
