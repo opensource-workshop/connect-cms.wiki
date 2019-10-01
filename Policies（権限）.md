@@ -1,4 +1,4 @@
-* Authority and roles（権限と役割）  
+* Authority and Roles（権限と役割）  
   
 Base（基本）  
 <table>
