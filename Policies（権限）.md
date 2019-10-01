@@ -4,6 +4,11 @@ Base（基本）
 <table>
 <thead>
 <tr>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap colspan=5>Role（役割）</th>
+</tr>
+<tr>
 <th nowrap>Target<br />（対象）</th>
 <th nowrap>Action</th>
 <th nowrap>Reporter<br />（記事追加）</th>
