@@ -111,5 +111,7 @@ Base（基本）
 </table>  
   
 * How to specify in PHP（PHPでの指定方法）  
+  
 
+* How to specify in Blade Template（ブレードテンプレートでの指定方法）  
 
