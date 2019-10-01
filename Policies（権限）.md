@@ -10,7 +10,7 @@ Base（基本）
 </tr>
 <tr>
 <th nowrap>Target<br />（対象）</th>
-<th nowrap>Action</th>
+<th nowrap>Action<br />（権限）</th>
 <th nowrap>Reporter<br />（記事追加）</th>
 <th nowrap>Arrangement<br />（配置）</th>
 <th nowrap>Approval<br />（承認）</th>
