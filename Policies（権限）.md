@@ -72,5 +72,37 @@ Base（基本）
 <th nowrap></th>
 <th nowrap>OK</th>
 </tr>
+<th nowrap rowspan="4">Posts<br />（記事）</th>
+<th nowrap>Create<br />（追加）</th>
+<th nowrap>OK</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>OK</th>
+<th nowrap>OK</th>
+</tr>
+<tr>
+<th nowrap>Update<br />（変更）</th>
+<th nowrap>Own OK</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>OK</th>
+<th nowrap>OK</th>
+</tr>
+<tr>
+<th nowrap>Delete<br />（削除）</th>
+<th nowrap>Own OK</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>OK</th>
+<th nowrap>OK</th>
+</tr>
+<tr>
+<th nowrap>Approval<br />（承認）</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>OK</th>
+<th nowrap></th>
+<th nowrap>OK</th>
+</tr>
 </tbody>
 </table>
