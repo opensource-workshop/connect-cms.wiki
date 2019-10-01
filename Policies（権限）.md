@@ -5,7 +5,7 @@ Base（基本）
 <thead>
 <tr>
 <th nowrap rowspan=2>Target<br />（対象）</th>
-<th nowrap rowspan=2>Action<br />（権限）</th>
+<th nowrap rowspan=2>Authority<br />（権限）</th>
 <th nowrap colspan=5>Role（役割）</th>
 </tr>
 <tr>
