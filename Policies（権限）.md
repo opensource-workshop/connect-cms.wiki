@@ -67,7 +67,7 @@ Base（基本）
 <tr>
 <th nowrap>Delete<br />（削除）</th>
 <th nowrap></th>
-<th nowrap>Own OK</th>
+<th nowrap>Own Only</th>
 <th nowrap></th>
 <th nowrap></th>
 <th nowrap>OK</th>
@@ -82,7 +82,7 @@ Base（基本）
 </tr>
 <tr>
 <th nowrap>Update<br />（変更）</th>
-<th nowrap>Own OK</th>
+<th nowrap>Own Only</th>
 <th nowrap></th>
 <th nowrap></th>
 <th nowrap>OK</th>
@@ -90,7 +90,7 @@ Base（基本）
 </tr>
 <tr>
 <th nowrap>Delete<br />（削除）</th>
-<th nowrap>Own OK</th>
+<th nowrap>Own Only</th>
 <th nowrap></th>
 <th nowrap></th>
 <th nowrap>OK</th>
