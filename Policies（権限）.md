@@ -4,11 +4,12 @@ Base（基本）
 <table>
 <thead>
 <tr>
-<th nowrap rowspan=2>Target<br />（対象）</th>
-<th nowrap rowspan=2>Authority<br />（権限）</th>
+<th nowrap colspan=2>Authority（権限）</th>
 <th nowrap colspan=5>Role（役割）</th>
 </tr>
 <tr>
+<th nowrap>Target<br />（対象）</th>
+<th nowrap>Action<br />（権限）</th>
 <th nowrap>Reporter<br />（記事追加）</th>
 <th nowrap>Arrangement<br />（配置）</th>
 <th nowrap>Approval<br />（承認）</th>
