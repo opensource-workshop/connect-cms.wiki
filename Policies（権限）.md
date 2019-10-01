@@ -108,4 +108,8 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 </tbody>
-</table>
+</table>  
+  
+* How to specify in PHP（PHPでの指定方法）  
+
+
