@@ -10,3 +10,5 @@
    
 ### 2019-11
 * Policies Plugin Expansion（権限管理-プラグイン毎の拡張）
+* Wat's new Plugin（新着プラグイン）
+* Calendar Plugin（カレンダープラグイン）
