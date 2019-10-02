@@ -9,3 +9,4 @@
 * Library open calendar（図書館向け開館カレンダー）
    
 ### 2019-11
+* Policies Plugin Expansion（権限管理-プラグイン毎の拡張）
