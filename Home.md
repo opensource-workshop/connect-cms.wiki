@@ -1,3 +1,5 @@
+![Connect-CMS logo](https://github.com/opensource-workshop/connect-cms/wiki/images/connect-cms_logo.jpg)
+
 Welcome to the Connect-CMS wiki!  
 （ようこそConnect-CMS へ）  
   
