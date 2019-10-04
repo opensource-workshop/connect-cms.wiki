@@ -113,6 +113,12 @@ Base（基本）
   
 * How to specify in PHP（PHPでの指定方法）  
   
-
+`
+    // 権限チェック  
+    if ($this->can('posts.create')) {  
+        return $this->view_error(403);  
+    }  
+`
+  
 * How to specify in Blade Template（ブレードテンプレートでの指定方法）  
-
+  
