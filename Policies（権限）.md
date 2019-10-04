@@ -114,8 +114,13 @@ Base（基本）
 * How to specify in PHP（PHPでの指定方法）  
 
 ```
-// 権限チェック
+// Authority Check（権限チェック）
 if ($this->can('posts.create')) {
+    return $this->view_error(403);
+}
+
+// Authority Check with Posts（POSTデータの権限チェック）
+if ($this->can('posts.update', $blogs_post, 'blogs')) {
     return $this->view_error(403);
 }
 ```
