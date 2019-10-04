@@ -123,6 +123,16 @@ if ($this->can('posts.create')) {
 if ($this->can('posts.update', $blogs_post, 'blogs')) {
     return $this->view_error(403);
 }
+
+// Role Check（役割チェック）
+if ($this->can('role_reporter')) {
+    return $this->view_error(403);
+}
+
+// Role Check with Posts（POSTデータの役割チェック）* 未実装
+if ($this->can('role_approval', $blogs_post, 'blogs')) {
+    return $this->view_error(403);
+}
 ```
   
 * How to specify in Blade Template（ブレードテンプレートでの指定方法）  
