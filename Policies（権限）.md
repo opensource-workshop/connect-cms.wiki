@@ -137,3 +137,20 @@ if ($this->can('role_approval', $blogs_post, 'blogs')) {
   
 * How to specify in Blade Template（ブレードテンプレートでの指定方法）  
   
+```
+{{-- Authority Check（権限チェック） --}}
+@can('posts.create','blogs')
+...
+@endcan
+
+{{-- Authority Check with Posts（POSTデータの権限チェック） --}}
+@can('posts.update',[[$post, 'blogs']])
+...
+@endcan
+
+{{-- Role Check（役割チェック） --}}
+@can('role_reporter','blogs')
+...
+@endcan
+```
+
