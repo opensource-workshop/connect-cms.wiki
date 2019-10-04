@@ -152,5 +152,10 @@ if ($this->can('role_approval', $blogs_post, 'blogs')) {
 @can('role_reporter','blogs')
 ...
 @endcan
+
+{{-- Role Check with Posts（POSTデータの役割チェック）* Unimplemented（未実装） --}}
+@can('role_reporter',[[$post, 'blogs']])
+...
+@endcan
 ```
 
