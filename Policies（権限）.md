@@ -9,17 +9,17 @@ Base（基本）
 </tr>
 <tr>
 <th nowrap>Target<br />（対象）</th>
-<th nowrap>Action<br />（権限）</th>
-<th nowrap>Reporter<br />（記事追加）</th>
-<th nowrap>Arrangement<br />（配置）</th>
-<th nowrap>Approval<br />（承認）</th>
-<th nowrap>Article<br />（記事修正）</th>
-<th nowrap>ArticleAdmin<br />（記事管理者）</th>
+<th nowrap>action<br />（権限）</th>
+<th nowrap>reporter<br />（記事追加）</th>
+<th nowrap>arrangement<br />（配置）</th>
+<th nowrap>approval<br />（承認）</th>
+<th nowrap>article<br />（記事修正）</th>
+<th nowrap>article_admin<br />（記事管理者）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<th nowrap rowspan="5">Frames<br />（フレーム）</th>
+<th nowrap rowspan="5">frames<br />（フレーム）</th>
 <th nowrap>create<br />（追加）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
@@ -28,7 +28,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Move<br />（移動）</th>
+<th nowrap>move<br />（移動）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -36,7 +36,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Edit<br />（編集）</th>
+<th nowrap>edit<br />（編集）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -44,7 +44,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Delete<br />（削除）</th>
+<th nowrap>delete<br />（削除）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -52,7 +52,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Change<br />（選択）</th>
+<th nowrap>change<br />（選択）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -60,7 +60,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap rowspan="2">Buckets<br />（バケツ）</th>
+<th nowrap rowspan="2">buckets<br />（バケツ）</th>
 <th nowrap>Create<br />（作成）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
@@ -69,14 +69,14 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Delete<br />（削除）</th>
+<th nowrap>delete<br />（削除）</th>
 <th nowrap></th>
 <th nowrap>Own Only</th>
 <th nowrap></th>
 <th nowrap></th>
 <th nowrap>OK</th>
 </tr>
-<th nowrap rowspan="4">Posts<br />（記事）</th>
+<th nowrap rowspan="4">posts<br />（記事）</th>
 <th nowrap>Create<br />（追加）</th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -85,7 +85,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Update<br />（変更）</th>
+<th nowrap>update<br />（変更）</th>
 <th nowrap>Own Only</th>
 <th nowrap></th>
 <th nowrap></th>
@@ -93,7 +93,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Delete<br />（削除）</th>
+<th nowrap>delete<br />（削除）</th>
 <th nowrap>Own Only</th>
 <th nowrap></th>
 <th nowrap></th>
@@ -101,7 +101,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>Approval<br />（承認）</th>
+<th nowrap>approval<br />（承認）</th>
 <th nowrap></th>
 <th nowrap></th>
 <th nowrap>OK</th>
