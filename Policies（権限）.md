@@ -61,7 +61,7 @@ Base（基本）
 </tr>
 <tr>
 <th nowrap rowspan="2">buckets<br />（バケツ）</th>
-<th nowrap>Create<br />（作成）</th>
+<th nowrap>create<br />（作成）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
 <th nowrap></th>
@@ -77,7 +77,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <th nowrap rowspan="4">posts<br />（記事）</th>
-<th nowrap>Create<br />（追加）</th>
+<th nowrap>create<br />（追加）</th>
 <th nowrap>OK</th>
 <th nowrap></th>
 <th nowrap></th>
