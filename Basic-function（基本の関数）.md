@@ -62,7 +62,7 @@
 <td nowrap>posts.delete</td>
 </tr>
 <tr>
-<td nowrap rowspan="6">Buckets&Frames<br />（バケツ＆フレーム）</td>
+<td rowspan="6">Buckets&Frames<br />（バケツ＆フレーム）</td>
 <td nowrap>List Buckets<br />（バケツ一覧画面）</td>
 <td nowrap>listBuckets</td>
 <td nowrap>frames.change</td>
