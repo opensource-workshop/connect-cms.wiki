@@ -61,5 +61,17 @@
 <td nowrap>destroy</td>
 <td nowrap>posts.delete</td>
 </tr>
+<tr>
+<td nowrap rowspan="2">Buckets</td>
+<td nowrap>バケツ一覧画面</td>
+<td nowrap>listBuckets</td>
+<td nowrap>frames.change</td>
+</tr>
+<tr>
+<td nowrap>バケツ新規作成画面</td>
+<td nowrap>createBuckets</td>
+<td nowrap>frames.create</td>
+</tr>
+<tr>
 </tbody>
 </table>  
