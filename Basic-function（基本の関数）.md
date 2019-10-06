@@ -27,7 +27,7 @@
 <tr>
 <td nowrap>記事表示画面</td>
 <td nowrap>show</td>
-<td nowrap>posts.update</td>
+<td nowrap>None（なし）</td>
 </tr>
 </tbody>
 </table>  
