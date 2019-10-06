@@ -14,4 +14,5 @@
   * [[Policies（権限）]]  
   * [[Page Policies（ページ）]]
 * Plugin  
+  * [[Basic function（基本の関数）]]
   * [[Opac（蔵書管理）]]
