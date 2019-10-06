@@ -11,18 +11,18 @@
 </thead>
 <tbody>
 <tr>
-<td nowrap rowspan="10">記事</td>
-<td nowrap>初期表示画面</td>
+<td nowrap rowspan="10">Posts<br />（記事）</td>
+<td nowrap>Default（初期表示画面）</td>
 <td nowrap>index</td>
 <td nowrap>None（なし）</td>
 </tr>
 <tr>
-<td nowrap>記事新規画面</td>
+<td nowrap>New post form（記事新規画面）</td>
 <td nowrap>create</td>
 <td nowrap>posts.create</td>
 </tr>
 <tr>
-<td nowrap>記事編集画面</td>
+<td nowrap>Edit post form<br />（記事編集画面）</td>
 <td nowrap>edit</td>
 <td nowrap>posts.update</td>
 </tr>
@@ -62,7 +62,7 @@
 <td nowrap>posts.delete</td>
 </tr>
 <tr>
-<td nowrap rowspan="2">Buckets</td>
+<td nowrap rowspan="2">Buckets<br />（バケツ）</td>
 <td nowrap>バケツ一覧画面</td>
 <td nowrap>listBuckets</td>
 <td nowrap>frames.change</td>
