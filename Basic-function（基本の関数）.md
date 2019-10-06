@@ -29,5 +29,35 @@
 <td nowrap>show</td>
 <td nowrap>None（なし）</td>
 </tr>
+<tr>
+<td nowrap>記事新規登録処理</td>
+<td nowrap>store</td>
+<td nowrap>posts.create</td>
+</tr>
+<tr>
+<td nowrap>記事更新処理</td>
+<td nowrap>store</td>
+<td nowrap>posts.update</td>
+</tr>
+<tr>
+<td nowrap>記事登録・更新処理</td>
+<td nowrap>save</td>
+<td nowrap>posts.create<br />posts.update</td>
+</tr>
+<tr>
+<td nowrap>記事一時保存処理</td>
+<td nowrap>temporarysave</td>
+<td nowrap>posts.create<br />posts.update</td>
+</tr>
+<tr>
+<td nowrap>記事論理削除処理</td>
+<td nowrap>delete</td>
+<td nowrap>posts.delete</td>
+</tr>
+<tr>
+<td nowrap>記事物理削除処理</td>
+<td nowrap>destroy</td>
+<td nowrap>posts.delete</td>
+</tr>
 </tbody>
 </table>  
