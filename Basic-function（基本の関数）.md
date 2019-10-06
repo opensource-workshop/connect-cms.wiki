@@ -3,6 +3,7 @@
 <table>
 <thead>
 <tr>
+<th nowrap></th>
 <th nowrap>Method（処理）</th>
 <th nowrap>Function name（関数名）</th>
 <th nowrap>Authority（適用される権限）</th>
@@ -10,6 +11,7 @@
 </thead>
 <tbody>
 <tr>
+<td nowrap rowspan="10">記事</td>
 <td nowrap>初期表示画面</td>
 <td nowrap>index</td>
 <td nowrap>None（なし）</td>
