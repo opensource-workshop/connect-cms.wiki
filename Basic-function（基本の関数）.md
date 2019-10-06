@@ -99,6 +99,8 @@
 ### Get post for update check（更新チェックのための記事を取得）
   
 Plugin method is getPost($id)  
-Call from the core.（コアから呼び出します）  
-
-
+Call from the core.  
+（コアから呼び出します）  
+  
+POST may be stored as an instance variable.  
+（POSTはインスタンス変数として保存できます。）  
