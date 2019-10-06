@@ -62,8 +62,8 @@
 <td nowrap>posts.delete</td>
 </tr>
 <tr>
-<td nowrap rowspan="2">Buckets<br />（バケツ）</td>
-<td nowrap>List Buckets<br />バケツ一覧画面</td>
+<td nowrap rowspan="6">Buckets<br />（バケツ）</td>
+<td nowrap>List Buckets<br />（バケツ一覧画面）</td>
 <td nowrap>listBuckets</td>
 <td nowrap>frames.change</td>
 </tr>
@@ -71,6 +71,26 @@
 <td nowrap>Buckets create form<br />（バケツ新規作成画面）</td>
 <td nowrap>createBuckets</td>
 <td nowrap>frames.create</td>
+</tr>
+<tr>
+<td nowrap>Buckets edit form<br />（バケツ設定変更画面）</td>
+<td nowrap>editBuckets</td>
+<td nowrap>frames.edit</td>
+</tr>
+<tr>
+<td nowrap>Buckets save<br />（バケツ登録処理）</td>
+<td nowrap>saveBuckets</td>
+<td nowrap>frames.create</td>
+</tr>
+<tr>
+<td nowrap>Buckets destroy<br />（バケツ削除処理）</td>
+<td nowrap>destroyBuckets</td>
+<td nowrap>frames.delete</td>
+</tr>
+<tr>
+<td nowrap>Buckets change<br />（バケツ紐づけ変更処理）</td>
+<td nowrap>changeBuckets</td>
+<td nowrap>frames.change</td>
 </tr>
 <tr>
 </tbody>
