@@ -4,9 +4,9 @@
 <thead>
 <tr>
 <th nowrap></th>
-<th nowrap>Method（処理）</th>
-<th nowrap>Function name（関数名）</th>
-<th nowrap>Authority（適用される権限）</th>
+<th nowrap>Method<br />（処理）</th>
+<th nowrap>Function name<br />（関数名）</th>
+<th nowrap>Authority<br />（適用される権限）</th>
 </tr>
 </thead>
 <tbody>
