@@ -12,12 +12,12 @@
 <tbody>
 <tr>
 <td nowrap rowspan="10">Posts<br />（記事）</td>
-<td nowrap>Default（初期表示画面）</td>
+<td nowrap>Default<br />（初期表示画面）</td>
 <td nowrap>index</td>
 <td nowrap>None（なし）</td>
 </tr>
 <tr>
-<td nowrap>New post form（記事新規画面）</td>
+<td nowrap>New post form<br />（記事新規画面）</td>
 <td nowrap>create</td>
 <td nowrap>posts.create</td>
 </tr>
