@@ -27,48 +27,48 @@
 <td nowrap>posts.update</td>
 </tr>
 <tr>
-<td nowrap>記事表示画面</td>
+<td nowrap>Show post<br />（記事表示画面）</td>
 <td nowrap>show</td>
 <td nowrap>None（なし）</td>
 </tr>
 <tr>
-<td nowrap>記事新規登録処理</td>
+<td nowrap>Store post<br />（記事新規登録処理）</td>
 <td nowrap>store</td>
 <td nowrap>posts.create</td>
 </tr>
 <tr>
-<td nowrap>記事更新処理</td>
-<td nowrap>store</td>
+<td nowrap>Edit post<br />（記事更新処理）</td>
+<td nowrap>update</td>
 <td nowrap>posts.update</td>
 </tr>
 <tr>
-<td nowrap>記事登録・更新処理</td>
+<td nowrap>Save post<br />（記事登録・更新処理）</td>
 <td nowrap>save</td>
 <td nowrap>posts.create<br />posts.update</td>
 </tr>
 <tr>
-<td nowrap>記事一時保存処理</td>
+<td nowrap>Temporary save<br />（記事一時保存処理）</td>
 <td nowrap>temporarysave</td>
 <td nowrap>posts.create<br />posts.update</td>
 </tr>
 <tr>
-<td nowrap>記事論理削除処理</td>
+<td nowrap>Delete post<br />（記事論理削除処理）</td>
 <td nowrap>delete</td>
 <td nowrap>posts.delete</td>
 </tr>
 <tr>
-<td nowrap>記事物理削除処理</td>
+<td nowrap>Destroy post<br />（記事物理削除処理）</td>
 <td nowrap>destroy</td>
 <td nowrap>posts.delete</td>
 </tr>
 <tr>
 <td nowrap rowspan="2">Buckets<br />（バケツ）</td>
-<td nowrap>バケツ一覧画面</td>
+<td nowrap>List Buckets<br />バケツ一覧画面</td>
 <td nowrap>listBuckets</td>
 <td nowrap>frames.change</td>
 </tr>
 <tr>
-<td nowrap>バケツ新規作成画面</td>
+<td nowrap>Buckets create form<br />（バケツ新規作成画面）</td>
 <td nowrap>createBuckets</td>
 <td nowrap>frames.create</td>
 </tr>
