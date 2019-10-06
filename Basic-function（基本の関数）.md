@@ -14,5 +14,20 @@
 <td nowrap>index</td>
 <td nowrap>None（なし）</td>
 </tr>
+<tr>
+<td nowrap>記事新規画面</td>
+<td nowrap>create</td>
+<td nowrap>posts.create</td>
+</tr>
+<tr>
+<td nowrap>記事編集画面</td>
+<td nowrap>edit</td>
+<td nowrap>posts.update</td>
+</tr>
+<tr>
+<td nowrap>記事表示画面</td>
+<td nowrap>show</td>
+<td nowrap>posts.update</td>
+</tr>
 </tbody>
 </table>  
