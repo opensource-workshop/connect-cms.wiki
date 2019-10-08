@@ -1,6 +1,6 @@
 * [[home]]
 * Overview
-  * [[]]
+  * [[Okinawa rail means logo（ヤンバルクイナ）]]
 * [[Install (インストール)]]
 * Plans
   * [[Road map(ロードマップ)]]  
