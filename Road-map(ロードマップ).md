@@ -1,5 +1,6 @@
 ### 2019-10 
 * Policies Basic（権限管理-基本）
+* SimpleText Plugin（シンプルテキストプラグイン）
 * OPAC Plugin（蔵書管理プラグイン）  
 * Database Plugin（データベースプラグイン）  
 * Form Plugin（フォームプラグイン）  
