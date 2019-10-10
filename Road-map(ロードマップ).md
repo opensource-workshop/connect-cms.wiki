@@ -1,6 +1,7 @@
 ### 2019-10 
-* Policies Basic（権限管理-基本）
-* SimpleText Plugin（シンプルテキストプラグイン）
+* Policies Basic（権限管理-基本）- Implemented
+* SimpleText mode（固定記事のシンプルテキストモード）
+* Preview mode（プレビューモード）- Implemented
 * OPAC Plugin（蔵書管理プラグイン）  
 * Database Plugin（データベースプラグイン）  
 * Form Plugin（フォームプラグイン）  
