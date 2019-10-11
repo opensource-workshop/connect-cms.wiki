@@ -158,4 +158,35 @@ if ($this->can('role_approval', $blogs_post, 'blogs')) {
 ...
 @endcan
 ```
-
+  
+Manage（管理）  
+<table>
+<thead>
+<tr>
+<th nowrap colspan=2>role（役割）</th>
+<tr>
+<th nowrap>Explain（説明）</th>
+<th nowrap>Define（定義）</th>
+</tr>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td nowrap>System manager</td>
+<td nowrap>admin_system</td>
+</tr>
+<tr>
+<td nowrap>Page manager</td>
+<td nowrap>admin_page</td>
+</tr>
+<tr>
+<td nowrap>Site manager</td>
+<td nowrap>admin_site</td>
+</tr>
+<tr>
+<td nowrap>User manager</td>
+<td nowrap>admin_user</td>
+</tr>
+</tbody>
+</table>  
+  
