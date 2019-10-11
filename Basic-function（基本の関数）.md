@@ -11,7 +11,7 @@
 </thead>
 <tbody>
 <tr>
-<td nowrap rowspan="10">Posts<br />（記事）</td>
+<td nowrap rowspan="11">Posts<br />（記事）</td>
 <td nowrap>Default<br />（初期表示画面）</td>
 <td nowrap>index</td>
 <td nowrap>None（なし）</td>
@@ -60,6 +60,11 @@
 <td nowrap>Destroy post<br />（記事物理削除処理）</td>
 <td nowrap>destroy</td>
 <td nowrap>posts.delete</td>
+</tr>
+<tr>
+<td nowrap>Approval post<br />（承認）</td>
+<td nowrap>approval </td>
+<td nowrap>posts.approval </td>
 </tr>
 <tr>
 <td rowspan="6">Buckets&Frames<br />（バケツ＆フレーム）</td>
