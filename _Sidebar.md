@@ -12,6 +12,7 @@
 * Design
   * [[Theme（テーマ）]]
   * [[Font-Icon]]
+  * [[Other（その他デザイン関係）]]
 * Policies  
   * [[Policies（権限）]]  
   * [[Page Policies（ページ）]]
