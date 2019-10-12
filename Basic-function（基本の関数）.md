@@ -67,7 +67,7 @@
 <td nowrap>posts.approval </td>
 </tr>
 <tr>
-<td rowspan="6">Buckets&Frames<br />（バケツ＆フレーム）</td>
+<td rowspan="8">Buckets&Frames<br />（バケツ＆フレーム）</td>
 <td nowrap>List Buckets<br />（バケツ一覧画面）</td>
 <td nowrap>listBuckets</td>
 <td nowrap>frames.change</td>
@@ -96,6 +96,12 @@
 <td nowrap>Buckets change<br />（バケツ紐づけ変更処理）</td>
 <td nowrap>changeBuckets</td>
 <td nowrap>frames.change</td>
+</tr>
+<tr>
+<tr>
+<td nowrap>Download CSV<br />（CSVダウンロード）</td>
+<td nowrap>doenloadCsv</td>
+<td nowrap>buckets.doenloadCsv</td>
 </tr>
 <tr>
 </tbody>
