@@ -69,6 +69,14 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
+<th nowrap>editColumn<br />（カラム編集）</th>
+<th nowrap></th>
+<th nowrap>OK</th>
+<th nowrap></th>
+<th nowrap></th>
+<th nowrap>OK</th>
+</tr>
+<tr>
 <th nowrap>downloadCsv<br />（CSVダウンロード）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
