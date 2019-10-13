@@ -99,7 +99,7 @@
 </tr>
 <tr>
 <td nowrap>Download CSV<br />（CSVダウンロード）</td>
-<td nowrap>doenloadCsv</td>
+<td nowrap>downloadCsv</td>
 <td nowrap>buckets.downloadCsv</td>
 </tr>
 <tr>
