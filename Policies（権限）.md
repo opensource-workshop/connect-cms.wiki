@@ -60,7 +60,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap rowspan="9">buckets<br />（バケツ）</th>
+    <th nowrap rowspan="10">buckets<br />（バケツ）</th>
     <th nowrap>create（作成）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
@@ -102,6 +102,14 @@ Base（基本）
 </tr>
 <tr>
     <th nowrap>deleteColumn<br />（カラム削除）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
+    <th nowrap>saveColumn<br />（カラム保存）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
