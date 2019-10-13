@@ -60,7 +60,7 @@ Base（基本）
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap rowspan="3">buckets<br />（バケツ）</th>
+<th nowrap rowspan="4">buckets<br />（バケツ）</th>
 <th nowrap>create<br />（作成）</th>
 <th nowrap></th>
 <th nowrap>OK</th>
