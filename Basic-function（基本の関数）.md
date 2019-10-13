@@ -108,19 +108,14 @@
     <td nowrap>buckets.editColumn</td>
 </tr>
 <tr>
-    <td nowrap>Reload Column<br />（カラム再設定）</td>
-    <td nowrap>reloadColumn</td>
-    <td nowrap>buckets.reloadColumn</td>
-</tr>
-<tr>
     <td nowrap>Delete Column<br />（カラム削除）</td>
     <td nowrap>deleteColumn</td>
     <td nowrap>buckets.deleteColumn</td>
 </tr>
 <tr>
-    <td nowrap>Save Column<br />（カラム削除）</td>
-    <td nowrap>saveColumn</td>
-    <td nowrap>buckets.saveColumn</td>
+    <td nowrap>Reload Column<br />（カラム再設定）</td>
+    <td nowrap>reloadColumn</td>
+    <td nowrap>buckets.reloadColumn</td>
 </tr>
 <tr>
     <td nowrap>Up Column Sequence<br />（カラム上移動）</td>
@@ -131,6 +126,11 @@
     <td nowrap>Down Column Sequence<br />（カラム下移動）</td>
     <td nowrap>downColumnSequence</td>
     <td nowrap>buckets.downColumnSequence</td>
+</tr>
+<tr>
+    <td nowrap>Save Column<br />（カラム保存）</td>
+    <td nowrap>saveColumn</td>
+    <td nowrap>buckets.saveColumn</td>
 </tr>
 <tr>
     <td nowrap>Download CSV<br />（CSVダウンロード）</td>
