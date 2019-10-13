@@ -4,126 +4,126 @@ Base（基本）
 <table>
 <thead>
 <tr>
-<th nowrap colspan=2>Authority（権限）</th>
-<th nowrap colspan=5>role（役割）</th>
+    <th nowrap colspan=2>Authority（権限）</th>
+    <th nowrap colspan=5>role（役割）</th>
 </tr>
 <tr>
-<th nowrap>Target<br />（対象）</th>
-<th nowrap>action<br />（権限）</th>
-<th nowrap>reporter<br />（記事追加）</th>
-<th nowrap>arrangement<br />（配置）</th>
-<th nowrap>approval<br />（承認）</th>
-<th nowrap>article<br />（記事修正）</th>
-<th nowrap>article_admin<br />（記事管理者）</th>
+    <th nowrap>Target<br />（対象）</th>
+    <th nowrap>action<br />（権限）</th>
+    <th nowrap>reporter<br />（記事追加）</th>
+    <th nowrap>arrangement<br />（配置）</th>
+    <th nowrap>approval<br />（承認）</th>
+    <th nowrap>article<br />（記事修正）</th>
+    <th nowrap>article_admin<br />（記事管理者）</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<th nowrap rowspan="5">frames<br />（フレーム）</th>
-<th nowrap>create<br />（追加）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
+    <th nowrap rowspan="5">frames<br />（フレーム）</th>
+    <th nowrap>create<br />（追加）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
+    <th nowrap>move<br />（移動）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
+    <th nowrap>edit<br />（編集）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
+    <th nowrap>delete<br />（削除）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+    <tr>
+    <th nowrap>change<br />（選択）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
 <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>move<br />（移動）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap rowspan="4">buckets<br />（バケツ）</th>
+    <th nowrap>create<br />（作成）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>edit<br />（編集）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap>editColumn<br />（カラム編集）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>delete<br />（削除）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap>downloadCsv<br />（CSVダウンロード）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>change<br />（選択）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap>delete<br />（削除）</th>
+    <th nowrap></th>
+    <th nowrap>Own Only</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap rowspan="4">buckets<br />（バケツ）</th>
-<th nowrap>create<br />（作成）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap rowspan="4">posts<br />（記事）</th>
+    <th nowrap>create<br />（追加）</th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>editColumn<br />（カラム編集）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap>update<br />（変更）</th>
+    <th nowrap>Own Only</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>downloadCsv<br />（CSVダウンロード）</th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap>delete<br />（削除）</th>
+    <th nowrap>Own Only</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap>OK</th>
 </tr>
 <tr>
-<th nowrap>delete<br />（削除）</th>
-<th nowrap></th>
-<th nowrap>Own Only</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
-</tr>
-<tr>
-<th nowrap rowspan="4">posts<br />（記事）</th>
-<th nowrap>create<br />（追加）</th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap>OK</th>
-</tr>
-<tr>
-<th nowrap>update<br />（変更）</th>
-<th nowrap>Own Only</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap>OK</th>
-</tr>
-<tr>
-<th nowrap>delete<br />（削除）</th>
-<th nowrap>Own Only</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap>OK</th>
-</tr>
-<tr>
-<th nowrap>approval<br />（承認）</th>
-<th nowrap></th>
-<th nowrap></th>
-<th nowrap>OK</th>
-<th nowrap></th>
-<th nowrap>OK</th>
+    <th nowrap>approval<br />（承認）</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
 </tr>
 </tbody>
 </table>  
