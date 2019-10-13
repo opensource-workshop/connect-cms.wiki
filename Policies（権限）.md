@@ -28,7 +28,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>move<br />（移動）</th>
+    <th nowrap>move（移動）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
@@ -36,7 +36,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>edit<br />（編集）</th>
+    <th nowrap>edit（編集）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
@@ -44,7 +44,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>delete<br />（削除）</th>
+    <th nowrap>delete（削除）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
@@ -52,7 +52,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
     <tr>
-    <th nowrap>change<br />（選択）</th>
+    <th nowrap>change（選択）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
@@ -61,7 +61,7 @@ Base（基本）
 </tr>
 <tr>
     <th nowrap rowspan="5">buckets<br />（バケツ）</th>
-    <th nowrap>create<br />（作成）</th>
+    <th nowrap>create（作成）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
@@ -93,7 +93,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>delete<br />（削除）</th>
+    <th nowrap>delete（削除）</th>
     <th nowrap></th>
     <th nowrap>Own Only</th>
     <th nowrap></th>
@@ -102,7 +102,7 @@ Base（基本）
 </tr>
 <tr>
     <th nowrap rowspan="4">posts<br />（記事）</th>
-    <th nowrap>create<br />（追加）</th>
+    <th nowrap>create（追加）</th>
     <th nowrap>OK</th>
     <th nowrap></th>
     <th nowrap></th>
@@ -110,7 +110,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>update<br />（変更）</th>
+    <th nowrap>update（変更）</th>
     <th nowrap>Own Only</th>
     <th nowrap></th>
     <th nowrap></th>
@@ -118,7 +118,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>delete<br />（削除）</th>
+    <th nowrap>delete（削除）</th>
     <th nowrap>Own Only</th>
     <th nowrap></th>
     <th nowrap></th>
@@ -126,7 +126,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>approval<br />（承認）</th>
+    <th nowrap>approval（承認）</th>
     <th nowrap></th>
     <th nowrap></th>
     <th nowrap>OK</th>
