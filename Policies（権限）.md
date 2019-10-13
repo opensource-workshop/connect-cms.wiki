@@ -77,23 +77,15 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
+    <th nowrap>addColumn<br />（カラム追加）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
     <th nowrap>editColumn<br />（カラム編集）</th>
-    <th nowrap></th>
-    <th nowrap>OK</th>
-    <th nowrap></th>
-    <th nowrap></th>
-    <th nowrap>OK</th>
-</tr>
-<tr>
-    <th nowrap>reloadColumn<br />（カラム追加）</th>
-    <th nowrap></th>
-    <th nowrap>OK</th>
-    <th nowrap></th>
-    <th nowrap></th>
-    <th nowrap>OK</th>
-</tr>
-<tr>
-    <th nowrap>reloadColumn<br />（カラム再設定）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
@@ -109,7 +101,7 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
-    <th nowrap>saveColumn<br />（カラム保存）</th>
+    <th nowrap>reloadColumn<br />（カラム再設定）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
@@ -126,6 +118,14 @@ Base（基本）
 </tr>
 <tr>
     <th nowrap>downColumnSequence<br />（カラム下移動）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
+    <th nowrap>saveColumn<br />（カラム保存）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
     <th nowrap></th>
