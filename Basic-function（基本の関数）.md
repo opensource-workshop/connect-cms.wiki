@@ -67,7 +67,7 @@
     <td nowrap>posts.approval </td>
 </tr>
 <tr>
-<td rowspan="8">Buckets&Frames<br />（バケツ＆フレーム）</td>
+<td rowspan="9">Buckets&Frames<br />（バケツ＆フレーム）</td>
     <td nowrap>List Buckets<br />（バケツ一覧画面）</td>
     <td nowrap>listBuckets</td>
     <td nowrap>frames.change</td>
