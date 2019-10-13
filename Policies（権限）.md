@@ -109,6 +109,22 @@ Base（基本）
     <th nowrap>OK</th>
 </tr>
 <tr>
+    <th nowrap>upColumnSequence<br />（カラム上移動）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
+    <th nowrap>downColumnSequence<br />（カラム下移動）</th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+    <th nowrap></th>
+    <th nowrap></th>
+    <th nowrap>OK</th>
+</tr>
+<tr>
     <th nowrap>downloadCsv<br />（CSVダウンロード）</th>
     <th nowrap></th>
     <th nowrap>OK</th>
