@@ -98,14 +98,14 @@
     <td nowrap>frames.change</td>
 </tr>
 <tr>
-    <td nowrap>Reload Column<br />（カラム再設定）</td>
-    <td nowrap>reloadColumn</td>
-    <td nowrap>buckets.reloadColumn</td>
-</tr>
-<tr>
     <td nowrap>Edit Column<br />（カラム編集）</td>
     <td nowrap>editColumn</td>
     <td nowrap>buckets.editColumn</td>
+</tr>
+<tr>
+    <td nowrap>Reload Column<br />（カラム再設定）</td>
+    <td nowrap>reloadColumn</td>
+    <td nowrap>buckets.reloadColumn</td>
 </tr>
 <tr>
     <td nowrap>Download CSV<br />（CSVダウンロード）</td>
