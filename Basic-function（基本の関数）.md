@@ -67,7 +67,7 @@
     <td nowrap>posts.approval </td>
 </tr>
 <tr>
-<td rowspan="13">Buckets&Frames<br />（バケツ＆フレーム）</td>
+<td rowspan="14">Buckets&Frames<br />（バケツ＆フレーム）</td>
     <td nowrap>List Buckets<br />（バケツ一覧画面）</td>
     <td nowrap>listBuckets</td>
     <td nowrap>frames.change</td>
@@ -116,6 +116,11 @@
     <td nowrap>Delete Column<br />（カラム削除）</td>
     <td nowrap>deleteColumn</td>
     <td nowrap>buckets.deleteColumn</td>
+</tr>
+<tr>
+    <td nowrap>Save Column<br />（カラム削除）</td>
+    <td nowrap>saveColumn</td>
+    <td nowrap>buckets.saveColumn</td>
 </tr>
 <tr>
     <td nowrap>Up Column Sequence<br />（カラム上移動）</td>
