@@ -2,5 +2,6 @@ OpeningCalendar
   
 ### table  
 * openingcalendars : carendar list  
+* openingcalendars_month_comments : comments   
 * openingcalendars_days : day plan  
 * openingcalendars_timetables : time from-to  
