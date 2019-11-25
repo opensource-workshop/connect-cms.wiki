@@ -13,6 +13,8 @@
   * [[Theme（テーマ）]]
   * [[Font-Icon]]
   * [[Other（その他デザイン関係）]]
+* Multi Language
+  * [[Multi Language]]
 * Policies  
   * [[Policies（権限）]]  
   * [[Page Policies（ページ）]]
