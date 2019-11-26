@@ -11,4 +11,4 @@ ex. English page to Default(Japanese) page
   
 * Implements
   * SiteManager（管理画面 ＞ サイト管理 ＞ 多言語設定）
-  * Route = /language/{language_or_first_dir?}/{permanent_link_or_after_second_dir?}
+  * Route = /language/{language_or_1stdir?}/{link_or_after2nd?}
