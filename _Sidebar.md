@@ -1,5 +1,5 @@
 * [[home]]
-* Overview
+* [[Overview（概要）]]
   * [[Okinawa rail means logo（ヤンバルクイナ）]]
   * [[Install (インストール)]]
 * Plans
