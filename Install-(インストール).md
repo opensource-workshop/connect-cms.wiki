@@ -42,7 +42,7 @@ php -r "if (hash_file('SHA384', 'composer-setup.php') === 'ハッシュ値はcom
 php -d allow_url_fopen=1 composer-setup.php
 php -r "unlink('composer-setup.php');"
 
-php composer.phar install
+php -d allow_url_fopen=1 composer.phar install
 ```
 
 ## apache settings(apache設定)
