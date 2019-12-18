@@ -1,0 +1,41 @@
+* Update(アップデート)
+  * [git pull](#git-pull)
+  * [Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)](#download-the-latest-library-using-composercomposerで利用ライブラリの最新をダウンロード)
+  * Laravel
+    * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
+    * [Data import with seeder(seederでデータインポート)](#data-import-with-seederseederでデータインポート)
+  * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
+
+# Update(アップデート)
+
+## git pull
+
+```
+cd /var/www/html/connect-cms/
+git pull
+```
+
+## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
+
+```
+cd /var/www/html/connect-cms/
+php -d allow_url_fopen=1 composer.phar install
+```
+
+## Laravel
+
+### DB migration(DBマイグレーション)
+
+```
+# php artisan migrate
+```
+
+### Data import with seeder(seederでデータインポート)
+
+```
+# php artisan db:seed
+```
+
+## Check site display(サイト表示確認)
+
+http://localhost:8000
