@@ -40,5 +40,5 @@ php -d allow_url_fopen=1 composer.phar install
 
 http://localhost:8000
 
-// If an error occurs, delete all DB tables, and then re-execute "DB migration" and "Data import with seeder"
+// If an error occurs, delete all DB tables, and then re-execute "DB migration" and "Data import with seeder"<br>
 // エラーが出る場合、DBテーブルを全削除後、「DBマイグレーション」「seederでデータインポート」を再実行すると動作する
