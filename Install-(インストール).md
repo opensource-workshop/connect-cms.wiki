@@ -17,6 +17,7 @@
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
     * [Initial data import with seeder(seederで初期データインポート)](#initial-data-import-with-seederseederで初期データインポート)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
+    * [Initial login ID(初期ログインID)](initial-login-id初期ログインID)
 
 # Installation(インストール作業)
 
@@ -112,3 +113,6 @@ DB_PASSWORD=secret        ← Same as above(同上)
 
 http://localhost:8000
 
+### Initial login ID(初期ログインID)
+
+https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php
