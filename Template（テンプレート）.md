@@ -27,6 +27,6 @@
 ### 設定画面イメージ 
   
 * PCでの広い画面表示  
-  
+  ![](<img src="https://github.com/opensource-workshop/connect-cms/wiki/images/setting_form_ex_pc.png">)
 * 狭い幅での画面表示 
 PCでブラウザ幅を狭くした場合 or フレーム幅を小さく設定した場合 or 左もしくは右エリアに配置した場合  
