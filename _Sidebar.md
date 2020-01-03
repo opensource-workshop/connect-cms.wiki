@@ -23,5 +23,6 @@
   * [[Basic function（基本の関数）]]
   * [[Opac（蔵書管理）]]
   * [[OpeningCalendar（開館カレンダー）]]
+  * [[Template（テンプレート）]]
 * WYSIWYG
   * [[WYSIWYG]]
