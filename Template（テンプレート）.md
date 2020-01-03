@@ -8,7 +8,7 @@
 ※ 画面内容  
 @endsection  
   
-### 設定画面用設定メニューテンプレート  
+### 設定画面用テンプレート  
   
 * 継承（最初に指定）  
 @extends('core.cms_frame_base_setting')  
@@ -23,3 +23,10 @@
 @section("plugin_setting_$frame->id")  
     画面内容  
 @endsection  
+
+### 設定画面イメージ 
+  
+* PCでの広い画面表示  
+  
+* 狭い幅での画面表示 
+PCでブラウザ幅を狭くした場合 or フレーム幅を小さく設定した場合 or 左もしくは右エリアに配置した場合  
