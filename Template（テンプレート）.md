@@ -32,5 +32,6 @@
   　使用例としてはサイト内検索プラグイン（search）がわかりやすいかと思います。  
   ![Connect-CMS logo](https://github.com/opensource-workshop/connect-cms/wiki/images/setting_form_ex_pc.png)
 * 狭い幅での画面表示 
-  PCでブラウザ幅を狭くした場合 or フレーム幅を小さく設定した場合 or 左もしくは右エリアに配置した場合  
+  　PCでブラウザ幅を狭くした場合 or フレーム幅を小さく設定した場合 or 左もしくは右エリアに配置した場合  
+  　bootstrap グリッドシステムでPC（広い幅）と同じタグでキャプションと項目を縦に並べ替えるようになっています。  
   <img src="https://github.com/opensource-workshop/connect-cms/wiki/images/setting_form_ex_narrow.png" width=300>  
