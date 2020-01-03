@@ -3,8 +3,8 @@
 * 継承（最初に指定）  
 @extends('core.cms_frame_base')  
 
-* 画面内容を@section で囲む。セクション指定は "plugin_contsnts_$frame->id"  
-@section("plugin_contsnts_$frame->id")  
+* 画面内容を@section で囲む。セクション指定は "plugin_contents_$frame->id"  
+@section("plugin_contents_$frame->id")  
 ※ 画面内容  
 @endsection  
   
