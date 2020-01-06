@@ -27,3 +27,4 @@
 * WYSIWYG
   * [[WYSIWYG]]
 * Programing tips
+  * [[Laravel method tips]]
