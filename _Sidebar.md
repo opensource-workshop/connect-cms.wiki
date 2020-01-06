@@ -28,3 +28,4 @@
   * [[WYSIWYG]]
 * Programing tips
   * [[Laravel method tips]]
+  * [[Laravel reference pages]]
