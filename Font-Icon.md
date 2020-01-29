@@ -44,3 +44,6 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * Error（エラー）  
 `<i class="fas fa-exclamation-triangle"></i>`  
 [https://fontawesome.com/icons/exclamation-triangle?style=solid](https://fontawesome.com/icons/exclamation-triangle?style=solid)  
+  
+* unicode）  
+[https://fontawesome.com/cheatsheet?from=io](https://fontawesome.com/cheatsheet?from=io)  
