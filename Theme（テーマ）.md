@@ -25,3 +25,10 @@ Settings are reflected in the lower hierarchy of this page.
 ### Development（開発中）  
 * Theme input please directory name text.Goal is selectable.  
 （現在は、テーマにディレクトリ名を入力してください。目標は選択可能方式です。）
+
+### Color 
+<table>
+<tr>
+<th>Primary</th>
+</tr>
+</table>
