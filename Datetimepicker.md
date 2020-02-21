@@ -30,21 +30,15 @@ Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
             timepicker:false,
             dayViewHeaderFormat: 'YYYY MMM',
         });
-        /* datetimepickerの日付変わったらsubmit */
-        $("#date-{{$frame_id}}").on("change.datetimepicker", function (e) {
-            datetimepicker.submit();
-        });
     });
 </script>
 
-<form name="datetimepicker" method="get" action="{{url('/')}}/plugin/xxxxx/yyyy/{{$page->id}}/{{$frame_id}}">
-    <div class="input-group" id="date-{{$frame_id}}" data-target-input="nearest">
-        <input class="form-control datetimepicker-input" type="text" name="date" value="{{$date}}" data-target="#date-{{$frame_id}}">
-        <div class="input-group-append" data-target="#date-{{$frame_id}}" data-toggle="datetimepicker">
-            <div class="input-group-text"><i class="fa fa-calendar"></i></div>
-        </div>
+<div class="input-group" id="date-{{$frame_id}}" data-target-input="nearest">
+    <input class="form-control datetimepicker-input" type="text" name="date" value="{{$date}}" data-target="#date-{{$frame_id}}">
+    <div class="input-group-append" data-target="#date-{{$frame_id}}" data-toggle="datetimepicker">
+        <div class="input-group-text"><i class="fa fa-calendar"></i></div>
     </div>
-</form>
+</div>
 ```
 
 ## Screen
