@@ -25,7 +25,7 @@ Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
         /**
          * カレンダーボタン押下
          */
-        $('#date-{{$frame_id}}').datetimepicker({
+        $('#date{{$frame_id}}').datetimepicker({
             format: 'YYYY-MM-DD',
             timepicker:false,
             dayViewHeaderFormat: 'YYYY MMM',
@@ -33,9 +33,9 @@ Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
     });
 </script>
 
-<div class="input-group" id="date-{{$frame_id}}" data-target-input="nearest">
-    <input class="form-control datetimepicker-input" type="text" name="date" value="{{$date}}" data-target="#date-{{$frame_id}}">
-    <div class="input-group-append" data-target="#date-{{$frame_id}}" data-toggle="datetimepicker">
+<div class="input-group" id="date{{$frame_id}}" data-target-input="nearest">
+    <input class="form-control datetimepicker-input" type="text" name="date" value="{{$date}}" data-target="#date{{$frame_id}}">
+    <div class="input-group-append" data-target="#date{{$frame_id}}" data-toggle="datetimepicker">
         <div class="input-group-text"><i class="fa fa-calendar"></i></div>
     </div>
 </div>
