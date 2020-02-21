@@ -1,6 +1,6 @@
 ## Connect-cms lib path
 
-https://github.com/opensource-workshop/connect-cms/blob/master/public/js/tempusdominus-bootstrap-4/tempusdominus-bootstrap-4.min.js
+[public/js/tempusdominus-bootstrap-4/tempusdominus-bootstrap-4.min.js](https://github.com/opensource-workshop/connect-cms/blob/master/public/js/tempusdominus-bootstrap-4/tempusdominus-bootstrap-4.min.js)
 
 ## lib
 Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
