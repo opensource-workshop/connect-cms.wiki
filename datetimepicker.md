@@ -5,6 +5,18 @@ Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
 ## Usage
 
 ```html
+<style>
+/* datepickerの土日 */
+.datepicker-days th.dow:first-child,
+.datepicker-days td:first-child {
+    color: #c42626;
+}
+.datepicker-days th.dow:last-child,
+.datepicker-days td:last-child {
+    color: #005dbf;
+}
+</style>
+
 <script>
     $(function () {
         /**
