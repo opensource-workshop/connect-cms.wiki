@@ -47,3 +47,11 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
   
 * unicode）  
 [https://fontawesome.com/cheatsheet?from=io](https://fontawesome.com/cheatsheet?from=io)  
+
+## Connect-cms lib path
+
+[public/fontawesome](https://github.com/opensource-workshop/connect-cms/tree/master/public/fontawesome)
+
+## lib
+
+Font Awesome Free 5.12.0 by @fontawesome - https://fontawesome.com
