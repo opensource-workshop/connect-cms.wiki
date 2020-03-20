@@ -120,6 +120,11 @@ https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/De
 ---
 ## Directory install(ディレクトリにインストールする場合)
 
+Apache conf
+<pre>
+    Alias /dir_laravel "{install-laravel Path}\public"
+</pre>
+
 .htaccess
 <pre>
     # Redirect Trailing Slashes If Not A Folder...
