@@ -131,4 +131,6 @@ https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/De
 </pre>
 
 .env  
+<pre>
 APP_URL=http://jiten.localhost/dir_laravel
+</pre>
