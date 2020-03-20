@@ -4,8 +4,11 @@
 app/Plugins/Hook/User/{プラグイン名}/{プラグイン名}{メソッド名}{Hook}.php  
 例）  
 app/Plugins/Hook/User/Databases/DatabasesDetailHook.php  
-  
-`class DatabasesDetailHook extends UserHookBase
+
+### フック・プラグイン  
+
+<pre>
+class DatabasesDetailHook extends UserHookBase
 {
     /* オブジェクト変数 */
 
@@ -40,4 +43,23 @@ app/Plugins/Hook/User/Databases/DatabasesDetailHook.php
         return $hook;
     }
 }
-`
+</pre>
+
+### 画面  
+<pre>
+{{--
+ * 詳細表示画面テンプレート。
+ *
+ * @author 永原　篤 <nagahara@opensource-workshop.jp>, 井上 雅人 <inoue@opensource-workshop.jp / masamasamasato0216@gmail.com>
+ * @copyright OpenSource-WorkShop Co.,Ltd. All Rights Reserved
+ * @category データベース・プラグイン
+ --}}
+@extends('core.cms_frame_base')
+
+@section("plugin_contents_$frame->id")
+
+@php
+// ここで、$hookにデータがきます。
+print_r($hook);
+@endphp
+</pre>
