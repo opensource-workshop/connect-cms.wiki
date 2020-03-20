@@ -116,3 +116,19 @@ http://localhost:8000
 ### Initial login ID(初期ログインID)
 
 https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php
+
+---
+## Directory install(ディレクトリにインストールする場合)
+
+.htaccess
+<pre>
+    # Redirect Trailing Slashes If Not A Folder...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+#    RewriteRule ^ %1 [L,R=301]
+    RewriteRule ^(.*)/$ /dir_laravel/$1 [L,R=301]
+    RewriteBase /dir_laravel
+</pre>
+
+.env  
+APP_URL=http://jiten.localhost/dir_laravel
