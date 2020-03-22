@@ -27,6 +27,7 @@
 * WYSIWYG
   * [[WYSIWYG]]
 * Session
+  * [[Session]]
 * Programing tips
   * [[Laravel method tips]]
   * [[Laravel reference pages]]
