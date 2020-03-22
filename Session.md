@@ -1,3 +1,5 @@
 ## Session rule
   
-Plugin[{Plugin-name}][{Variable-name}][{Frame-ID}] = value
+plugin[{plugin-name}][{variable-name}][{frame-id}] = value  
+ex.  
+plugin[databases][page-no] = View page No  
