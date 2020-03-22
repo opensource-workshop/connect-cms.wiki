@@ -1,5 +1,6 @@
 ## Session rule
+### Common session  
+page_no.{$frame_id} = {$page_no}  
   
-plugin[{plugin-name}][{variable-name}][{frame-id}] = value  
-ex.  
-plugin[databases][page-no] = View page No  
+ex.(page=2)  
+page_no.111 = 2  
