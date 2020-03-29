@@ -13,7 +13,7 @@
 * Design
   * [[Theme（テーマ）]]
   * [[Font-Icon]]
-  * [[Other（その他デザイン関係）]]
+  * [[Button（ボタン）]]
 * Multi Language
   * [[Multi Language]]
 * Policies  
