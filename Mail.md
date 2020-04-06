@@ -1,6 +1,6 @@
-## Sample
-
 （英語準備中）
+
+## Sample
 
 ### .env
 
