@@ -33,3 +33,4 @@
   * [[Laravel reference pages]]
   * [[Datetimepicker]]
   * [[Hook（処理のフック）]]
+  * [[Mail]]
