@@ -35,5 +35,9 @@ class HogePlugin extends UserPluginBase
     }
 ```
 
-## 参照
+## reference(参照・参考)
+
 https://github.com/opensource-workshop/connect-cms/blob/master/app/Mail/ConnectMail.php
+
+Laravel 5.5 メール - メール送信<br>
+https://readouble.com/laravel/5.5/ja/mail.html#sending-mail
