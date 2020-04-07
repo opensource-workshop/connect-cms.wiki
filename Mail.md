@@ -1,10 +1,9 @@
-（英語準備中）
 
 ## Sample
 
 ### .env
 
-// php mail()でメール送信する設定
+// Setting to send mail with php mail() (php mail()でメール送信する設定)
 ```
 MAIL_DRIVER=sendmail
 MAIL_HOST=
@@ -35,7 +34,7 @@ class HogePlugin extends UserPluginBase
     }
 ```
 
-## reference(参照・参考)
+## Reference(参照・参考)
 
 https://github.com/opensource-workshop/connect-cms/blob/master/app/Mail/ConnectMail.php
 
