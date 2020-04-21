@@ -1,9 +1,32 @@
 ### プラグイン・テンプレート  
   
+* プラグイン・テンプレートとは  
 各プラグインは、画面用のプログラムとしてテンプレートを持ちます。  
 プラグインのテンプレートは以下の場所になります。  
-resources/views/plugins/user/{plugin_name}/
- 
+resources/views/plugins/user/{plugin_name}/  
+例）メニュープラグインの場合  
+resources/views/plugins/user/menu/  
+  
+* テンプレートのフォルダ  
+プラグインは、複数のテンプレートを持つことができます。 
+これにより、配置した場所ごとに、レイアウトを変えることが可能になります。  
+  
+* デフォルトのテンプレートのフォルダ  
+プラグイン・テンプレートのデフォルトは default フォルダです。  
+例）メニュープラグインの場合  
+resources/views/plugins/user/menu/default  
+  
+* template.ini  
+テンプレート・フォルダにはtemplate.ini を記載してください。  
+template.ini は以下のようにテンプレート名とプラグイン編集で選択する際の順番を記載します。  
+テンプレート名を日本語で記載する場合は、文字コードをUTF-8 にしてください。　　
+<pre>
+[base]
+template_name = default
+display_sequence = 1
+</pre>
+
+
 
 ### 一般ユーザ向けテンプレート  
   
