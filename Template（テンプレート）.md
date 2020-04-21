@@ -16,6 +16,9 @@ resources/views/plugins/user/menu/
 例）メニュープラグインの場合  
 resources/views/plugins/user/menu/default  
   
+* テンプレートのフォルダを追加する  
+テンプレートのフォルダを追加して、新しいテンプレートを作成することができます。  
+
 * template.ini  
 テンプレート・フォルダにはtemplate.ini を記載してください。  
 template.ini は以下のようにテンプレート名とプラグイン編集で選択する際の順番を記載します。  
@@ -26,8 +29,14 @@ template_name = default
 display_sequence = 1
 </pre>
 
-
-
+* テンプレート内ファイルの参照関係  
+各テンプレート・フォルダに必要な画面用ファイルがない場合は、default テンプレートのファイルが参照されます。  
+メニューテンプレートの breadcrumbs（パンくず）を見てください。  
+resources/views/plugins/user/menus/breadcrumbs  
+default テンプレートにある menus_select.blade.php などがありません。  
+多くの場合、テンプレートの作成やカスタマイズは、一般ユーザの見た目を変更するためのものでしょう。  
+そのため、プラグインの編集画面などは追加したテンプレート・フォルダにはコピーせず、default のものを参照するようにすることで、システムのメンテナンス性が向上するように設計されています。  
+  
 ### 一般ユーザ向けテンプレート  
   
 * 継承（最初に指定）  
