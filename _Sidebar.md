@@ -29,6 +29,7 @@
 * Session
   * [[Session]]
 * Programing tips
+  * [[Rule]]
   * [[Laravel method tips]]
   * [[Laravel reference pages]]
   * [[PHP]]
