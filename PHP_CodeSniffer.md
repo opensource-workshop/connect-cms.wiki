@@ -18,6 +18,21 @@ composer phpcs
 php composer.phar phpcs
 ```
 
+#### Reporting
+
+```
+// 要約レポート
+./vendor/bin/phpcs --standard=phpcs.xml -s --report=summary --no-colors ./ > phpcs_after_summary.log
+
+// ソース（指摘要約）レポート
+// PHP_CodeSnifferは、ファイルで検出された最も一般的なエラーを示す概要レポートを出力できるため、改善のためにコーディング標準の特定の部分を対象にすることができます。
+./vendor/bin/phpcs --standard=phpcs.xml --report=source --no-colors ./ > phpcs_after_source.log
+
+// コードレポート
+// PHP_CodeSnifferは、各エラーと警告のコードスニペットを示し、違反が発生したコンテキストを示すレポートを出力できます。
+./vendor/bin/phpcs --standard=phpcs.xml -s --report=code
+```
+
 ## PHP_CodeSnifferの指摘内容を自動的に修正する
 
 PHP_CodeSnifferで`PHPCBF CAN FIX THE x MARKED SNIFF VIOLATIONS AUTOMATICALLY` と表示された部分は、自動修正可能です。
@@ -37,4 +52,6 @@ php composer.phar phpcbf
 
 ## 参考
 
-[LaravelにPHP_CodeSnifferを導入しコーディング規約（PSR）に沿った記述を行う](https://www.ritolab.com/entry/188)
+* [LaravelにPHP_CodeSnifferを導入しコーディング規約（PSR）に沿った記述を行う](https://www.ritolab.com/entry/188)<br>
+* [PHP_CodeSniffer/wiki/Reporting](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting)
+
