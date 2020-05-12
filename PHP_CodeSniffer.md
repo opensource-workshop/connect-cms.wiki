@@ -18,19 +18,19 @@ composer phpcs
 php composer.phar phpcs
 ```
 
-#### Reporting
+#### (Options) Reporting
 
 ```
 // 要約レポート
-./vendor/bin/phpcs --standard=phpcs.xml -s --report=summary --no-colors ./ > phpcs_after_summary.log
+./vendor/bin/phpcs --standard=phpcs.xml -s --report=summary ./
 
 // ソース（指摘要約）レポート
 // PHP_CodeSnifferは、ファイルで検出された最も一般的なエラーを示す概要レポートを出力できるため、改善のためにコーディング標準の特定の部分を対象にすることができます。
-./vendor/bin/phpcs --standard=phpcs.xml --report=source --no-colors ./ > phpcs_after_source.log
+./vendor/bin/phpcs --standard=phpcs.xml --report=source ./
 
 // コードレポート
 // PHP_CodeSnifferは、各エラーと警告のコードスニペットを示し、違反が発生したコンテキストを示すレポートを出力できます。
-./vendor/bin/phpcs --standard=phpcs.xml -s --report=code
+./vendor/bin/phpcs --standard=phpcs.xml -s --report=code ./
 ```
 
 ## PHP_CodeSnifferの指摘内容を自動的に修正する
