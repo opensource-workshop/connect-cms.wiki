@@ -11,4 +11,7 @@ If you get it from the database, see ExportFromNC3.
 [Description]  
 $ php artisan command:MigrationFromHttp {page_url} {page_id}  
 [ex.]  
-$ php artisan command:MigrationFromHttp https://xxxx.xx.xx/xxxx 10
+$ php artisan command:MigrationFromHttp https://xxxx.xx.xx/xxxx 10  
+  
+* data dir  
+storage/app/migration/{page_id}/  
