@@ -1,14 +1,17 @@
 ### Migration from NetCommons3 HTTP  
   
-* Migration overview  
-Import the HTML into Connect-CMS.  
+* Import overview  
+Turn NetCommons3 pages into HTML data for migration.  
+The data is taken from HTTP.  
+If you get it from the database, see ExportFromNC3.  
   
-* import procedure  
-1. Batch execution  
+* migration procedure  
+1. Page creation  
+2. Batch execution  
 [Description]  
-$ php artisan command:ImportHtml {page_url} {page_id}  
+$ php artisan command:MigrationFromHttp {page_url} {page_id}  
 [ex.]  
-$ php artisan command:ImportHtml 10  
+$ php artisan command:MigrationFromHttp https://xxxx.xx.xx/xxxx 10  
   
 * data dir  
 storage/app/migration/{page_id}/  
