@@ -53,8 +53,12 @@ php composer.phar phpcbf
 ## 参考
 
 * [LaravelにPHP_CodeSnifferを導入しコーディング規約（PSR）に沿った記述を行う](https://www.ritolab.com/entry/188)<br>
-* [PHP_CodeSniffer/wiki/Reporting](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting)
-    * Reportingオプションの公式ドキュメント
-* [PHP_CodeSniffer/wiki/Annotated-Ruleset](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)
-    * phpcs.xmlの書き方の公式ドキュメント
+* Reporting
+    * [PHP_CodeSniffer/wiki/Reporting](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting)
+        * Reportingオプションの公式ドキュメント
+* phpcs.xml
+    * [PHP_CodeSniffer/wiki/Annotated-Ruleset](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)
+        * phpcs.xmlの書き方の公式ドキュメント
+    * [phpcs.xml.dist](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/phpcs.xml.dist)
+        * phpcs.xmlサンプル
 
