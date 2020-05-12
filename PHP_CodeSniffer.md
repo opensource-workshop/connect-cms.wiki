@@ -1,6 +1,9 @@
 // phpcsのルール<br>
 [/phpcs.xml](https://github.com/opensource-workshop/connect-cms/blob/master/phpcs.xml)
 
+### 前作業
+[Connect-CMSの最新版にアップデートする](https://github.com/opensource-workshop/connect-cms/wiki/Update-%28アップデート%29)
+
 ### PHP_CodeSniffer実行
 ```
 // プロジェクトルートへ移動
@@ -11,9 +14,11 @@ cd /path/to/laravel
 
 // composerコマンドでPHP_CodeSniffer実行（上記と同等）
 composer phpcs
+// or
+php composer.phar phpcs
 ```
 
-## コーディング標準の違反を自動的に修正する
+## PHP_CodeSnifferの指摘内容を自動的に修正する
 
 PHP_CodeSnifferで`PHPCBF CAN FIX THE x MARKED SNIFF VIOLATIONS AUTOMATICALLY` と表示された部分は、自動修正可能です。
 
@@ -26,6 +31,8 @@ cd /path/to/laravel
 
 // composerコマンドでphpcbf 実行（上記と同等）
 composer phpcbf
+// or
+php composer.phar phpcbf
 ```
 
 ## 参考
