@@ -40,5 +40,6 @@
   * [[Pull-Request（Web画面上）]]
 * MIgration
   * [[CaptureFromNC3]]（NC3画面から）
+  * [[Import HTML Page]]
 * Other
   * [[Link]]
