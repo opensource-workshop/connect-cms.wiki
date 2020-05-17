@@ -1,6 +1,6 @@
 Programing tips composer.
 
-* composer scriptsの説明表示
+* composer scriptsで定義されているコマンドを表示
   * `composer run-script --list`
 
 ## 参考
