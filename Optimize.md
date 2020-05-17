@@ -1,6 +1,6 @@
 Programing tips artisan optimize and composer optimize.
 
-## 結論
+# 結論
 
 実行コマンド
 ```
@@ -15,6 +15,10 @@ php artisan optimize
 composer dump-autoload -o
 ```
 
+`-o`は`--optimize`の省略形です<br>
+Connect-CMS(Laravel)は、デフォルトからcomposer.jsonに`"optimize-autoloader": true`を設定しているため、<br>
+`composer install or update`コマンドを実行時に、`composer dump-autoload -o`が実行されます。<br>
+
 ## (Laravel) artisan optimize
 
 laravelのキャッシュクリア、まとめて実行するコマンドありました。
@@ -22,7 +26,7 @@ laravelのキャッシュクリア、まとめて実行するコマンドあり�
 php artisan optimize
 ```
 
-ただし、laravel 5.5まで。5.6で削除されました。<br>
+ただし、laravel 5.5まで。**5.6で削除されました。** <br>
 optimizeで実行されるコマンドは下記
 ```
 php artisan view:clear
@@ -37,6 +41,11 @@ php artisan route:cache
 
 ## 参考
 
-* [Laravel 5.6 アップグレードガイド](https://readouble.com/laravel/5.6/ja/upgrade.html)
 * [Laravel キャッシュクリア＆最適化 - qiita](https://qiita.com/ucan-lab/items/c1e561d20cc591966c25)
-* [Autoloader Optimization - Composer](https://getcomposer.org/doc/articles/autoloader-optimization.md)
+* `php artisan optimize`は5.6で削除されました。
+  * [Laravel 5.6 アップグレードガイド](https://readouble.com/laravel/5.6/ja/upgrade.html)
+* Composer
+  * [Autoloader Optimization Level 1: Class map generation - Composer](https://getcomposer.org/doc/articles/autoloader-optimization.md#optimization-level-1-class-map-generation)
+  * デフォルトからcomposer.jsonに`"optimize-autoloader": true`を設定
+    * https://github.com/opensource-workshop/connect-cms/blob/master/composer.json#L65
+    * https://github.com/laravel/laravel/blob/5.5/composer.json#L55
