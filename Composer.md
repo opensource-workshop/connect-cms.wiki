@@ -5,6 +5,18 @@ Programing tips composer.
 * composer.jsonのscripts定義は、`./vendor/bin`にパスが通っている。そのため、省略できる。
   * windowsでもLinuxでもcomposer scriptsを実行させるには、省略して書く。`./vendor/bin/phpcs`と記載するとwindowsのpower shellではエラーになる
 
+## Ex Commonds
+
+```
+// composerコマンドでPHP_CodeSniffer実行（上記と同等）
+composer phpcs
+// or
+php composer.phar phpcs
+
+// composerコマンドで色付き(Only Linux)
+composer phpcs -- --colors
+```
+
 ## 参考
 
 * [Scripts - Composer](https://getcomposer.org/doc/articles/scripts.md#writing-custom-commands)
