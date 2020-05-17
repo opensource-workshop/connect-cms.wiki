@@ -16,6 +16,9 @@ cd /path/to/laravel
 composer phpcs
 // or
 php composer.phar phpcs
+
+// composerコマンドでPHP_CodeSniffer実行, 色付き（Linux Only）
+composer phpcs-color
 ```
 
 #### Options
