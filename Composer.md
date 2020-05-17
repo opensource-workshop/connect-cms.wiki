@@ -15,6 +15,8 @@ php composer.phar phpcs
 
 // composerコマンドで色付き(Only Linux)
 composer phpcs -- --colors
+// or
+composer phpcs-color
 ```
 
 ## 参考
