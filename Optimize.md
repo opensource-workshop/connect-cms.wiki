@@ -49,3 +49,4 @@ php artisan route:cache
   * デフォルトからcomposer.jsonに`"optimize-autoloader": true`を設定
     * https://github.com/opensource-workshop/connect-cms/blob/master/composer.json#L65
     * https://github.com/laravel/laravel/blob/5.5/composer.json#L55
+  * [composer installをproduct環境で使う際はoptimize-autoloaderオプションを使おう](http://dekokun.github.io/posts/2014-06-22.html)
