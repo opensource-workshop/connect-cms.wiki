@@ -18,6 +18,7 @@ composer dump-autoload -o
 `-o`は`--optimize`の省略形です<br>
 Connect-CMS(Laravel)は、デフォルトからcomposer.jsonに`"optimize-autoloader": true`を設定しているため、<br>
 `composer install or update`コマンドを実行時に、`composer dump-autoload -o`が実行されます。<br>
+※ `composer dump-autoload -o`は `composer.json`に`"autoload"`の定義があれば有効。ないと、効果なしです。<br>
 
 ## (Laravel) artisan optimize
 
