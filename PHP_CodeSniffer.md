@@ -18,7 +18,7 @@ composer phpcs
 php composer.phar phpcs
 ```
 
-#### (Options) Reporting
+#### Options
 
 ```
 // 要約レポート
@@ -31,6 +31,12 @@ php composer.phar phpcs
 // コードレポート
 // PHP_CodeSnifferは、各エラーと警告のコードスニペットを示し、違反が発生したコンテキストを示すレポートを出力できます。
 ./vendor/bin/phpcs --standard=phpcs.xml -s --report=code ./
+
+// 色付き(Only Linux)
+./vendor/bin/phpcs --standard=phpcs.xml -s --report=code --colors ./
+
+// composerコマンドで色付き(Only Linux)
+composer phpcs -- --colors
 ```
 
 ## PHP_CodeSnifferの指摘内容を自動的に修正する
@@ -53,12 +59,10 @@ php composer.phar phpcbf
 ## 参考
 
 * [LaravelにPHP_CodeSnifferを導入しコーディング規約（PSR）に沿った記述を行う](https://www.ritolab.com/entry/188)<br>
-* Reporting
+* PHPCS Reporting
     * [PHP_CodeSniffer/wiki/Reporting](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting)
         * Reportingオプションの公式ドキュメント
 * phpcs.xml
-    * [PHP_CodeSniffer/wiki/Annotated-Ruleset](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)
-        * phpcs.xmlの書き方の公式ドキュメント
-    * [phpcs.xml.dist](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/phpcs.xml.dist)
-        * phpcs.xmlサンプル
-
+    * [PHP_CodeSniffer/wiki/Annotated-Ruleset (phpcs.xmlの書き方の公式ドキュメント)](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)
+    * [phpcs.xml.dist (phpcs.xmlサンプル)](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/phpcs.xml.dist)
+* [Scripts - Composer](https://getcomposer.org/doc/articles/scripts.md#writing-custom-commands)
