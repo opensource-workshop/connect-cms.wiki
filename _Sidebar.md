@@ -40,6 +40,7 @@
   * [[SQL]]
   * [[Pull-Request（Web画面上）]]
   * [[Post]]
+  * [[Optimize]]
 * MIgration
   * [[CaptureFromNC3]]（NC3画面から）
   * [[Import HTML Page]]
