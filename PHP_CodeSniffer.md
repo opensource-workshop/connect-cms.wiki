@@ -63,9 +63,9 @@ php composer.phar phpcbf
 
 * [LaravelにPHP_CodeSnifferを導入しコーディング規約（PSR）に沿った記述を行う](https://www.ritolab.com/entry/188)<br>
 * PHPCS Reporting
-    * [PHP_CodeSniffer/wiki/Reporting](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting)
-        * Reportingオプションの公式ドキュメント
+    * [PHP_CodeSniffer/wiki/Reporting (Reportingオプションの公式ドキュメント)](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting)
 * phpcs.xml
     * [PHP_CodeSniffer/wiki/Annotated-Ruleset (phpcs.xmlの書き方の公式ドキュメント)](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)
+    * [PHP_CodeSniffer/wiki/Customisable-Sniff-Properties (phpcsチェックルール一覧の公式ドキュメント)](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties)
     * [phpcs.xml.dist (phpcs.xmlサンプル)](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/phpcs.xml.dist)
 * [Scripts - Composer](https://getcomposer.org/doc/articles/scripts.md#writing-custom-commands)
