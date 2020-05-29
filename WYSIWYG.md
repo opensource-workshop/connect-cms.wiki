@@ -5,3 +5,7 @@
 ### TintMCE  
 * valid_elements  
 <a href="https://www.tiny.cloud/docs-3x/reference/configuration/Configuration3x@valid_elements/" target="_blank">https://www.tiny.cloud/docs-3x/reference/configuration/Configuration3x@valid_elements/</a>
+
+### Connect-cms lib path
+
+[public/js/tinymce/tinymce.min.js](https://github.com/opensource-workshop/connect-cms/blob/master/public/js/tinymce/tinymce.min.js)
