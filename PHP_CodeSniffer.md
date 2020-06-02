@@ -19,6 +19,9 @@ php composer.phar phpcs
 
 // composerコマンドでPHP_CodeSniffer実行, 色付き（Linux Only）
 composer phpcs-color
+
+// composerコマンドで任意のファイル or ディレクトリでPHP_CodeSniffer実行（下記パス指定は例です。任意に変更してください）
+composer phpcs-any -- app/Plugins/User/Blogs/BlogsPlugin.php
 ```
 
 #### Options
@@ -57,6 +60,9 @@ cd /path/to/laravel
 composer phpcbf
 // or
 php composer.phar phpcbf
+
+// composerコマンドで任意のファイル or ディレクトリでphpcbf実行（下記パス指定は例です。任意に変更してください）
+composer phpcbf-any -- app/Plugins/User/Blogs/BlogsPlugin.php
 ```
 
 ## 参考
