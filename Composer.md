@@ -77,9 +77,9 @@ https://packagist.org/packages/laravel/laravel
 ## ファイル説明
 
 * composer.json：composerの定義ファイル。これを基にダウンロードしてくる
-  * [connect-cmsのcomposer.json](https://github.com/opensource-workshop/connect-cms/blob/master/composer.json)
+  * [connect-cms/composer.json](https://github.com/opensource-workshop/connect-cms/blob/master/composer.json)
 * composer.lock：composerでダウンロードしたバージョンを記録したファイル。これを共有することで、プロジェクトのメンバーと同一バージョンをそろえる事ができる
-  * [connect-cmsのcomposer.lock](https://github.com/opensource-workshop/connect-cms/blob/master/composer.lock)
+  * [connect-cms/composer.lock](https://github.com/opensource-workshop/connect-cms/blob/master/composer.lock)
 
 ## コマンド
 
