@@ -11,7 +11,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/package.json
 |"cross-env": "^5.2.0",  | △ ※5.2にupdate          | OSごとの環境変数設定の違いを吸収 |  | [環境変数設定は基本cross-envだけどたまにenv-cmdも使う - Qiita](https://qiita.com/noonworks/items/179c71deaf3280fa5a1e)
 |"jquery": "^3.2",       | ○                        | JSフレームワーク | bootstrap v4
 |"laravel-mix": "^1.0",  | △ ※1.0にダウングレード? | ビルドツール     |                 | [Laravel Mixとは？webpackをより便利に、簡単に。Laravel以外でも使えるよ。 - Qiita](https://qiita.com/minato-naka/items/bfc3bbd9a388084e6f17)
-|"lodash": "^4.17.4",    | ○                        | JSの便利な関数ライブラリ |         | [【JavaScript】lodashの使い方 - Qiita](https://qiita.com/sitilma/items/a08e28def541c28458a0)
+|"lodash": "^4.17.4",    | ○                        | JSの便利な関数ライブラリ |         | [・Lodash Documentation](https://lodash.com/docs/4.17.15)<br> [・【JavaScript】lodashの使い方 - Qiita](https://qiita.com/sitilma/items/a08e28def541c28458a0) 
 |"vue": "^2.5.7"         | ○                        | JSフレームワーク
 
 ## dependencies
