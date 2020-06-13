@@ -61,7 +61,13 @@ https://getcomposer.org/download/
 ```
 php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 php -r "if (hash_file('SHA384', 'composer-setup.php') === 'ハッシュ値はcomposerのバージョン変わるたびに変わるので、https://getcomposer.org/download/を見てね') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+
+### カレントディレクトリにダウンロードする場合
 php -d allow_url_fopen=1 composer-setup.php
+
+### /usr/bin/composerとしてダウンロードする場合、composerコマンド利用可能になる (Only Linux)
+php -d allow_url_fopen=1 composer-setup.php --install-dir=/usr/bin --filename=composer
+
 php -r "unlink('composer-setup.php');"
 ```
 
