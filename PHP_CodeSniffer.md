@@ -4,6 +4,13 @@
 ### 前作業
 [Connect-CMSの最新版にアップデートする](https://github.com/opensource-workshop/connect-cms/wiki/Update-%28アップデート%29)
 
+> Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
+```
+php -d allow_url_fopen=1 composer.phar install
+// or 
+composer install
+```
+
 ### PHP_CodeSniffer実行
 ```
 // プロジェクトルートへ移動
