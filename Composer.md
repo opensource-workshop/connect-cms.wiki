@@ -1,4 +1,15 @@
-Programing tips composer.
+
+* [Programing tips composer.](#programing-tips-composer)
+  * [Ex Commonds](#ex-commonds)
+  * [参考](#参考)
+* [composer自体のインストール](#composer自体のインストール)
+  * [インストール](#インストール)
+  * [Composerのメインリポジトリ](#composerのメインリポジトリ)
+  * [ファイル説明](#ファイル説明)
+  * [コマンド](#コマンド)
+  * [参考](#参考-1)
+
+# Programing tips composer.
 
 * composer scriptsで定義されているコマンドを表示
   * `composer run-script --list`
@@ -25,3 +36,71 @@ composer phpcs-color
 * [composer.jsonのコマンド修正 phpcs/phpcbf powershell対応 - Pull Request - opensource-workshop/connect-cms](https://github.com/opensource-workshop/connect-cms/pull/325/files#diff-b5d0ee8c97c7abd7e3fa29b9a27d1780R56)
 * [connect-cms/composer.json](https://github.com/opensource-workshop/connect-cms/blob/master/composer.json#L56)
 
+# composer自体のインストール
+
+composerとは、PHPの依存管理ツールです。php版のyum, apt-getみたいなものです。
+
+利用すると、phpライブラリのバージョンアップに伴う入れ替えが楽々です。
+
+## インストール
+
+### Windows
+
+Manual DownloadのLatest Snapshotで`composer.phar`をダウンロードして配置
+
+https://getcomposer.org/download/
+
+### Linux
+
+コマンドでインストール。コマンドはリンク先を参照
+
+https://getcomposer.org/download/
+
+#### php.ini allow_url_fopen=0の時は、下記2行を-dオプションでphp_iniの値を指定する
+
+```
+php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php -r "if (hash_file('SHA384', 'composer-setup.php') === 'ハッシュ値はcomposerのバージョン変わるたびに変わるので、https://getcomposer.org/download/を見てね') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+php -d allow_url_fopen=1 composer-setup.php
+php -r "unlink('composer-setup.php');"
+```
+
+## Composerのメインリポジトリ
+
+ComposerのメインリポジトリはPackagistです。<br>
+`composer install`や`composer update`をすると、Packagistを見て該当バージョンをダウンロードしてきます。<br>
+
+#### 例
+
+https://packagist.org/packages/laravel/laravel
+
+## ファイル説明
+
+* composer.json：composerの定義ファイル。これを基にダウンロードしてくる
+* composer.lock：composerでダウンロードしたバージョンを記録したファイル。これを共有することで、プロジェクトのメンバーと同一バージョンをそろえる事ができる
+
+#### NetCommons3の定義ファイル
+
+* https://github.com/opensource-workshop/connect-cms/blob/master/composer.json
+* https://github.com/opensource-workshop/connect-cms/blob/master/composer.lock
+
+## コマンド
+
+##### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
+githubから最新のリリースバージョンを取得します。
+```
+$ php composer.phar install
+```
+
+
+##### // composer.jsonに記載されている内容で、本番運用で開発ライブラリ不要の時は`--no-dev`付ける
+本番運用ならこっち。開発ライブラリ（phpunit等）を入れないバージョン
+```
+$ php -d allow_url_fopen=1 composer.phar install --no-dev
+```
+
+## 参考
+
+* https://getcomposer.org/doc/03-cli.md#install-i
+* https://getcomposer.org/doc/03-cli.md#require
+* [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
