@@ -42,6 +42,7 @@
   * [[Post]]
   * [[Optimize]]
   * [[Composer]]
+  * [[package.json]]
 * MIgration
   * [[CaptureFromNC3]]（NC3画面から）
   * [[Import HTML Page]]
