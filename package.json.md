@@ -6,6 +6,31 @@ https://github.com/opensource-workshop/connect-cms/blob/master/package.json
 
 このプロパティがtrueになっていると、モジュールの公開ができない。公開しないプロジェクトは誤って公開しないようにtrueにしておく。
 
+## scripts
+
+任意のshell scriptを実行するエイリアスコマンドを定義できる箇所です。
+
+Connect-CMSでは、Laravelと変わらずLaravel-mixのエイリアスコマンドが定義されています。
+
+jsとcssのフロント開発はコンパイルやminify化も含めて色々なソフトがありますが、LaravelではLaravel-mixという何かのラッパーライブラリが存在しています。この何かが実はwebpackなのですが、これとLaravelの橋渡しをしているのがLaravel-mixです。そしてコンパイルコマンド叩いた時のコンパイル元ファイル（左）と吐き出し先（右）を定義したものが下記です。
+
+https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
+
+コンパイル系のコマンドはなんだ？というところが下記になります。これらを実行するにはランタイム環境としてnpm(node.js)をインストール & `npm install`する必要があります。
+
+| エイリアス      | コマンド            | 説明 
+| -------------- | ------------------- | ---
+| dev         | npm run dev         | `npm run development` コマンドの短縮形
+| development | npm run development |  ある程度、開発が進んだ用。debugモードで動かしたい時とか用
+| watch       | npm run watch       |  ? 
+| watch-poll  | npm run watch-poll  |  `npm run watch` のオプション`--watch-poll`付
+| hot         | npm run hot         |  ローカル用。コーディング時用。ローカルで叩いておくとプロセスが常駐してくれてjsやcssファイル等の編集＆保存時、自動でコンパイルしてpublic配下にデプロイ（ホットリロード）までしてくれます
+| prod        | npm run prod        | `npm run production` コマンドの短縮形
+| production  | npm run production  |  プロダクション（本番）環境用。minify化圧縮されます。テストが終わったらこのコマンド叩いた版のpublicディレクトリ配下をmasterリポジトリにコミットします。
+
+
+
+
 ## devDependencies
 
 | npmライブラリ          | laravel標準○×           | 機能     | 依存関係 | 参考URL
