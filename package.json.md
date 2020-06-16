@@ -22,7 +22,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 | -------------- | ------------------- | ---
 | dev         | npm run dev         | `npm run development` コマンドの短縮形
 | development | npm run development |  ある程度、開発が進んだ用。debugモードで動かしたい時とか用
-| watch       | npm run watch       |  自動書き出しを設定しています。javascript は触ってませんが、これで作成すると以下のことができます。(css ファイルを １つにまとめられる。scss ファイルを変更するたびにすぐに反映してくれる。bootstrap のスタイルを上書きできる。)
+| watch       | npm run watch       |  自動書き出しを設定しています。javascript は触ってませんが、これで作成すると以下のことができます。(css ファイルを １つにまとめられる。scss ファイルを変更するたびにすぐに反映してくれる。bootstrap のスタイルを上書きできる。)<br>`npm run watch` は ファイルを監視して、`npm run dev` を起動してる感じ。
 | watch-poll  | npm run watch-poll  |  `npm run watch` のオプション`--watch-poll`付
 | hot         | npm run hot         |  ローカル用。コーディング時用。ローカルで叩いておくとプロセスが常駐してくれてjsやcssファイル等の編集＆保存時、自動でコンパイルしてpublic配下にデプロイ（ホットリロード）までしてくれます
 | prod        | npm run prod        | `npm run production` コマンドの短縮形
