@@ -18,6 +18,7 @@
     * [Initial data import with seeder(seederで初期データインポート)](#initial-data-import-with-seederseederで初期データインポート)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
     * [Initial login ID(初期ログインID)](#initial-login-id初期ログインID)
+  * [Directory install(ディレクトリにインストールする場合)](#directory-installディレクトリにインストールする場合)
 
 # Installation(インストール作業)
 
@@ -122,7 +123,12 @@ https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/De
 
 Apache conf
 <pre>
-    Alias /dir_laravel "{install-laravel Path}\public"
+    Alias /dir_laravel "{install-laravel Path}/public"
+
+    <Directory "{install-laravel Path}/public">
+        AllowOverride All
+        Require all granted
+    </Directory>
 </pre>
 
 .htaccess
