@@ -1,5 +1,17 @@
 NetCommons2 からの移行について  
   
+### .env
+\# migration option (NetCommons2)  
+NC2_DB_CONNECTION=mysql  
+NC2_DB_HOST=127.0.0.1  
+NC2_DB_PORT=3306  
+NC2_DB_DATABASE=nc2_db  
+NC2_DB_USERNAME=nc_user  
+NC2_DB_PASSWORD=nc2_password  
+NC2_DB_PREFIX=nc_  
+NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\  
+上記のように、.env に移行元のNC2 情報を設定する。  
+  
 ### NC2 からエクスポートの実行  
 $ php artisan command:ExportNc2 all  
 $ php artisan command:ExportNc2 uploads  
