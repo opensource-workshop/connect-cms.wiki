@@ -2,6 +2,8 @@ NetCommons2 からの移行について
   
 ### .env
 \# migration option (NetCommons2)  
+MIGRATION_JOB_MONITOR=true  
+MIGRATION_JOB_LOG=true  
 NC2_DB_CONNECTION=mysql  
 NC2_DB_HOST=127.0.0.1  
 NC2_DB_PORT=3306  
