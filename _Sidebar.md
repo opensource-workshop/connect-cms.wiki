@@ -44,6 +44,7 @@
   * [[Composer]]
   * [[package.json]]
 * MIgration
+  * [[Migration from NC2]]
   * [[CaptureFromNC3]]（NC3画面から）
   * [[Import HTML Page]]
 * Other
