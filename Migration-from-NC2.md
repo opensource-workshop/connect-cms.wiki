@@ -15,14 +15,14 @@ NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\
 上記のように、.env に移行元のNC2 情報を設定する。  
   
 ### NC2 からエクスポートの実行  
-$ php -d memory_limit=512M artisan command:ExportNc2 all  
-$ php -d memory_limit=512M artisan command:ExportNc2 uploads  
-$ php -d memory_limit=512M artisan command:ExportNc2 categories  
-$ php -d memory_limit=512M artisan command:ExportNc2 users  
-$ php -d memory_limit=512M artisan command:ExportNc2 plugins all  
-$ php -d memory_limit=512M artisan command:ExportNc2 plugins blogs  
-$ php -d memory_limit=512M artisan command:ExportNc2 plugins databases  
-$ php -d memory_limit=512M artisan command:ExportNc2 pages  
+$ php -d memory_limit=512M artisan command:ExportNc2 all {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 uploads {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 categories {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 users {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 plugins all {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 plugins blogs {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 plugins databases {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 pages {redo}  
   
 ### インポートの実行  
 $ php artisan command:ImportSite all {redo}  
