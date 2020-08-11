@@ -14,6 +14,9 @@ NC2_DB_PREFIX=nc_
 NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\  
 上記のように、.env に移行元のNC2 情報を設定する。  
   
+### 書式  
+$ php artisan command:ExportNc2 対象 [redo(やり直し)]  
+　　
 ### NC2 からエクスポートの実行  
 $ php -d memory_limit=512M artisan command:ExportNc2 all {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 uploads {redo}  
@@ -24,6 +27,9 @@ $ php -d memory_limit=512M artisan command:ExportNc2 plugins blogs {redo}
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins databases {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 pages {redo}  
   
+### 書式  
+$ php artisan command:ImportSite 対象 [redo(やり直し)]  
+　　
 ### インポートの実行  
 $ php artisan command:ImportSite all {redo}  
 $ php artisan command:ImportSite uploads {redo}  
