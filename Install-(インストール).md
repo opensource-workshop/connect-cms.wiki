@@ -16,6 +16,7 @@
     * [Application key initialization(アプリケーションキーの初期化)](#application-key-initializationアプリケーションキーの初期化)
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
     * [Initial data import with seeder(seederで初期データインポート)](#initial-data-import-with-seederseederで初期データインポート)
+    * [Directory permissions(ディレクトリパーミッション)](#directory-permissionsディレクトリパーミッション)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
     * [Initial login ID(初期ログインID)](#initial-login-id初期ログインID)
   * [Directory install(ディレクトリにインストールする場合)](#directory-installディレクトリにインストールする場合)
@@ -109,6 +110,22 @@ DB_PASSWORD=secret        ← Same as above(同上)
 ```
 # php artisan db:seed
 ```
+
+### Directory permissions(ディレクトリパーミッション)
+
+`storage`ディレクトリと`bootstrap/cache`ディレクトリをWebサーバから書き込み可能にします。
+
+```
+cd /var/www/html/connect-cms/
+
+chown -R apache:apache storage
+chown -R apache:apache bootstrap/cache
+
+chmod -R u+wr storage
+chmod -R u+wr bootstrap/cache
+```
+
+
 
 ## Check site display(サイト表示確認)
 
