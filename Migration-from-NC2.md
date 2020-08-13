@@ -25,6 +25,7 @@ $ php -d memory_limit=512M artisan command:ExportNc2 users {redo}
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins all {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins blogs {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins databases {redo}  
+$ php -d memory_limit=512M artisan command:ExportNc2 plugins forms {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 pages {redo}  
   
 ### 書式  
@@ -38,6 +39,7 @@ $ php artisan command:ImportSite users {redo}
 $ php artisan command:ImportSite plugins all {redo}  
 $ php artisan command:ImportSite plugins blogs {redo}  
 $ php artisan command:ImportSite plugins databases {redo}  
+$ php artisan command:ImportSite plugins forms {redo}  
 $ php artisan command:ImportSite pages {redo}  
   
 ### 説明
