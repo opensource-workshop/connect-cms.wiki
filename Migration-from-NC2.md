@@ -50,3 +50,11 @@ $ php artisan command:ImportSite pages {redo}
 各コマンドの最後に redo をつけることで、データを消してやり直しします。  
 ページだけやり直したい。という場合は、ImportSite pages redo です。  
 ページのインポートには、フレーム、固定記事を含みます。  
+  
+### 追加設定
+migration\@addition 下に追加する。  
+  
+#### nc2_blocks  
+block_overwrite_[nc2_block_id].ini  でファイルを作成する。
+[nc2_block_id] の部分は可変  
+ファイルの内容は、変更したい部分のみ記述する。  
