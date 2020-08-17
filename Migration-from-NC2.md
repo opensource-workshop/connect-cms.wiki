@@ -52,9 +52,13 @@ $ php artisan command:ImportSite pages {redo}
 ページのインポートには、フレーム、固定記事を含みます。  
   
 ### 追加設定
-migration\@addition 下に追加する。  
+migration\@insert 下に追加する。  
+export した際にmigration\import 以下にデータが作成される。  
+追加データもmigration\import 以下と同じ構成でフォルダを作成し、移行データを配置する。  
+サンプルはapp/Traits/Migration/sample の下にあります。  
   
-#### nc2_blocks  
-block_overwrite_[nc2_block_id].ini  でファイルを作成する。
-[nc2_block_id] の部分は可変  
-ファイルの内容は、変更したい部分のみ記述する。  
+### 変更設定  
+migration\@update 下に追加する。  
+export した際にmigration\import 以下にデータが作成される。  
+変更データもmigration\import 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
+サンプルはapp/Traits/Migration/sample の下にあります。  
