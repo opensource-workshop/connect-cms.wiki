@@ -1,5 +1,7 @@
 2020/08/28時点の調査記事です。<br>
 
+結論：ちょっとわかりにくい動きだけど、正常に動くコントローラー側の$this->can()を使う。<br>
+
 https://github.com/opensource-workshop/connect-cms/wiki/Policies（権限）
 ```php
 // Role Check（役割チェック）
@@ -12,8 +14,12 @@ if ($this->can('role_reporter')) {
   * role_reporter権限がないと、$this->can()メソッドは、`$this->view_error()`となり、エラー画面のHTML文字列が戻ってくる。
   * role_reporter権限があると、$this->can()メソッドは、returnがないので nullになる。
   * 権限エラーでエラー画面のHTML文字列が戻ってくると、if文は文字列あり=trueと判定して、`return $this->view_error(403);`する。
-* コントローラー側の$this->can()はConnect-CMS自作
-* bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい
+* コントローラー側の$this->can()はConnect-CMS自作ファンクション。
+* Bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい
+  * Bladeの`@can`と`Auth::user()->can()`は同一のものでした。
+  * コントローラー側の$this->can()ファンクション内で、`Auth::user()->can()`を使ってるため、Bladeの`@can`と同一のチェックができてます。
+  * コントローラー側の$this->isCan()ファンクション内で、`Auth::user()->can()`を使っていますが、セットする引数がBladeの`@can`と違うため、現状（2020/08/28時点）で同一チェックできてなかったです。
+    * 結論：ちょっとわかりにくい動きだけど、正常に動くコントローラー側の$this->can()を使う。
 
 ## can()メソッド・isCan()メソッド
 https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/ConnectCommonTrait.php#L190-L221
@@ -52,7 +58,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/Connec
     }
 ```
 
-### bledeの`@can`
+### Bledeの`@can`
 
 ```html
 @can('posts.update', [[$inputs, $frame->plugin_name, $buckets]])
@@ -67,6 +73,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/Connec
 ```
 
 ### Gate, `@can`  で使える権限
+
 https://github.com/opensource-workshop/connect-cms/blob/master/app/Providers/AppServiceProvider.php
 
 #### bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい。
@@ -76,11 +83,9 @@ https://reffect.co.jp/laravel/laravel-gate-policy-understand#Blade
 // Gate(ゲート)とPolicy(ポリシー)、要はアクセス制限です。<br>
 // Policy(ポリシー)は、Connect-CMSで App\Policies はフォルダ自体なく使ってない。<br>
 
-## Bladeの`@can`は便利な短縮形
+## Bladeの`@can`と`Auth::user()->can()`は同一のものでした。
 
-メモ<br>
-結論：Bladeの`@can`と`Auth::user()->can()`は同一のものでした。
-
+### Bladeの`@can`は便利な短縮形
 ```html
 @can('update', $post)
     <!-- 現在のユーザーはポストを更新できる -->
@@ -89,7 +94,7 @@ https://reffect.co.jp/laravel/laravel-gate-policy-understand#Blade
 @endcan
 ```
 
-## 上記の`@can`に対応するコード
+### 上記の`@can`に対応するコード
 
 ```html
 @if (Auth::user()->can('update', $post))
@@ -97,7 +102,7 @@ https://reffect.co.jp/laravel/laravel-gate-policy-understand#Blade
 @endif
 ```
 
-## 参考
+### 参考
 
 Bladeテンプレートによる認可　を参照　-　認可 5.5 Laravel<br>
 https://readouble.com/laravel/5.5/ja/authorization.html
