@@ -8,13 +8,12 @@ if ($this->can('role_reporter')) {
 }
 ```
 
-・正常に動く。けど、ちょっとわかりにくい動きだった。<br>
-　・role_reporter権限がないと、$this->can()メソッドは、`$this->view_error()`となり、エラー画面のHTML文字列が戻ってくる。<br>
-　・role_reporter権限があると、$this->can()メソッドは、returnがないので nullになる。<br>
-　・権限エラーでエラー画面のHTML文字列が戻ってくると、if文は文字列あり=trueと判定して、`return $this->view_error(403);`する。<br>
-<br>
-・コントローラー側の$this->can()はConnect-CMS自作<br>
-・bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい<br>
+* 正常に動く。けど、ちょっとわかりにくい動きだった。
+  * role_reporter権限がないと、$this->can()メソッドは、`$this->view_error()`となり、エラー画面のHTML文字列が戻ってくる。
+  * role_reporter権限があると、$this->can()メソッドは、returnがないので nullになる。
+  * 権限エラーでエラー画面のHTML文字列が戻ってくると、if文は文字列あり=trueと判定して、`return $this->view_error(403);`する。
+* コントローラー側の$this->can()はConnect-CMS自作
+* bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい
 
 ## can()メソッド・isCan()メソッド
 https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/ConnectCommonTrait.php#L190-L221
@@ -79,7 +78,7 @@ https://reffect.co.jp/laravel/laravel-gate-policy-understand#Blade
 
 ## Bladeの`@can`は便利な短縮形
 
-メモ
+メモ<br>
 結論：Bladeの`@can`と`Auth::user()->can()`は同一のものでした。
 
 ```html
