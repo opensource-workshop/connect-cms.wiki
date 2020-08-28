@@ -14,11 +14,11 @@ if ($this->can('role_reporter')) {
   * role_reporter権限がないと、$this->can()メソッドは、`$this->view_error()`となり、エラー画面のHTML文字列が戻ってくる。
   * role_reporter権限があると、$this->can()メソッドは、returnがないので nullになる。
   * 権限エラーでエラー画面のHTML文字列が戻ってくると、if文は文字列あり=trueと判定して、`return $this->view_error(403);`する。
-* コントローラー側の$this->can()はConnect-CMS自作ファンクション。
+* コントローラー側の$this->can()はConnect-CMS自作メソッド。
 * Bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい
   * Bladeの`@can`と`Auth::user()->can()`は同一のものでした。
-  * コントローラー側の$this->can()ファンクション内で、`Auth::user()->can()`を使ってるため、Bladeの`@can`と同一のチェックができてます。
-  * コントローラー側の$this->isCan()ファンクション内で、`Auth::user()->can()`を使っていますが、セットする引数がBladeの`@can`と違うため、現状（2020/08/28時点）で同一チェックできてなかったです。
+  * コントローラー側の$this->can()メソッド内で、`Auth::user()->can()`を使ってるため、Bladeの`@can`と同一のチェックができてます。
+  * コントローラー側の$this->isCan()メソッド内で、`Auth::user()->can()`を使っていますが、セットする引数がBladeの`@can`と違うため、現状（2020/08/28時点）で同一チェックできてなかったです。
     * 結論：ちょっとわかりにくい動きだけど、正常に動くコントローラー側の$this->can()を使う。
 
 ## can()メソッド・isCan()メソッド
