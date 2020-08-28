@@ -1,0 +1,104 @@
+2020/08/28時点の調査記事です。<br>
+
+https://github.com/opensource-workshop/connect-cms/wiki/Policies（権限）
+```php
+// Role Check（役割チェック）
+if ($this->can('role_reporter')) {
+    return $this->view_error(403);
+}
+```
+
+・正常に動く。けど、ちょっとわかりにくい動きだった。<br>
+　・role_reporter権限がないと、$this->can()メソッドは、`$this->view_error()`となり、エラー画面のHTML文字列が戻ってくる。<br>
+　・role_reporter権限があると、$this->can()メソッドは、returnがないので nullになる。<br>
+　・権限エラーでエラー画面のHTML文字列が戻ってくると、if文は文字列あり=trueと判定して、`return $this->view_error(403);`する。<br>
+<br>
+・コントローラー側の$this->can()はConnect-CMS自作<br>
+・bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい<br>
+
+## can()メソッド・isCan()メソッド
+https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/ConnectCommonTrait.php#L190-L221
+```php
+    /**
+     * 権限チェック
+     * roll_or_auth : 権限 or 役割
+     */
+    public function can($roll_or_auth, $post = null, $plugin_name = null, $buckets = null)
+    {
+        $args = null;
+        if ($post != null || $plugin_name != null || $buckets != null) {
+            $args = [[$post, $plugin_name, $buckets]];
+        }
+
+        if (!Auth::check() || !Auth::user()->can($roll_or_auth, $args)) {
+            return $this->view_error("403_inframe", null, "canメソッドチェック");
+        }
+    }
+
+    /**
+     * 権限チェック
+     * roll_or_auth : 権限 or 役割
+     */
+    public function isCan($roll_or_auth, $post = null, $plugin_name = null)
+    {
+        $args = null;
+        if ($post != null || $plugin_name != null) {
+            $args = [[$post, $plugin_name]];
+        }
+
+        if (!Auth::check() || !Auth::user()->can($roll_or_auth, $args)) {
+            return false;
+        }
+        return true;
+    }
+```
+
+### bledeの`@can`
+
+```html
+@can('posts.update', [[$inputs, $frame->plugin_name, $buckets]])
+<div class="row mt-2">
+    <div class="col-12 text-right mb-1">
+        <button type="button" class="btn btn-success btn-sm" onclick="location.href='{{url('/')}}/plugin/databases/input/{{$page->id}}/{{$frame_id}}/{{$inputs->id}}'">
+            <i class="far fa-edit"></i> 編集
+        </button>
+    </div>
+</div>
+@endcan
+```
+
+### Gate, `@can`  で使える権限
+https://github.com/opensource-workshop/connect-cms/blob/master/app/Providers/AppServiceProvider.php
+
+#### bladeの `@can` は、Laravel Gate(ゲート)機能の一部みたい。
+
+https://reffect.co.jp/laravel/laravel-gate-policy-understand#Blade
+
+// Gate(ゲート)とPolicy(ポリシー)、要はアクセス制限です。<br>
+// Policy(ポリシー)は、Connect-CMSで App\Policies はフォルダ自体なく使ってない。<br>
+
+## Bladeの`@can`は便利な短縮形
+
+メモ
+結論：Bladeの`@can`と`Auth::user()->can()`は同一のものでした。
+
+```html
+@can('update', $post)
+    <!-- 現在のユーザーはポストを更新できる -->
+@elsecan('create', App\Post::class)
+    <!-- 現在のユーザーはポストを作成できる -->
+@endcan
+```
+
+## 上記の`@can`に対応するコード
+
+```html
+@if (Auth::user()->can('update', $post))
+    <!-- 現在のユーザーはポストを更新できる -->
+@endif
+```
+
+## 参考
+
+Bladeテンプレートによる認可　を参照　-　認可 5.5 Laravel<br>
+https://readouble.com/laravel/5.5/ja/authorization.html
