@@ -101,7 +101,7 @@ https://reffect.co.jp/laravel/laravel-gate-policy-understand#Blade
     <!-- 現在のユーザーはポストを更新できる -->
 @endif
 ```
-[コントローラー側の$this->can()](#canメソッドiscanメソッド)　で使っているため、`\$this->can()`はBladeの`@can`と同一のチェックができてます。
+[コントローラー側の$this->can()](#canメソッドiscanメソッド)　で使っているため、`$this->can()`はBladeの`@can`と同一のチェックができてます。
 
 ### 参考
 
