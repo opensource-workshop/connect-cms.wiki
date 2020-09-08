@@ -15,3 +15,9 @@ Connect-CMSのコミュニティチャットは、Slackを利用しています�
 自由に参加できます。
 
 [Slackに参加する](https://join.slack.com/t/connect-cms/shared_invite/zt-fmwvvm04-T1bT3a_4EVpfE6rkQ4d1pA)
+
+## オープンソースソフトウェアの育て方
+  
+オープンソースソフトウェアとして、Connect-CMS を育てたいと考えています。  
+そのため、基本となる考え方として、以下のURL を提示します。
+https://producingoss.com/ja/
