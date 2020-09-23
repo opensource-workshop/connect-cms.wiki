@@ -15,6 +15,19 @@ MAIL_FROM_ADDRESS=hello@example.com
 MAIL_FROM_NAME=Example
 ```
 
+#### .env (ex gmail)
+// Not G Suite.
+```
+MAIL_DRIVER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=your_gmail@gmail.com
+MAIL_PASSWORD=your_app_password
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=your_gmail@gmail.com
+MAIL_FROM_NAME=LaravelGmailSample
+```
+
 ### Plugin
 
 ```php
