@@ -21,7 +21,7 @@ NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\
   
 ### 書式  
 $ php artisan command:ExportNc2 対象 [redo(やり直し)]  
-　　
+  
 ### NC2 からエクスポートの実行  
 $ php -d memory_limit=512M artisan command:ExportNc2 all {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 uploads {redo}  
