@@ -19,7 +19,7 @@ NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\
     
 上記のように、.env に移行元のNC2 情報を設定する。  
   
-### 書式  
+### エクスポート書式  
 $ php artisan command:ExportNc2 対象 [redo(やり直し)]  
   
 ### NC2 からエクスポートの実行  
@@ -33,9 +33,10 @@ $ php -d memory_limit=512M artisan command:ExportNc2 plugins databases {redo}
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins forms {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 pages {redo}  
   
-### 書式  
+### インポート書式  
+  
 $ php artisan command:ImportSite 対象 [redo(やり直し)]  
-　　
+  
 ### インポートの実行  
 $ php artisan command:ImportSite all {redo}  
 $ php artisan command:ImportSite uploads {redo}  
@@ -67,3 +68,10 @@ migration\@update 下に追加する。
 export した際にmigration\import 以下にデータが作成される。  
 変更データもmigration\import 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
 サンプルはapp/Traits/Migration/sample の下にあります。  
+  
+### 注意点  
+  
+#### アップロードファイル  
+Connect-CMS では、ファイルはページに紐づきます。  
+NC2 のグループルームに紐づいていたファイルは、グループルームの最初のページに紐づけられるように移行します。  
+NC2 の標準の公開エリアに紐づいていたものは、Connect-CMS では、紐づきページなし＝公開ファイルとして移行されます。  
