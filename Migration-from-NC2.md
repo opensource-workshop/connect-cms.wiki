@@ -1,17 +1,22 @@
 NetCommons2 からの移行について  
   
 ### .env
-\# migration option (NetCommons2)  
-MIGRATION_JOB_MONITOR=true  
-MIGRATION_JOB_LOG=true  
-NC2_DB_CONNECTION=mysql  
-NC2_DB_HOST=127.0.0.1  
-NC2_DB_PORT=3306  
-NC2_DB_DATABASE=nc2_db  
-NC2_DB_USERNAME=nc_user  
-NC2_DB_PASSWORD=nc2_password  
-NC2_DB_PREFIX=nc_  
-NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\  
+
+\# migration option (Common)
+MIGRATION_JOB_MONITOR=true
+MIGRATION_JOB_LOG=true
+MIGRATION_CONFIG_PATH=C:\connect-cms\_migration_config\migration_config.ini
+
+\# migration option (NetCommons2)
+NC2_DB_CONNECTION=mysql
+NC2_DB_HOST=127.0.0.1
+NC2_DB_PORT=3306
+NC2_DB_DATABASE=nc2_db
+NC2_DB_USERNAME=nc_user
+NC2_DB_PASSWORD=nc2_password
+NC2_DB_PREFIX=nc2_
+NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\
+  
 上記のように、.env に移行元のNC2 情報を設定する。  
   
 ### 書式  
