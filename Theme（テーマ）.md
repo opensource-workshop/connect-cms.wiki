@@ -43,7 +43,6 @@ Settings are reflected in the lower hierarchy of this page.
     1. PC上にテーマのディレクトリ "DefaultAccessibility" を作って置き、そこにダウンロードする
         1. ダウンロードするファイル: `_variables.scss` (変更内容の確認のため)
         1. `bootstrap.css` ⇒ `themes.css` にリネームする。
-1. Bootstrap.Buildでダウンロードした `themes.css`の`.small`セレクタ `font-weight: 400;` をコメントアウトする。<br>（ログイン後のプラグイン右上に表示される歯車マークの非表示を防ぐ対応）<br>対応例）[DefaultAccessibility/themes.css 346行目](https://github.com/opensource-workshop/connect-cms/blob/master/public/themes/Defaults/DefaultAccessibility/themes.css#L346)
 
 これで完成です。
 
