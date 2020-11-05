@@ -7,7 +7,8 @@
   * [Composerのメインリポジトリ](#composerのメインリポジトリ)
   * [ファイル説明](#ファイル説明)
   * [コマンド](#コマンド)
-  * [参考](#参考-1)
+  * [参考：composerとnpmのバージョニング](#参考composerとnpmのバージョニング)
+  * [参考：その他](#参考その他)
 
 # Programing tips composer.
 
@@ -102,7 +103,17 @@ $ php composer.phar install
 $ php -d allow_url_fopen=1 composer.phar install --no-dev
 ```
 
-## 参考
+## 参考：composerとnpmのバージョニング
+
+https://github.com/composer/semver/issues/14
+
+constraint | composer | npm | same
+-- | -- | -- | --
+~1 | >=1.0.0 <2.0.0 | >=1.0.0 <2.0.0 | ✅
+~1.2 | >=1.2.0 <2.0.0 | >=1.2.0 <1.3.0 | ❌
+~1.2.3 | >=1.2.3 <1.3.0 | >=1.2.3 <1.3.0 | ✅
+
+## 参考：その他
 
 * https://getcomposer.org/doc/03-cli.md#install-i
 * https://getcomposer.org/doc/03-cli.md#require
