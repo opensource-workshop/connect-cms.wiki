@@ -7,6 +7,7 @@
   * [Composerのメインリポジトリ](#composerのメインリポジトリ)
   * [ファイル説明](#ファイル説明)
   * [コマンド](#コマンド)
+  * [参考：composerのバージョニング](#参考composerのバージョニング)
   * [参考：composerとnpmのバージョニング](#参考composerとnpmのバージョニング)
   * [参考：その他](#参考その他)
 
@@ -103,9 +104,23 @@ $ php composer.phar install
 $ php -d allow_url_fopen=1 composer.phar install --no-dev
 ```
 
-## 参考：composerとnpmのバージョニング
+## 参考：composerのバージョニング
 
-https://github.com/composer/semver/issues/14
+指定|対象のバージョン
+---|---
+2.0.5|2.0.5
+2.0.*|2.0.0以上、2.1.0未満
+2.*|2.0.0以上、3.0.0未満
+^2.0|2.0.0以上、2.1.0未満
+^2.0.5|2.0.5以上、2.1.0未満
+~2.0|2.0.0以上、3.0.0未満
+~2.0.5|2.0.5以上、3.0.0未満
+2.*@dev(開発バージョンも対象にする)|2.0.0-dev(例)
+dev-master|1.0.0未満(開発中のバージョン)
+
+[composerにおけるバージョン番号指定](https://qiita.com/ritukiii/items/7bb73fd8e383fb350a1d#composer%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E7%95%AA%E5%8F%B7%E6%8C%87%E5%AE%9A) より引用
+
+## 参考：composerとnpmのバージョニング
 
 constraint | composer | npm | same
 -- | -- | -- | --
@@ -113,8 +128,9 @@ constraint | composer | npm | same
 ~1.2 | >=1.2.0 <2.0.0 | >=1.2.0 <1.3.0 | ❌
 ~1.2.3 | >=1.2.3 <1.3.0 | >=1.2.3 <1.3.0 | ✅
 
+https://github.com/composer/semver/issues/14 より引用
+
 ## 参考：その他
 
 * https://getcomposer.org/doc/03-cli.md#install-i
 * https://getcomposer.org/doc/03-cli.md#require
-* [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
