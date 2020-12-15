@@ -52,3 +52,4 @@
   * [[Import HTML Page]]
 * Other
   * [[Link]]
+  * [[MultiLanguage]]（他言語化の際の注意点）
