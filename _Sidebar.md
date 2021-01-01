@@ -46,7 +46,7 @@
   * [[package.json]]
   * [[コントローラー側の$this--can()-の調査]]
   * [[API]]
-  * [[memo]]
+  * [[memo]]（永原のメモ）
 * MIgration
   * [[Migration from NC2]]
   * [[CaptureFromNC3]]（NC3画面から）
