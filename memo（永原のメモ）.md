@@ -14,8 +14,8 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 <td>記事管理者</td>
 <td>モデレータ</td>
 <td>承認者</td>
-<td>編集者（自分の記事）</td>
-<td>編集者（他者の記事）</td>
+<td>編集者<br />（自分の記事）</td>
+<td>編集者<br />（他者の記事）</td>
 <td>ゲスト</td>
 <tr>
 <tr>
