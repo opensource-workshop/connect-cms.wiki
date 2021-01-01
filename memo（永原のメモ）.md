@@ -22,7 +22,7 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 </thead>
 <tbody>
 <tr>
-<td>0:公開</td>
+<th>0:公開</th>
 <td>表示・編集</td>
 <td>表示・編集</td>
 <td>表示</td>
@@ -30,7 +30,7 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 <td>表示</td>
 </tr>
 <tr>
-<td>1:一時保存</td>
+<th>1:一時保存</th>
 <td>表示・編集</td>
 <td>表示・編集</td>
 <td>非表示</td>
@@ -38,7 +38,7 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 <td>非表示</td>
 </tr>
 <tr>
-<td>2:承認待ち</td>
+<th>2:承認待ち</th>
 <td>表示・編集・承認</td>
 <td>表示・編集・承認</td>
 <td>表示・承認</td>
