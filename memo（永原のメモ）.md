@@ -9,35 +9,42 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
   
 ### データ表示テスト（承認、一時停止）
 <table>
+<thead>
 <tr>
-<td>データ条件</td>
-<td>記事管理者</td>
-<td>モデレータ</td>
-<td>承認者</td>
-<td>編集者<br />（自分の記事）</td>
-<td>編集者<br />（他者の記事）</td>
-<td>ゲスト</td>
+<th>データ条件</th>
+<th>記事管理者</th>
+<th>モデレータ</th>
+<th>承認者</th>
+<th>編集者<br />（自分の記事）</th>
+<th>編集者<br />（他者の記事）</th>
+<th>ゲスト</th>
+</tr>
+</thead>
+<tbody>
 <tr>
+<td>0:公開</td>
+<td>表示・編集</td>
+<td>表示・編集</td>
+<td>表示</td>
+<td>表示・編集</td>
+<td>表示</td>
+</tr>
 <tr>
-<td>Active</td>
+<td>1:一時保存</td>
+<td>表示・編集</td>
+<td>表示・編集</td>
+<td>非表示</td>
+<td>表示・編集</td>
+<td>非表示</td>
+</tr>
+<tr>
+<td>2:承認待ち</td>
 <td>表示・編集・承認</td>
 <td>表示・編集・承認</td>
 <td>表示・承認</td>
 <td>表示・編集</td>
-<td>表示</td>
-<tr>
+<td>非表示</td>
+</tr>
+</tbody>
 </table>
   
-### 保存テスト（承認、一時停止）
-<table>
-<tr>
-<td>保持権限</td>
-<td>アクション</td>
-<td>結果</td>
-<tr>
-<tr>
-<td>編集者</td>
-<td>保存</td>
-<td>保存される</td>
-<tr>
-</table>
