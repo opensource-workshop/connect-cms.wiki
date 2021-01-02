@@ -8,48 +8,37 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 子記事のあるpost はモデレータ以上でなければ更新できない。    
   
 ### データ投稿テスト（承認、一時停止）
-<!--
 <table>
 <thead>
 <tr>
-<th>投稿者権限</th>
-<th>状態１</th>
-<th>状態２</th>
-<th>状態３</th>
-<th>状態４</th>
+<th>権限設定</th>
+<th>権限</th>
+<th>アクション</th>
+<th>状態</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<th>編集者</th>
-<td>承認待ち</td>
-<td>表示・編集</td>
-<td>表示</td>
-<td>表示・編集</td>
-<td>表示</td>
-<td>表示</td>
+<th>編集者：投稿不可、承認不要</th>
+<td>編集者</td>
+<td>edit 画面開く</td>
+<td>権限エラー</td>
 </tr>
 <tr>
-<th>1:一時保存</th>
-<td>表示・編集</td>
-<td>表示・編集</td>
-<td>非表示</td>
-<td>表示・編集</td>
-<td>非表示</td>
-<td>非表示</td>
+<th>編集者：投稿可、承認不要</th>
+<td>編集者</td>
+<td>edit 画面開く</td>
+<td>編集可能</td>
 </tr>
 <tr>
-<th>2:承認待ち</th>
-<td>表示・編集・承認</td>
-<td>表示・編集・承認</td>
-<td>表示・承認</td>
-<td>表示・編集</td>
-<td>非表示</td>
-<td>非表示</td>
+<th>編集者：投稿不可に変更、承認不要</th>
+<td>編集者</td>
+<td>登録確定</td>
+<td>権限エラー</td>
 </tr>
 </tbody>
 </table>
--->  
+  
 ### データ表示テスト（承認、一時停止）
 <table>
 <thead>
