@@ -19,19 +19,19 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 </thead>
 <tbody>
 <tr>
-<th>編集者：投稿不可、承認不要</th>
+<td>編集者：投稿不可、承認不要</td>
 <td>編集者</td>
 <td>edit 画面開く</td>
 <td>権限エラー</td>
 </tr>
 <tr>
-<th>編集者：投稿可、承認不要</th>
+<td>編集者：投稿可、承認不要</td>
 <td>編集者</td>
 <td>edit 画面開く</td>
 <td>編集可能</td>
 </tr>
 <tr>
-<th>編集者：投稿不可に変更、承認不要</th>
+<td>編集者：投稿不可に変更、承認不要</td>
 <td>編集者</td>
 <td>登録確定</td>
 <td>権限エラー</td>
