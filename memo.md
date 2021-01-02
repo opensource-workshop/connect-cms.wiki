@@ -7,6 +7,49 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 ### 掲示板の仕様
 子記事のあるpost はモデレータ以上でなければ更新できない。    
   
+### データ投稿テスト（承認、一時停止）
+<!--
+<table>
+<thead>
+<tr>
+<th>投稿者権限</th>
+<th>状態１</th>
+<th>状態２</th>
+<th>状態３</th>
+<th>状態４</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>編集者</th>
+<td>承認待ち</td>
+<td>表示・編集</td>
+<td>表示</td>
+<td>表示・編集</td>
+<td>表示</td>
+<td>表示</td>
+</tr>
+<tr>
+<th>1:一時保存</th>
+<td>表示・編集</td>
+<td>表示・編集</td>
+<td>非表示</td>
+<td>表示・編集</td>
+<td>非表示</td>
+<td>非表示</td>
+</tr>
+<tr>
+<th>2:承認待ち</th>
+<td>表示・編集・承認</td>
+<td>表示・編集・承認</td>
+<td>表示・承認</td>
+<td>表示・編集</td>
+<td>非表示</td>
+<td>非表示</td>
+</tr>
+</tbody>
+</table>
+-->  
 ### データ表示テスト（承認、一時停止）
 <table>
 <thead>
