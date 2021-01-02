@@ -45,7 +45,7 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 </tbody>
 </table>
   
-### データ投稿テスト（他者記事に対する権限）
+### データ投稿テスト（他者の公開記事に対する権限）
 <table>
 <thead>
 <tr>
@@ -61,6 +61,50 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 <td>編集者Ａ</td>
 <td>記事投稿</td>
 <td>公開</td>
+</tr>
+<tr>
+<td>↑</td>
+<td>編集者Ａ</td>
+<td>編集</td>
+<td>編集可能</td>
+</tr>
+<tr>
+<td>編集者Ｂ：投稿可、承認不要</td>
+<td>編集者Ｂ</td>
+<td>edit 画面開く</td>
+<td>権限エラー</td>
+</tr>
+<tr>
+<td>編集者Ｂ：一時的にモデレータ、投稿可</td>
+<td>編集者Ｂ</td>
+<td>edit 画面開く</td>
+<td>編集可能</td>
+</tr>
+<tr>
+<td>編集者Ｂ：権限を編集者に戻す、投稿可</td>
+<td>編集者Ｂ</td>
+<td>変更確定</td>
+<td>権限エラー</td>
+</tr>
+</tbody>
+</table>
+  
+### データ投稿テスト（他者の一時保存記事に対する権限）
+<table>
+<thead>
+<tr>
+<th>権限設定</th>
+<th>権限</th>
+<th>アクション</th>
+<th>状態</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>編集者Ａ：投稿可、承認不要</td>
+<td>編集者Ａ</td>
+<td>一時保存</td>
+<td>一時保存</td>
 </tr>
 <tr>
 <td>↑</td>
