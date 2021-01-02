@@ -83,6 +83,50 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 </tbody>
 </table>
   
+### データ承認テスト（編集者Ａの承認待ちデータがある状態）
+<table>
+<thead>
+<tr>
+<th>権限設定</th>
+<th>権限</th>
+<th>アクション</th>
+<th>状態</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ゲスト：投稿不可</td>
+<td>ゲスト</td>
+<td>一覧</td>
+<td>非公開</td>
+</tr>
+<tr>
+<td>↑</td>
+<td>↑</td>
+<td>詳細表示</td>
+<td>権限エラー</td>
+</tr>
+<tr>
+<td>編集者Ａ：投稿可、承認不要</td>
+<td>編集者Ａ</td>
+<td>edit 画面開く</td>
+<td>編集画面</td>
+</tr>
+<tr>
+<td>承認者</td>
+<td>承認者</td>
+<td>edit 画面開く</td>
+<td>承認ボタン</td>
+</tr>
+<tr>
+<td>↑</td>
+<td>↑</td>
+<td>承認</td>
+<td>公開</td>
+</tr>
+</tbody>
+</table>
+  
 ### データ表示テスト（承認、一時停止）
 <table>
 <thead>
