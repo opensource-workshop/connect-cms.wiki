@@ -68,6 +68,18 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 <td>edit 画面開く</td>
 <td>権限エラー</td>
 </tr>
+<tr>
+<td>編集者Ｂ：一時的にモデレータ、投稿可</td>
+<td>編集者Ｂ</td>
+<td>edit 画面開く</td>
+<td>編集可能</td>
+</tr>
+<tr>
+<td>編集者Ｂ：権限を編集者に戻す、投稿可</td>
+<td>編集者Ｂ</td>
+<td>変更確定</td>
+<td>権限エラー</td>
+</tr>
 </tbody>
 </table>
   
