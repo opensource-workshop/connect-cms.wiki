@@ -36,6 +36,12 @@ Middleware/ConnectInit でConfig など取得。この方式を試してイケ�
 <td>登録確定</td>
 <td>権限エラー</td>
 </tr>
+<tr>
+<td>編集者：投稿可、承認不要</td>
+<td>編集者</td>
+<td>登録確定</td>
+<td>公開</td>
+</tr>
 </tbody>
 </table>
   
