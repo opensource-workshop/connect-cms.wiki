@@ -2,6 +2,7 @@
 * Overview
   * [[Okinawa rail means logo（ヤンバルクイナ）]]
   * [[Install (インストール)]]
+  * [[Install（さくらのレンタルサーバ）]]
   * [[Update (アップデート)]]
 * Plans
   * [[Road map(ロードマップ)]]  
