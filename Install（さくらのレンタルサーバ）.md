@@ -51,7 +51,7 @@ Composerダウンロード
 All settings correct for using Composer
 Downloading...
 
-Composer (version 2.0.8) successfully installed to: /home/osws2/connect-cms/test01/composer.phar
+Composer (version 2.0.8) successfully installed to: /home/USERNAME/connect-cms/test01/composer.phar
 Use it: php composer.phar
 </pre>
 Composerバージョンダウン（Connect-CMSで使っているライブラリに合わせるため）
@@ -87,3 +87,40 @@ DB_DATABASE=USERNAME_test01
 DB_USERNAME=USERNAME
 DB_PASSWORD=***********
 </pre>
+APP_KEYの生成
+<pre>
+% php artisan key:generate
+Application key [base64:***************************************] set successfully.
+</pre>
+データベーステーブルの初期構築
+<pre>
+% php artisan migrate
+
+Migration table created successfully.
+Migrating: 2014_10_12_000000_create_users_table
+Migrated:  2014_10_12_000000_create_users_table
+Migrating: 2014_10_12_100000_create_password_resets_table
+Migrated:  2014_10_12_100000_create_password_resets_table
+・・・
+</pre>
+データベーステーブルへ初期データ追加
+<pre>
+% php artisan db:seed
+
+Seeding: DefaultPagesTableSeeder
+Seeding: DefaultUsersTableSeeder
+・・・
+</pre>
+### シンボリックリンク作成
+Laravelのルールではpublic配下をドキュメントルートに設定するが、さくらのレンタルサーバではそれができないため、シンボリックリンクで対応する。
+<pre>
+cd /home/USERNAME/www
+% pwd
+/home/USERNAME/www
+% ln -s /home/USERNAME/connect-cms/test01/public/ test01
+</pre>
+### サイトにアクセスする
+https://USERNAME.sakura.ne.jp/test01/  
+でサイトにアクセスする。
+### ログイン
+
