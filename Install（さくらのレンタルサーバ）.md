@@ -62,3 +62,14 @@ Upgrading to version 1.10.19 (1.x channel).
 
 Use composer self-update --rollback to return to version 2.0.8
 </pre>
+Composerインストール
+<pre>
+% php composer.phar install
+Loading composer repositories with package information
+Installing dependencies (including require-dev) from lock file
+Package operations: 86 installs, 0 updates, 0 removals
+  - Installing kylekatarnls/update-helper (1.2.0): Loading from cache
+  - Installing symfony/thanks (v1.2.4): Loading from cache
+  - Installing symfony/polyfill-ctype (v1.13.1): Loading from cache
+・・・
+</pre>
