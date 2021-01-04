@@ -37,3 +37,28 @@ remote: Total 21847 (delta 184), reused 188 (delta 121), pack-reused 21568
 Receiving objects: 100% (21847/21847), 9.70 MiB | 5.94 MiB/s, done.
 Resolving deltas: 100% (16263/16263), done.
 </pre>
+  
+### Composerインストール
+ディレクトリ移動＆確認
+<pre>
+% cd /home/USERNAME/connect-cms/test01
+% pwd
+/home/USERNAME/connect-cms/test01
+</pre>
+Composerダウンロード
+<pre>
+% curl -sS https://getcomposer.org/installer | php
+All settings correct for using Composer
+Downloading...
+
+Composer (version 2.0.8) successfully installed to: /home/osws2/connect-cms/test01/composer.phar
+Use it: php composer.phar
+</pre>
+Composerバージョンダウン（Connect-CMSで使っているライブラリに合わせるため）
+<pre>
+% php composer.phar self-update --1
+Warning: You forced the install of 1.10.19 via --1, but 2.0.8 is the latest stable version. Updating to it via composer self-update --stable is recommended.
+Upgrading to version 1.10.19 (1.x channel).
+
+Use composer self-update --rollback to return to version 2.0.8
+</pre>
