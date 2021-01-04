@@ -73,3 +73,17 @@ Package operations: 86 installs, 0 updates, 0 removals
   - Installing symfony/polyfill-ctype (v1.13.1): Loading from cache
 ・・・
 </pre>
+### Composer初期設定
+.URL、データベース設定
+<pre>
+% cp .env.example .env
+</pre>
+.envの変更点
+<pre>
+APP_URL=https://USERNAME.sakura.ne.jp/test01
+DB_HOST=mysqlXX.USERNAME.sakura.ne.jp
+DB_PORT=3306
+DB_DATABASE=USERNAME_test01
+DB_USERNAME=USERNAME
+DB_PASSWORD=***********
+</pre>
