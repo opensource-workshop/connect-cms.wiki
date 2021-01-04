@@ -11,3 +11,14 @@
 * ユーザ名：USERNAME
 * データベース名：USERNAME_test01
 * データベースパスワード：*********
+  
+### SSH 接続
+* さくらインターネットのユーザ名、パスワードでSSH接続する。
+* WinSCPで接続し、puttyでターミナルを立ち上げておくなどすると、便利かなと思います。
+  
+## Connect-CMS インストール用ディレクトリ作成
+% cd /home/USERNAME  
+% mkdir connect-cms  
+% cd connect-cms  
+  
+### Connect-CMSコピー
