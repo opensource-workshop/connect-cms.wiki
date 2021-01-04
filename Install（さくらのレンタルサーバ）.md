@@ -128,5 +128,9 @@ https://USERNAME.sakura.ne.jp/test01/
 初期ID、パスワードは以下の初期データを確認してください。  
 ログイン後はログインID、パスワードを変更してください。  
 https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php
-### 完了
+### インストール完了
 以上で、さくらのレンタルサーバへのConnect-CMSのインストールは完了です。  
+### アップデート
+Connect-CMSは現在（2021-01-04）、活発に開発されているCMSです。  
+適宜アップデートすることをお勧めします。  
+アップデート方法は以下のページを参考にしてください。  
