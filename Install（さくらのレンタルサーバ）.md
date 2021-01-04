@@ -17,8 +17,10 @@
 * WinSCPで接続し、puttyでターミナルを立ち上げておくなどすると、便利かなと思います。
   
 ## Connect-CMS インストール用ディレクトリ作成
+<pre>
 % cd /home/USERNAME  
 % mkdir connect-cms  
 % cd connect-cms  
+</pre>
   
 ### Connect-CMSコピー
