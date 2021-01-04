@@ -120,7 +120,9 @@ cd /home/USERNAME/www
 % ln -s /home/USERNAME/connect-cms/test01/public/ test01
 </pre>
 ### サイトにアクセスする
+<pre>
 https://USERNAME.sakura.ne.jp/test01/  
+</pre>
 でサイトにアクセスする。
 ### ログイン
 初期ID、パスワードは以下の初期データを確認してください。  
