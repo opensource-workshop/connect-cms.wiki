@@ -175,7 +175,14 @@ Base（基本）
 </tr>
 </tbody>
 </table>  
-  
+
+        'role_article_admin' => 'コンテンツ管理者',
+        'role_arrangement'   => 'プラグイン管理者',
+        'role_article'       => 'モデレータ',
+        'role_approval'      => '承認者',
+        'role_reporter'      => '編集者',
+        'role_guest'         => 'ゲスト',
+
 * How to specify in PHP（PHPでの指定方法）  
 
 ```
