@@ -26,6 +26,7 @@
   * [[Opac（蔵書管理）]]
   * [[OpeningCalendar（開館カレンダー）]]
   * [[Template（テンプレート）]]
+  * [[Cabinet]]（キャビネット）
 * WYSIWYG
   * [[WYSIWYG]]
 * Session
