@@ -17,4 +17,8 @@ if (mb_strtolower($extension) != 'ico') {
 
 ### 掲示板の仕様
 子記事のあるpost はモデレータ以上でなければ更新できない。    
-  
+    
+### 全体のフラッシュメッセージ
+flash_message_for_add_plugin：フェードアウトあり（名前は今後汎用的なものに変えたい）  
+flash_message_for_head：フェードアウトなし  
+
