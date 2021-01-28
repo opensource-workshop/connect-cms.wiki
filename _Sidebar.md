@@ -45,6 +45,7 @@
   * [[Post]]
   * [[Optimize]]
   * [[Composer]]
+  * [[npm]]
   * [[package.json]]
   * [[コントローラー側の$this--can()-の調査]]
   * [[API]]
