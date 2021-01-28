@@ -90,7 +90,10 @@ npm install bootstrap@4.3.1 --save
 npm install --production
 ```
 
+## コマンド
 
+`npm audit`で脆弱性のあるライブラリチェック。<br>
+`npm audit fix`で自動修正。
 
 ## 参考
 
