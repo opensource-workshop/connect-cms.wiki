@@ -17,8 +17,10 @@ npm install では `package-lock.json`を再現してくれるとは限らない
 
 ## 脆弱性のあるライブラリチェック
 
-`npm audit`で脆弱性のあるライブラリチェック。<br>
-`npm audit fix`で自動修正。
+| コマンド | 説明
+| --- | ---
+| `npm audit` | 脆弱性のあるライブラリチェック
+| `npm audit fix` | 自動修正
 
 ## 関連ページ
 
