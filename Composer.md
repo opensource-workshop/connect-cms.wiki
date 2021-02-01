@@ -89,17 +89,26 @@ https://packagist.org/packages/laravel/laravel
 
 ## コマンド
 
-##### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
+### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
 githubから最新のリリースバージョンを取得します。
 ```
 $ php composer.phar install
 ```
 
 
-##### // composer.jsonに記載されている内容で、本番運用で開発ライブラリ不要の時は`--no-dev`付ける
+### // composer.jsonに記載されている内容で、本番運用で開発ライブラリ不要の時は`--no-dev`付ける
 本番運用ならこっち。開発ライブラリ（phpunit等）を入れないバージョン
 ```
 $ php -d allow_url_fopen=1 composer.phar install --no-dev
+```
+
+### // 必須ライブラリの追加
+
+```
+$ composer require setasign/fpdi
+
+// Out of memoryエラーの場合
+$ php -d memory_limit=-1 composer.phar require setasign/fpdi
 ```
 
 ## 参考：composerのバージョニング
