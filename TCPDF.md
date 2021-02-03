@@ -1,7 +1,10 @@
 
 ## サンプル実装
 
-ブログに仮実装の場合
+ブログに仮実装の場合で下記を実装
+* template.pdfの上に文字追記
+* 日本語をPDFに追記
+* 電子署名対応（Acrobat Reader専用）
 
 ### PDF出力結果
 
@@ -65,17 +68,22 @@ class BlogsPlugin extends UserPluginBase
 
         // set certificate file. 頭のfile://は必須
         $certificate = 'file://' . resource_path('cert/tcpdf.crt');
+        $private_key = 'file://' . resource_path('cert/tcpdf.crt');
 
         // set additional information
-        $info = array(
-            'Name' => 'TCPDF',
-            'Location' => 'Office',
-            'Reason' => 'Testing TCPDF',
-            'ContactInfo' => 'http://www.tcpdf.org',
-        );
+        //$info = array(
+        //    'Name' => 'TCPDF',
+        //    'Location' => 'Office',
+        //    'Reason' => 'Testing TCPDF',
+        //    'ContactInfo' => 'http://www.tcpdf.org',
+        //);
 
         // set document signature
-        $pdf->setSignature($certificate, $certificate, 'tcpdfdemo', '', 2, $info);
+        // only Acrobat Reader. https://github.com/tecnickcom/TCPDF/blob/main/tcpdf.php#L13463
+        // $cert_type=1: ドキュメントへの変更は許可されません。 文書に変更を加えると、署名が無効になります。
+        // $cert_type=2: 許可される変更は、フォームへの入力、ページテンプレートのインスタンス化、および署名です。 その他の変更は署名を無効にします。(デフォルト)
+        //$pdf->setSignature($certificate, $certificate, 'tcpdfdemo', '', 2, $info);
+        $pdf->setSignature($certificate, $private_key);
 
         // フォントを登録
         // 追加フォントをtcpdf用フォントファイルに変換してvendor\tecnickcom\tcpdf\fontsに登録
@@ -308,5 +316,3 @@ NOTES:
   * [TCPDFの次期バージョンtc-lib-pdf 開発中](https://github.com/tecnickcom/tc-lib-pdf)
 * [FPDI](https://www.setasign.com/products/fpdi/about/)
 * [IPAexフォントおよびIPAフォントについて](https://moji.or.jp/ipafont/)
-
-
