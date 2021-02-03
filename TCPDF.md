@@ -235,11 +235,27 @@ class BlogsPlugin extends UserPluginBase
 </html>
 ```
 
+## エラー対応
+
+パワーポイントからPDFを作成時に画像圧縮すると、下記エラーでPDFテンプレートとして使えなかった。
+パワーポイントで名付けて保存＞その他のオプション＞最適化：標準でPDF保存すると解決しました。
+
+### エラーログ
+```
+[2021-02-01 15:01:25] local.ERROR: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details) {"userId":1,"exception":"[object] (setasign\\Fpdi\\PdfParser\\CrossReference\\CrossReferenceException(code: 267): This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details) at C:\\projects\\connect-cms\\htdocs\\connect-cms\\vendor\\setasign\\fpdi\\src\\PdfParser\\CrossReference\\CrossReference.php:257)
+```
+
+### 情報源
+
+* [FAQ - Office（Word、Excel、PowerPoint）や、PDFのファイルサイズを小さくする方法](https://spirit.rikkyo.ac.jp/mc/faq/SitePages/00113.aspx#00113_01)
+* [FuelPHPでテンプレートPDFファイルに動的データ追加](https://inexio.jp/20160119-1007/)
+
 ## 参考リンク
 
 * [TCPDF](https://tcpdf.org/)
   * [TCPDFマニュアル（勝手訳）](http://tcpdf.penlabo.net/)
   * [TCPDF電子署名埋め込み-サンプル052](https://tcpdf.org/examples/example_052/)
+  * [TCPDFで使えるHTMLタグ](https://qiita.com/nobu-maple/items/d60189231e9db9cb6b5a#%EF%BC%92blade%E3%81%A7%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%92%E4%BD%9C%E6%88%90)
   * [github](https://github.com/tecnickcom/TCPDF)
   * [packagist](https://packagist.org/packages/tecnickcom/tcpdf)
 * [FPDI](https://www.setasign.com/products/fpdi/about/)
