@@ -3,15 +3,21 @@
 
 ブログに仮実装の場合
 
+### PDF出力結果
+
+[sample.pdf](https://github.com/opensource-workshop/connect-cms/wiki/files/tcpdf/sample.pdf)
+
 ### ファイル配置
 
 * `resources\pdf\template.pdf` PDFオーバーレイするファイル 
+  * [template.pdf](https://github.com/opensource-workshop/connect-cms/wiki/files/tcpdf/template.pdf) よりコピー
 * `resources\cert\tcpdf.crt` 証明書
-
-※ tcpdf, fpdiライブラリ、IPAフォントは、Connect-CMS最新githubから持ってこれます
-`tcpdf` PDF作成するPHPライブラリ
-`fpdi` PDFオーバーレイに必要なPHPライブラリ（ベースとなるPDFの上に文字を追記できる）
-`IPAフォント` 日本語フォント。PDFに日本語書き込みに使用
+  * [tcpdf.crt](https://github.com/opensource-workshop/connect-cms/wiki/files/tcpdf/tcpdf.crt) よりコピー
+  * コピー元：`vendor\tecnickcom\tcpdf\examples\data\cert\tcpdf.crt`
+* ※ tcpdf, fpdiライブラリ、IPAフォントは、Connect-CMS最新githubから持ってこれます。<br />
+  * `tcpdf` PDF作成するPHPライブラリ<br />
+  * `fpdi` PDFオーバーレイに必要なPHPライブラリ（ベースとなるPDFの上に文字を追記できる）<br />
+  * `IPAフォント` 日本語フォント。PDFに日本語書き込みに使用<br />
 
 ### ダウンロード呼び出し blade
 ```html
