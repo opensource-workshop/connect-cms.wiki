@@ -235,20 +235,67 @@ class BlogsPlugin extends UserPluginBase
 </html>
 ```
 
-## エラー対応
+## エラー対応1
 
-パワーポイントからPDFを作成時に画像圧縮すると、下記エラーでPDFテンプレートとして使えなかった。
+パワーポイントからPDFを作成時に画像圧縮すると、下記エラーでPDFテンプレートとして使えなかった。<br />
 パワーポイントで名付けて保存＞その他のオプション＞最適化：標準でPDF保存すると解決しました。
 
-### エラーログ
+### エラーログ1
 ```
 [2021-02-01 15:01:25] local.ERROR: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details) {"userId":1,"exception":"[object] (setasign\\Fpdi\\PdfParser\\CrossReference\\CrossReferenceException(code: 267): This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details) at C:\\projects\\connect-cms\\htdocs\\connect-cms\\vendor\\setasign\\fpdi\\src\\PdfParser\\CrossReference\\CrossReference.php:257)
 ```
 
-### 情報源
+### 情報源1
 
 * [FAQ - Office（Word、Excel、PowerPoint）や、PDFのファイルサイズを小さくする方法](https://spirit.rikkyo.ac.jp/mc/faq/SitePages/00113.aspx#00113_01)
 * [FuelPHPでテンプレートPDFファイルに動的データ追加](https://inexio.jp/20160119-1007/)
+
+## エラー対応2
+
+電子署名埋め込みで`openssl_pkcs7_sign(): error getting private key`エラー。
+
+### エラーログ2
+```
+[2021-02-01 22:17:41] local.ERROR: openssl_pkcs7_sign(): error getting private key {"exception":"[object] (ErrorException(code: 0): openssl_pkcs7_sign(): error getting private key at C:\\projects\\connect-cms\\htdocs\\connect-cms\\vendor\\tecnickcom\\tcpdf\\tcpdf.php:7616)
+```
+### 対応2-1
+
+下記コマンドでコンバートした証明書を使う。
+
+```php
+/*
+NOTES:
+ - To create self-signed signature: openssl req -x509 -nodes -days 365000 -newkey rsa:1024 -keyout tcpdf.crt -out tcpdf.crt
+ - To export crt to p12: openssl pkcs12 -export -in tcpdf.crt -out tcpdf.p12
+ - To convert pfx certificate to pem: openssl pkcs12 -in tcpdf.pfx -out tcpdf.crt -nodes
+*/
+```
+参照元：[TCPDF電子署名埋め込み-サンプル052](https://tcpdf.org/examples/example_052/)
+
+### 対応2-2
+
+コントローラーで証明書読み込み時に、頭に`file://`をつける。<br>
+つけないと同エラーがでました。
+
+```php
+        // set certificate file. 頭のfile://は必須
+        $certificate = 'file://' . resource_path('cert/tcpdf.crt');
+
+        // set additional information
+        $info = array(
+            'Name' => 'TCPDF',
+            'Location' => 'Office',
+            'Reason' => 'Testing TCPDF',
+            'ContactInfo' => 'http://www.tcpdf.org',
+        );
+
+        // set document signature
+        $pdf->setSignature($certificate, $certificate, 'tcpdfdemo', '', 2, $info);
+```
+
+### 情報源2
+
+* [Laravel - TCPDFを用いた電子署名について｜teratail](https://teratail.com/questions/218886)
 
 ## 参考リンク
 
