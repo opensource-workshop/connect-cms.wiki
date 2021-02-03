@@ -234,3 +234,15 @@ class BlogsPlugin extends UserPluginBase
     </body>
 </html>
 ```
+
+## 参考リンク
+
+* [TCPDF](https://tcpdf.org/)
+  * [TCPDFマニュアル（勝手訳）](http://tcpdf.penlabo.net/)
+  * [TCPDF電子署名埋め込み-サンプル052](https://tcpdf.org/examples/example_052/)
+  * [github](https://github.com/tecnickcom/TCPDF)
+  * [packagist](https://packagist.org/packages/tecnickcom/tcpdf)
+* [FPDI](https://www.setasign.com/products/fpdi/about/)
+* [IPAexフォントおよびIPAフォントについて](https://moji.or.jp/ipafont/)
+
+
