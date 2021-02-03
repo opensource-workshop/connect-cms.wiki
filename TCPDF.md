@@ -305,6 +305,7 @@ NOTES:
   * [TCPDFで使えるHTMLタグ](https://qiita.com/nobu-maple/items/d60189231e9db9cb6b5a#%EF%BC%92blade%E3%81%A7%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%92%E4%BD%9C%E6%88%90)
   * [github](https://github.com/tecnickcom/TCPDF)
   * [packagist](https://packagist.org/packages/tecnickcom/tcpdf)
+  * [TCPDFの次期バージョンtc-lib-pdf 開発中](https://github.com/tecnickcom/tc-lib-pdf)
 * [FPDI](https://www.setasign.com/products/fpdi/about/)
 * [IPAexフォントおよびIPAフォントについて](https://moji.or.jp/ipafont/)
 
