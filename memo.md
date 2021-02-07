@@ -29,7 +29,7 @@ git log
 コミットを取り込みたいブランチに移動する  
 git checkout hoge_b  
 コミットIDを付与しcherry-pickコマンドを実行する  
-git cherry-pick id  
+git cherry-pick 1 コミット番号  
   
 * 特定のコミットを取り消す  
 git revert コミット番号  
