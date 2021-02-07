@@ -30,3 +30,6 @@ git log
 git checkout hoge_b  
 コミットIDを付与しcherry-pickコマンドを実行する  
 git cherry-pick id  
+  
+* 特定のコミットを取り消す  
+git revert コミット番号  
