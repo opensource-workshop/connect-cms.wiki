@@ -21,4 +21,12 @@ if (mb_strtolower($extension) != 'ico') {
 ### 全体のフラッシュメッセージ
 flash_message_for_add_plugin：フェードアウトあり（名前は今後汎用的なものに変えたい）  
 flash_message_for_head：フェードアウトなし  
-
+  
+### Github
+* 特定のコミットを取り込む  
+コミット履歴を確認する  
+git log  
+コミットを取り込みたいブランチに移動する  
+git checkout hoge_b  
+コミットIDを付与しcherry-pickコマンドを実行する  
+git cherry-pick id  
