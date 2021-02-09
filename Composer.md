@@ -116,8 +116,8 @@ $ php -d memory_limit=-1 composer.phar require setasign/fpdi
 ```
 $ composer update
 
-// Out of memoryエラー(windows)の場合
-$ php -d memory_limit=-1 C:\ProgramData\ComposerSetup\bin\composer.phar update
+// Out of memoryエラーの場合
+$ php -d memory_limit=-1 composer.phar update
 ```
 
 ## 参考：composerのバージョニング
