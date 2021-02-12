@@ -5,7 +5,7 @@
   * apache
     * mod_rewrite
   * git
-  * mysql
+  * MySQL 5.6 or later(MySQL5.6以上) or Maria DB(MySQL5.6以上相当)
 * Installation(インストール作業)
   * [DB/user creation(DB/ユーザ作成)](#dbuser-creationdbユーザ作成)
   * [git clone](#git-clone)
