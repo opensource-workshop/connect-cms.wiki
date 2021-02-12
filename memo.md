@@ -34,5 +34,8 @@ git cherry-pick 1 コミット番号
 * 特定のコミットを取り消す  
 git revert コミット番号  
   
+* 現在のブランチを表示する  
+git branch --contains  
+  
 ### PHPUnit
 
