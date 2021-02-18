@@ -4,7 +4,7 @@
   * Laravel
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
     * [Data import with seeder(seederでデータインポート)](#data-import-with-seederseederでデータインポート)
-    * [.env手修正](#.env手修正)
+    * [.env手修正](#env手修正)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
 
 # Update(アップデート)
