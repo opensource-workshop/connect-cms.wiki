@@ -44,7 +44,7 @@ php -d allow_url_fopen=1 composer.phar install
 * リネーム：`QUEUE_DRIVER`を`QUEUE_CONNECTION`にリネーム
 * 削除：`APP_LOG_LEVEL`
 * 下記追加
-```
+```env
 LOG_CHANNEL=daily
 
 ### 既にメール送信設定していてMAIL_FROM_ADDRESS、MAIL_FROM_NAMEの設定があれば、下記は設定不要です
