@@ -47,9 +47,10 @@ php -d allow_url_fopen=1 composer.phar install
 ```env
 LOG_CHANNEL=daily
 
-### 既にメール送信設定していてMAIL_FROM_ADDRESS、MAIL_FROM_NAMEの設定があれば、下記は設定不要です
+### 既にメール送信設定していてMAIL_FROM_ADDRESS、MAIL_FROM_NAMEの設定があれば、設定不要です
 MAIL_FROM_ADDRESS=null
 MAIL_FROM_NAME="${APP_NAME}"
+### ここまで #########################################################################
 
 AWS_ACCESS_KEY_ID=
 AWS_SECRET_ACCESS_KEY=
