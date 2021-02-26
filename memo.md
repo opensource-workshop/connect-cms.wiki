@@ -43,5 +43,6 @@ git branch --contains
 <pre>
 // テーブル追加
 php artisan make:migration create_tablenames --create=tablenames
+// テーブル変更
 php artisan make:migration add_columnname_tablenames --table=tablenames
 </pre>
