@@ -39,3 +39,9 @@ git branch --contains
   
 ### PHPUnit
 
+### migrate
+<pre>
+// テーブル追加
+php artisan make:migration create_tablenames --create=tablenames
+php artisan make:migration add_columnname_tablenames --table=tablenames
+</pre>
