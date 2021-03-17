@@ -39,7 +39,8 @@ php -d allow_url_fopen=1 composer.phar install
 
 ### .env手修正(1度のみ)
 
-2021-02-18 以降のアップデートの際は、`.env.example` を参考に `.env` を１度修正してください。
+2021-02-18 以降のアップデートの際は、`.env.example` を参考に `.env` を１度修正してください。<br>
+Laravel 6バージョンのConnect-CMSをインストール済みの場合は作業不要です。
 
 * リネーム：`QUEUE_DRIVER`を`QUEUE_CONNECTION`にリネーム
 * 削除：`APP_LOG_LEVEL`
