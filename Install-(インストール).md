@@ -148,13 +148,10 @@ Apache conf
     </Directory>
 ```
 
-.htaccess
+public/.htaccess
 <pre>
-    # Redirect Trailing Slashes If Not A Folder...
-    RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_URI} (.+)/$
-#    RewriteRule ^ %1 [L,R=301]
-    RewriteRule ^(.*)/$ /dir_laravel/$1 [L,R=301]
+    RewriteEngine On
+    # add dir_install
     RewriteBase /dir_laravel
 </pre>
 
