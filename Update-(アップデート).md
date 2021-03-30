@@ -4,7 +4,7 @@
   * Laravel
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
     * [Data import with seeder(seederでデータインポート)](#data-import-with-seederseederでデータインポート)
-    * [.env手修正(1度のみ)](#env手修正1度のみ)
+    * [※ .env手修正(1度のみ)](#env手修正1度のみ)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
 
 # Update(アップデート)
@@ -37,7 +37,7 @@ php -d allow_url_fopen=1 composer.phar install
 # php artisan db:seed
 ```
 
-### ※.env手修正(1度のみ)
+### ※ .env手修正(1度のみ)
 
 2021-02-18 以降のアップデートの際は、`.env.example` を参考に `.env` を１度修正してください。<br>
 Laravel 6バージョンのConnect-CMSをインストール済みの場合は作業不要です。
@@ -58,5 +58,6 @@ http://localhost:8000
 
 ## アップデート注意点（履歴）
   
+* 2021-03-30 以降のアップデートの際は、composer install も実行してください。
 * 2021-02-18 以降のアップデートの際は、.env手修正 を１度実行してください。
 * 2020-11-06 以降のアップデートの際は、composer install も実行してください。
