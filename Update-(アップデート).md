@@ -6,6 +6,11 @@
     * [Data import with seeder(seederでデータインポート)](#data-import-with-seederseederでデータインポート)
     * [※ .env手修正(1度のみ)](#env手修正1度のみ)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
+* メンテナンスモード
+  * [メンテナンスモードON](#メンテナンスモードon)
+  * [解除](#解除)
+  * [参考URL](#参考url)
+
 
 # Update(アップデート)
 
@@ -62,3 +67,21 @@ http://localhost:8000
 * 2021-03-30 以降のアップデートの際は、composer install も実行してください。
 * 2021-02-18 以降のアップデートの際は、.env手修正 を１度実行してください。
 * 2020-11-06 以降のアップデートの際は、composer install も実行してください。
+
+# メンテナンスモード
+
+### メンテナンスモードON
+```
+# php artisan down --message="サイトメンテナンス中です。しばらくお待ちください。"
+```
+
+### 解除
+```
+# php artisan up
+```
+
+### 参考URL
+
+* [Laravel 6.x 設定 - メンテナンスモード](https://readouble.com/laravel/6.x/ja/configuration.html#maintenance-mode)
+
+
