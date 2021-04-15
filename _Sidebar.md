@@ -15,6 +15,7 @@
   * [[Theme（テーマ）]]
   * [[Font-Icon]]
   * [[Button（ボタン）]]
+  * [[Display of input error]]（入力エラーの表示）
 * Multi Language
   * [[Multi Language]]
 * Policies  
