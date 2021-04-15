@@ -13,6 +13,19 @@
 プラグイン共通のメール設定<br>
 https://github.com/opensource-workshop/connect-cms/commit/eb7d3eee87fca113d9f441555e3599a109bda761
 
+### サンプル画面
+
+![image](https://user-images.githubusercontent.com/2756509/114812470-07488280-9deb-11eb-8dec-81b888f190a8.png)
+
 ## 一覧編集パターン
 
 ・カテゴリ設定のエラー表示は別パターンとして扱う。統一できる所は統一する。
+
+### 対応サンプル
+
+カテゴリ<br>
+https://github.com/opensource-workshop/connect-cms/blob/master/resources/views/plugins/user/learningtasks/default/learningtasks_list_categories.blade.php
+
+### サンプル画面
+
+![image](https://user-images.githubusercontent.com/2756509/113818367-a3063d00-97b2-11eb-8047-da5e7c17e814.png)
