@@ -35,3 +35,8 @@ Connect-CMSのコミュニティチャットは、Slackを利用しています�
 オープンソースソフトウェアとして、Connect-CMS を育てたいと考えています。  
 そのため、基本となる考え方として、以下のURL を提示します。  
 https://producingoss.com/ja/
+
+## 貢献ガイド
+
+Connect-CMSのコミュニティ活動及びConnect-CMS開発の貢献ガイドは、[Connect-CMS公式サイトの貢献ガイドページ](https://connect-cms.jp/abount/contributions)にあります。
+
