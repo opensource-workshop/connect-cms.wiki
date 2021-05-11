@@ -25,7 +25,7 @@ git pull
 
 ```
 cd /var/www/html/connect-cms/
-php -d allow_url_fopen=1 composer.phar install
+php -d allow_url_fopen=1 composer.phar install --no-dev
 ```
 
 ## Laravel
