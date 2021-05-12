@@ -40,7 +40,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"jquery": "^3.2",       | ○                        | JSフレームワーク | bootstrap v4
 |"laravel-mix": "^5.0.1",  | ○                      | ビルドツール     |                 | [Laravel Mixとは？webpackをより便利に、簡単に。Laravel以外でも使えるよ。 - Qiita](https://qiita.com/minato-naka/items/bfc3bbd9a388084e6f17)
 |"lodash": "^4.17.19",    | ○                        | JSの便利な関数ライブラリ |         | [・Lodash Documentation](https://lodash.com/docs/4.17.15)<br> [・【JavaScript】lodashの使い方 - Qiita](https://qiita.com/sitilma/items/a08e28def541c28458a0) 
-|"popper.js": "^1.15.0",       | ×                      |      |                 | 
+|"popper.js": "^1.15.0", | ×                        | ツールチップ表示 | bootstrap v4
 |"postcss": ">=8.2.10", | ×                      |  脆弱性対応により追加    |                 | [CVE-2021-23368](https://github.com/advisories/GHSA-hwj9-h5mp-3pm3)
 |"resolve-url-loader": "^3.1.0", | ○                      |      |                 | 
 |"sass": "^1.15.2",       | ○                      |      |                 | 
@@ -81,36 +81,12 @@ constraint | composer | npm | same
 
 https://github.com/composer/semver/issues/14 より引用
 
-## dependencies
-
-| npmライブラリ          | laravel標準○×           | 機能     | 依存関係 | 参考URL
-| ---------------------- | ------------------------- | -------- | -------- | -----
-|"popper.js": "^1.15.0", | ×                        | ツールチップ表示 | bootstrap v4
-
-依存するモジュールとバージョンを記述する。
-
-* ・package.jsonが置かれているディレクトリでnpm installすると、dependenciesと(devDependencies)に記述されたモジュールがnode_moduleディレクトリにインストールされる。
-* ・インストールされたモジュールの中にも依存しているモジュールがあれば、それもインストールされる。数珠つなぎのようにdependenciesに記載された依存関係にあるモジュールがインストールされていく。
-
-#### --saveオプション
-
---saveオプションを付けると、package.jsonのdependenciesに自動登録される。
-
-```
-npm install bootstrap@4.3.1 --save
-```
-
-#### devDependenciesをインストールせず、dependenciesのみインストールする
-
-```
-npm install --production
-```
 
 ## 参考
 
 * [Laravel5.5/package.json](https://github.com/laravel/laravel/blob/5.5/package.json)
+* [Laravel6.x/package.json](https://github.com/laravel/laravel/blob/6.x/package.json)
 * [package.jsonの中身を理解する - Qiita](https://qiita.com/dondoko-susumu/items/cf252bd6494412ed7847)
-* https://docs.npmjs.com/cli/install
 
 ## 関連ページ
 
