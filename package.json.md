@@ -106,6 +106,9 @@ npm install bootstrap@4.3.1 --save
 ```
 npm install --production
 ```
+## 関連ページ
+
+[[npm]]
 
 ## 参考
 
@@ -113,7 +116,3 @@ npm install --production
 * [Laravel6.x/package.json](https://github.com/laravel/laravel/blob/6.x/package.json)
 * [package.jsonの中身を理解する - Qiita](https://qiita.com/dondoko-susumu/items/cf252bd6494412ed7847)
 * https://docs.npmjs.com/cli/install
-
-## 関連ページ
-
-[[npm]]
