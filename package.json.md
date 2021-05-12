@@ -39,7 +39,10 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"jquery": "^3.2",       | ○                        | JSフレームワーク | bootstrap v4
 |"laravel-mix": "^5.0.1",  | ○                      | ビルドツール     |                 | [Laravel Mixとは？webpackをより便利に、簡単に。Laravel以外でも使えるよ。 - Qiita](https://qiita.com/minato-naka/items/bfc3bbd9a388084e6f17)
 |"lodash": "^4.17.19",    | ○                        | JSの便利な関数ライブラリ |         | [・Lodash Documentation](https://lodash.com/docs/4.17.15)<br> [・【JavaScript】lodashの使い方 - Qiita](https://qiita.com/sitilma/items/a08e28def541c28458a0) 
-|"vue": "^2.5.7"         | ○                        | JSフレームワーク
+|"sass": "^1.15.2",       | ○                      |      |                 | 
+|"sass-loader": "^8.0.0", | ○                      |      |                 | 
+|"ssri": ">=8.0.1", | ×                      |  脆弱性対応により設定追加    |                 | 
+|"vue": "^2.5.7"         | × ※laravel6.xになって標準から外れた  | JSフレームワーク
 
 npmに公開するモジュールを開発するときに必要なものを定義する。
 
