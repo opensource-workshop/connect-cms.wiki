@@ -23,9 +23,11 @@ npm install では `package-lock.json`を再現してくれるとは限らない
 
 ## 開発のJSライブラリ追加
 
+--save-devオプションを付けると、package.jsonのdevDependenciesに自動登録される。
+
 コマンド例
 ```
-npm install --save-dev postcss
+npm install popper.js@1.15.0 --save-dev
 ```
 
 ## 関連ページ
@@ -36,3 +38,4 @@ npm install --save-dev postcss
 
 * [あなたがnpm installをしてはいけない時 - Minimal Blog](https://blog.minimalcorp.com/users/jigen/posts/6f325dc9b8a00370b6aedf47a34cb3ce)
 * [「npm install」がpackage-lock.jsonを書き換えるのはなぜですか？](https://qastack.jp/programming/45022048/why-does-npm-install-rewrite-package-lock-json)
+* https://docs.npmjs.com/cli/install
