@@ -21,6 +21,13 @@ npm install では `package-lock.json`を再現してくれるとは限らない
 | `npm audit` | 脆弱性のあるライブラリチェック
 | `npm audit fix` | 自動修正
 
+## 開発のJSライブラリ追加
+
+コマンド例
+```
+npm install --save-dev postcss
+```
+
 ## 関連ページ
 
 * [[package.json]]
