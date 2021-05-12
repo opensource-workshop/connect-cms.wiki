@@ -8,10 +8,14 @@
 * TinyMCE | Documentation<br>
 https://www.tiny.cloud/docs-4x/
 
-### Connect-cms lib path
+### lib
 
 [public/js/tinymce/tinymce.min.js](https://github.com/opensource-workshop/connect-cms/blob/master/public/js/tinymce/tinymce.min.js)
 > // 4.9.3 (2019-01-31)
+
+### Connect-CMS tinymce.init() 記述箇所
+
+[resources/views/plugins/common/wysiwyg.blade.php](https://github.com/opensource-workshop/connect-cms/blob/master/resources/views/plugins/common/wysiwyg.blade.php)
 
 ### 独自プラグイン
 
