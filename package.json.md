@@ -50,8 +50,8 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 
 npmに公開するモジュールを開発するときに必要なものを定義する。
 
-* ・devDependenciesに記載されたものは、自分自身が別プロジェクトの外部モジュールとしてnpm installされる場合にはインストールされない。
-* ・対して、プロジェクトをGitでクローンしてnpm installした場合は、インストールされる。開発時のみに必要なライブラリで、実行時には役に立たないので、含める必要がない。
+* `devDependencies`に記載されたものは、自分自身が別プロジェクトの外部モジュールとして`npm install`される場合にはインストールされない。
+* 対して、プロジェクトをGitでクローンして`npm install`した場合は、インストールされる。開発時のみに必要なライブラリで、実行時には役に立たないので、含める必要がない。
 
 #### --save-devオプション
 
@@ -81,12 +81,38 @@ constraint | composer | npm | same
 
 https://github.com/composer/semver/issues/14 より引用
 
+## dependencies
+
+| npmライブラリ          | laravel6.x標準○×           | 機能     | 依存関係 | 参考URL
+| ---------------------- | ------------------------- | -------- | -------- | -----
+| 設定なし
+
+依存するモジュールとバージョンを記述する。
+
+
+* package.jsonが置かれているディレクトリでnpm installすると、dependenciesと(devDependencies)に記述されたモジュールがnode_moduleディレクトリにインストールされる。
+* インストールされたモジュールの中にも依存しているモジュールがあれば、それもインストールされる。数珠つなぎのようにdependenciesに記載された依存関係にあるモジュールがインストールされていく。
+
+#### --saveオプション
+
+--saveオプションを付けると、package.jsonのdependenciesに自動登録される。
+
+```
+npm install bootstrap@4.3.1 --save
+```
+
+#### devDependenciesをインストールせず、dependenciesのみインストールする
+
+```
+npm install --production
+```
 
 ## 参考
 
 * [Laravel5.5/package.json](https://github.com/laravel/laravel/blob/5.5/package.json)
 * [Laravel6.x/package.json](https://github.com/laravel/laravel/blob/6.x/package.json)
 * [package.jsonの中身を理解する - Qiita](https://qiita.com/dondoko-susumu/items/cf252bd6494412ed7847)
+* https://docs.npmjs.com/cli/install
 
 ## 関連ページ
 
