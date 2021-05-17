@@ -37,6 +37,9 @@ https://github.com/opensource-workshop/connect-cms/blob/master/resources/views/p
 * 赤ボタン：削除
 * 灰色ボタン：キャンセル・戻る
 
+##### 参考issue
+[【データベース・フォーム】設定画面＞項目設定の詳細ボタンは緑色がいいかも](https://github.com/opensource-workshop/connect-cms/issues/381)
+
 ### 関連ページ
 
 [[Font-Icon]]
