@@ -44,3 +44,8 @@ https://github.com/opensource-workshop/connect-cms/blob/master/resources/views/p
 ### 関連ページ
 
 [[Font-Icon]]
+
+### 参考URL
+
+* [Buttons - Bootstrap 4.2 - 日本語リファレンス](https://getbootstrap.jp/docs/4.2/components/buttons/)
+
