@@ -31,9 +31,9 @@ https://github.com/opensource-workshop/connect-cms/blob/master/resources/views/p
 
 ### ボタン表示例
 
-* 緑ボタン・リンク(青)：画面移動
+* 緑ボタン `btn btn-success`・リンク(青)：画面移動
 * 青ボタン `btn btn-primary`：登録・更新・ダウンロードボタン
-* リンク(青)：ダウンロードボタン
+* リンク(青) `btn btn-link`：ダウンロードボタン
 * 赤ボタン `btn btn-danger`：削除
 * 灰色ボタン `btn btn-secondary`：キャンセル・戻る
 * 水色ボタン `btn btn-info`：一時保存
