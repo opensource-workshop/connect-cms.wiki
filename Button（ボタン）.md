@@ -32,10 +32,11 @@ https://github.com/opensource-workshop/connect-cms/blob/master/resources/views/p
 ### ボタン表示例
 
 * 緑ボタン・リンク(青)：画面移動
-* 青ボタン：登録・更新・ダウンロードボタン
+* 青ボタン `btn btn-primary`：登録・更新・ダウンロードボタン
 * リンク(青)：ダウンロードボタン
-* 赤ボタン：削除
-* 灰色ボタン：キャンセル・戻る
+* 赤ボタン `btn btn-danger`：削除
+* 灰色ボタン `btn btn-secondary`：キャンセル・戻る
+* 水色ボタン `btn btn-info`：一時保存
 
 ##### 参考issue
 [【データベース・フォーム】設定画面＞項目設定の詳細ボタンは緑色がいいかも](https://github.com/opensource-workshop/connect-cms/issues/381)
