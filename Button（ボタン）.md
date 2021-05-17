@@ -29,6 +29,14 @@ https://github.com/opensource-workshop/connect-cms/blob/master/resources/views/p
             </div>
 ```
 
+### ボタン表示例
+
+* 緑ボタン・リンク(青)：画面移動
+* 青ボタン：登録・更新・ダウンロードボタン
+* リンク(青)：ダウンロードボタン
+* 赤ボタン：削除
+* 灰色ボタン：キャンセル・戻る
+
 ### 関連ページ
 
 [[Font-Icon]]
