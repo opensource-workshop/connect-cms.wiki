@@ -11,7 +11,7 @@ https://www.tiny.cloud/docs-4x/
 ### lib
 
 [public/js/tinymce/tinymce.min.js](https://github.com/opensource-workshop/connect-cms/blob/master/public/js/tinymce/tinymce.min.js)
-> // 4.9.3 (2019-01-31)
+> Version: 5.8.0 (2021-05-06)
 
 ### Connect-CMS tinymce.init() 記述箇所
 
