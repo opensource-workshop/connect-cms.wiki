@@ -22,3 +22,19 @@ https://www.tiny.cloud/docs-4x/
 * [ファイル添付](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/file)
 * [翻訳 ※有償機能](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/translate)
 
+### ファイルアップロードの動作
+
+tinymceのフックあり／なしや、tinymceの公式プラグイン／独自プラグインの関係で、処理によってファイルのアップロードタイミングが異なります。<br>
+下記のようになっています。
+
+* 画像アップロード
+  * 一般（タブ）：保存ボタン押下時にアップロード
+  * アップロード（タブ）：ファイル選択時に即時アップロード
+* ファイル添付
+  * 保存ボタン押下時にアップロード
+* 動画・音声
+  * 動画・音声：ファイル選択時に即時アップロード
+  * 動画サムネイル：ファイル選択時に即時アップロード
+* リンクのファイルアップロード
+  * ファイル選択時に即時アップロード
+
