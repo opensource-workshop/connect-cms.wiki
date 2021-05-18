@@ -22,6 +22,15 @@ https://www.tiny.cloud/docs-4x/
 * [ファイル添付](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/file)
 * [翻訳 ※有償機能](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/translate)
 
+### テーマ毎に変更できるWYSIWYG設定
+
+テーマ毎に変更できるWYSIWYG設定があります。<br>
+テーマディレクトリにwysiwygフォルダを作り、決まった名前のテキストを配置すると一部のWYSIWYG設定を、テーマによって変更できます。<br>
+各テーマにテキストが配置されていない場合は、`public/themes/Defaults/Default/wysiwyg`のWYSIWYG設定を適用します。
+詳しくは下記フォルダを参照ください。<br>
+
+[public/themes/Defaults/Default/wysiwyg](https://github.com/opensource-workshop/connect-cms/tree/master/public/themes/Defaults/Default/wysiwyg)
+
 ### ファイルアップロードの動作
 
 tinymceのフックあり／なしや、tinymceの公式プラグイン／独自プラグインの関係で、処理によってファイルのアップロードタイミングが異なります。<br>
