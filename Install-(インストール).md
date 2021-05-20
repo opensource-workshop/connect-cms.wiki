@@ -6,6 +6,9 @@
     * mod_rewrite
   * git
   * MySQL 5.6 or later(MySQL5.6以上) or Maria DB(MySQL5.6以上相当)
+* Option
+  * PHP
+    * GD (wysiwygの画像リサイズ)
 * Installation(インストール作業)
   * [DB/user creation(DB/ユーザ作成)](#dbuser-creationdbユーザ作成)
   * [git clone](#git-clone)
