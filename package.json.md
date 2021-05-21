@@ -1,6 +1,12 @@
 Programing tips package.json.
 
-https://github.com/opensource-workshop/connect-cms/blame/master/package.json
+# Connect-CMSは、package.jsonのJavascriptライブラリは開発に使用していません。
+
+2021-05-21時点で使ってないです。<br />
+今後使いたいなぁ。
+
+[package.json blame](https://github.com/opensource-workshop/connect-cms/blame/master/package.json)<br />
+[package-lock.json](https://github.com/opensource-workshop/connect-cms/blob/master/package-lock.json)
 
 ## private
 
