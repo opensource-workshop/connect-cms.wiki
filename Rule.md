@@ -9,6 +9,7 @@
 --- | ----
 1行の長さ制限なし| `Generic.Files.LineLength.TooLong` ルールを外す
 constは小文字でOK | `Generic.NamingConventions.UpperCaseConstantName.ClassConstantNotUpperCase` ルールを外す
+開きカッコ・閉じカッコ前後の空行OK | `Squiz.WhiteSpace.ControlStructureSpacing.SpacingAfterOpen`<br>`Squiz.WhiteSpace.ControlStructureSpacing.SpacingBeforeClose` ルールを外す
 メソッド呼び出しの引数は1行の中に複数記述してOK | `PSR2.Methods.FunctionCallSignature`,`allowMultipleArguments`,`true`にルール変更
 
 * インデント  
