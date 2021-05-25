@@ -72,13 +72,13 @@ php composer.phar phpcbf
 composer phpcbf-any -- app/Plugins/User/Blogs/BlogsPlugin.php
 ```
 
-## 参考
+## 参考リンク
 
 * [LaravelにPHP_CodeSnifferを導入しコーディング規約（PSR）に沿った記述を行う](https://www.ritolab.com/entry/188)<br>
 * PHPCS Reporting
-    * [PHP_CodeSniffer/wiki/Reporting (Reportingオプションの公式ドキュメント)](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting)
+    * [PHP_CodeSniffer/wiki/Reporting](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Reporting) (Reportingオプションの公式ドキュメント)
 * phpcs.xml
-    * [PHP_CodeSniffer/wiki/Annotated-Ruleset (phpcs.xmlの書き方の公式ドキュメント)](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)
-    * [PHP_CodeSniffer/wiki/Customisable-Sniff-Properties (phpcsチェックルール一覧の公式ドキュメント)](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties)
-    * [phpcs.xml.dist (phpcs.xmlサンプル)](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/phpcs.xml.dist)
+    * [PHP_CodeSniffer/wiki/Annotated-Ruleset](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)  (phpcs.xmlの書き方の公式ドキュメント)
+    * [PHP_CodeSniffer/wiki/Customisable-Sniff-Properties](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties)  (phpcsチェックルール一覧の公式ドキュメント)
+    * [phpcs.xml.dist](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/phpcs.xml.dist) (phpcs.xmlサンプル)
 * [Scripts - Composer](https://getcomposer.org/doc/articles/scripts.md#writing-custom-commands)
