@@ -39,22 +39,22 @@ $ source ~/.bashrc
 ### Composerインストール
 ディレクトリ移動＆確認
 <pre>
-% cd ~/USERNAME.xsrv.jp/connect-cms/
-% pwd
+$ cd ~/USERNAME.xsrv.jp/connect-cms/
+$ pwd
 /home/USERNAME/USERNAME.xsrv.jp/connect-cms
 </pre>
 
-Composerダウンロード
-Composerインストール
+### Composerダウンロード
+### Composerインストール
 
-### Composer初期設定
+### Connect-CMS初期設定
 .URL、データベース設定
 <pre>
-% cp .env.example .env
+$ cp .env.example .env
 </pre>
 .envの変更点
 <pre>
-APP_URL=USERNAME.xsrv.jp
+APP_URL=http://USERNAME.xsrv.jp
 DB_DATABASE=USERNAME_test01
 DB_USERNAME=USERNAME
 DB_PASSWORD=***********
@@ -77,6 +77,7 @@ Seeding: DefaultPagesTableSeeder
 Seeding: DefaultUsersTableSeeder
 ・・・
 </pre>
+
 ### シンボリックリンク作成
 Xserverではpublic_htmlをドキュメントルートとなので、リネームし、シンボリックリンクを作成する。
 
@@ -84,17 +85,22 @@ Xserverではpublic_htmlをドキュメントルートとなので、リネー�
 $ mv /home/USERNAME/USERNAME.xsrv.jp/public_html /home/USERNAME/USERNAME.xsrv.jp/public_html_old
 $ ln -s ~/USERNAME.xsrv.jp/connect-cms/public/ ~/USERNAME.xsrv.jp/public_html
 </pre>
+
 ### サイトにアクセスする
 <pre>
 http://USERNAME.xsrv.jp
 </pre>
+
 でサイトにアクセスする。
+
 ### ログイン
 初期ID、パスワードは以下の初期データを確認してください。  
 ログイン後はログインID、パスワードを変更してください。  
 https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php
+
 ### インストール完了
 以上で、XserverへのConnect-CMSのインストールは完了です。  
+
 ### アップデート
 Connect-CMSは現在（2021-01-04）、活発に開発されているCMSです。  
 適宜アップデートすることをお勧めします。  
