@@ -3,6 +3,7 @@
   * [[Okinawa rail means logo（ヤンバルクイナ）]]
   * [[Install (インストール)]]
   * [[Install-sakura]]（さくらのレンタルサーバ）
+  * [[Install-Xserver]]（XServer）
   * [[Update (アップデート)]]
 * Plans
   * [[Road map(ロードマップ)]]  
