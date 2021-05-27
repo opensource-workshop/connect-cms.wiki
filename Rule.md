@@ -25,7 +25,7 @@ CSS名のつなぎはハイフンで統一します。
 最新、新しい目パターンで対応できる事わかって、それで対応。<br />
 
 * 新しい目パターン<br />
-resources\views\plugins\user\linklists\default
+[resources\views\plugins\user\linklists\default](https://github.com/opensource-workshop/connect-cms/tree/master/resources/views/plugins/user/linklists/default)
 * 古い目パターン<br />
-resources\views\plugins\user\blogs\default
+[resources\views\plugins\user\blogs\default](https://github.com/opensource-workshop/connect-cms/tree/master/resources/views/plugins/user/blogs/default)
 
