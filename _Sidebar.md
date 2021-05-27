@@ -29,6 +29,7 @@
   * [[OpeningCalendar（開館カレンダー）]]
   * [[Template（テンプレート）]]
   * [[Cabinet]]（キャビネット）
+  * [[User]]（ユーザ管理）
 * WYSIWYG
   * [[WYSIWYG]]
 * Session
