@@ -15,7 +15,30 @@ constは小文字でOK | `Generic.NamingConventions.UpperCaseConstantName.ClassC
 
 ### インデント  
 ソースのインデントはスペース4つで統一します。  
-  
+
+### クラスの命名規則
+頭大文字のキャメル（らくだのこぶ）型
+
+例)<br>
+[app/Plugins/User/Blogs/BlogsPlugin.php](https://github.com/opensource-workshop/connect-cms/blob/master/app/Plugins/User/Blogs/BlogsPlugin.php)
+```php
+class BlogsPlugin extends UserPluginBase
+```
+
+### functionの命名規則
+頭小文字のキャメル（らくだのこぶ）型
+
+例)<br>
+```php
+    public function getPublicFunctions()
+```
+
+### 変数の命名規則
+スネーク型
+```php
+        $role_ckeck_table = array();
+```
+
 ## CSS命名  
 CSS名のつなぎはハイフンで統一します。  
 
