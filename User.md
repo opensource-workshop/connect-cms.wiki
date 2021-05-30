@@ -54,5 +54,3 @@ INSERT INTO users_columns_selects (users_columns_id,value,display_sequence,creat
 ## 関連issue
 
 [【ユーザ管理】ユーザ情報に任意項目を追加できる機能（簡易版）](https://github.com/opensource-workshop/connect-cms/issues/706)
-
-テスト
