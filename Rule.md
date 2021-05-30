@@ -39,8 +39,11 @@ class BlogsPlugin extends UserPluginBase
         $role_ckeck_table = array();
 ```
 
-## CSS命名  
+## CSSの命名規則
 CSS名のつなぎはハイフンで統一します。  
+
+例）<br>
+[public/css/connect.css](https://github.com/opensource-workshop/connect-cms/blob/master/public/css/connect.css)
 
 ## bladeの命名規則
 
