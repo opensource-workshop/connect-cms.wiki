@@ -1,6 +1,7 @@
 * [[home]]
 * Overview
   * [[Okinawa rail means logo（ヤンバルクイナ）]]
+* Install
   * [[Install (インストール)]]
   * [[Install-sakura]]（さくらのレンタルサーバ）
   * [[Install-Xserver]]（XServer）
