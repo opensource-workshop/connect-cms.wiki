@@ -1,5 +1,5 @@
 * Requirements(必要条件)
-  * PHP7.2 or later(PHP7.2以上)
+  * PHP7.3 or later(PHP7.3以上)
     * connect-cms
         * Laravel 6
   * apache
