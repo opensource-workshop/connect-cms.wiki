@@ -5,6 +5,7 @@
   * [[Install (インストール)]]
   * [[Install-sakura]]（さくらのレンタルサーバ）
   * [[Install-Xserver]]（XServer）
+  * [[Install-lolipop]]（ロリポップ-ハイスピードプラン）
   * [[Update (アップデート)]]
 * Plans
   * [[Road map(ロードマップ)]]  
