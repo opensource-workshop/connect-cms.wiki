@@ -33,6 +33,7 @@
   * [[Cabinet]]（キャビネット）
   * [[User]]（ユーザ管理）
   * [[Whatsnews]]（新着）
+  * [[Searchs]]（サイト内検索）
 * WYSIWYG
   * [[WYSIWYG]]
 * Session
