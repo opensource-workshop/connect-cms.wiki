@@ -2,3 +2,5 @@
 
 * contents
 * blogs
+
+[サイト内検索のオンラインマニュアル](https://connect-cms.jp/manual/user/search)
