@@ -32,6 +32,7 @@
   * [[Template（テンプレート）]]
   * [[Cabinet]]（キャビネット）
   * [[User]]（ユーザ管理）
+  * [[Whatsnews]]（新着）
 * WYSIWYG
   * [[WYSIWYG]]
 * Session
