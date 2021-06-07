@@ -3,3 +3,5 @@
 * blogs
 * bbses
 * databases
+
+[新着情報のオンラインマニュアル](https://connect-cms.jp/manual/user/whatsnew)
