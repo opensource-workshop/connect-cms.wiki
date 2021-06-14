@@ -1,7 +1,8 @@
 
 * [Programing tips composer.](#programing-tips-composer)
   * [Ex Commonds](#ex-commonds)
-  * [参考](#参考)
+  * [関連ページ](#関連ページ)
+  * [参考URL](#参考URL)
 * [composer自体のインストール](#composer自体のインストール)
   * [インストール](#インストール)
   * [Composerのメインリポジトリ](#composerのメインリポジトリ)
@@ -9,7 +10,7 @@
   * [コマンド](#コマンド)
   * [参考：composerのバージョニング](#参考composerのバージョニング)
   * [参考：composerとnpmのバージョニング](#参考composerとnpmのバージョニング)
-  * [参考：その他](#参考その他)
+  * [参考URL](#参考url-1)
 
 # Programing tips composer.
 
@@ -30,7 +31,11 @@ php composer.phar phpcs
 composer phpcs -- --colors
 ```
 
-## 参考
+## 関連ページ
+
+[[PHP_CodeSniffer]]
+
+## 参考URL
 
 * [Scripts - Composer](https://getcomposer.org/doc/articles/scripts.md#writing-custom-commands)
 * [composer.jsonのコマンド修正 phpcs/phpcbf powershell対応 - Pull Request - opensource-workshop/connect-cms](https://github.com/opensource-workshop/connect-cms/pull/325/files#diff-b5d0ee8c97c7abd7e3fa29b9a27d1780R56)
@@ -146,7 +151,7 @@ constraint | composer | npm | same
 
 https://github.com/composer/semver/issues/14 より引用
 
-## 参考：その他
+## 参考URL
 
 * https://getcomposer.org/doc/03-cli.md#install-i
 * https://getcomposer.org/doc/03-cli.md#require
