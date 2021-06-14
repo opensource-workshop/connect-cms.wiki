@@ -23,6 +23,7 @@
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
     * [Initial login ID(初期ログインID)](#initial-login-id初期ログインID)
   * [Directory install(ディレクトリにインストールする場合)](#directory-installディレクトリにインストールする場合)
+  * [関連ページ](#関連ページ)
 
 # Installation(インストール作業)
 
@@ -167,3 +168,7 @@ APP_URL=http://localhost/dir_laravel
 # 変更する事で SESSION_COOKIE の名前が重複しなくなり、ディレクトリインストールしたサイトの片方ログインしたら、もう片方が強制ログアウトされる問題が解消します。
 APP_NAME=Laravel
 </pre>
+
+## 関連ページ
+
+[[Composer]]
