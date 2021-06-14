@@ -1,6 +1,6 @@
 Programing tips package.json.
 
-# Connect-CMSは、package.jsonのJavascriptライブラリは開発に使用していません。
+# Connect-CMSは、`package.json`及び`package-lock.json`のJavascriptライブラリは開発に使用していません。
 
 2021-05-21時点で使ってないです。<br />
 今後使いたいなぁ。
