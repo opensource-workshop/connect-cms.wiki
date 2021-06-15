@@ -19,7 +19,9 @@
 0:Active（表示）  
 1:Temporary（一時保存）  
 2:Approval pending（承認待ち）  
-9:History（履歴）
+9:History（履歴）<br />
+[app/Enums/StatusType.php](https://github.com/opensource-workshop/connect-cms/blob/master/app/Enums/StatusType.php)
+
 ### Delete（削除）
 * Data deletion has the same meaning as status 9.  
 （データ削除は、ステータス9と同じ意味を持ちます。）  
