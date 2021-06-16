@@ -1,15 +1,8 @@
-* Requirements(必要条件)
-  * PHP7.3 or later(PHP7.3以上)
-    * connect-cms
-        * Laravel 6
-  * apache
-    * mod_rewrite
-  * git
-  * MySQL 5.6 or later(MySQL5.6以上) or Maria DB(MySQL5.6以上相当)
-* Option
-  * PHP
-    * GD (wysiwygの画像リサイズ)
-* Installation(インストール作業)
+### 目次
+
+* [Requirements(必要条件)](#requirements%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6)
+  * [Option](#option)
+* [Installation(インストール作業)](#installation%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E4%BD%9C%E6%A5%AD)
   * [DB/user creation(DB/ユーザ作成)](#dbuser-creationdbユーザ作成)
   * [git clone](#git-clone)
   * [Download the library using composer(composerで利用ライブラリのダウンロード)](#download-the-library-using-composercomposerで利用ライブラリのダウンロード)
@@ -24,6 +17,21 @@
     * [Initial login ID(初期ログインID)](#initial-login-id初期ログインID)
   * [Directory install(ディレクトリにインストールする場合)](#directory-installディレクトリにインストールする場合)
   * [関連ページ](#関連ページ)
+
+# Requirements(必要条件)
+
+  * PHP7.3 or later(PHP7.3以上)
+    * connect-cms
+        * Laravel 6
+  * apache
+    * mod_rewrite
+  * git
+  * MySQL 5.6 or later(MySQL5.6以上) or Maria DB(MySQL5.6以上相当)
+
+## Option
+
+  * PHP
+    * GD (wysiwygの画像リサイズ)
 
 # Installation(インストール作業)
 
