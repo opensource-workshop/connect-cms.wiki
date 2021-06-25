@@ -31,13 +31,16 @@ php artisan dusk:chrome-driver
 
 ### .env.testing作成
 
+既にConnect-CMSがインストール済みで、`.env` がある事を前提に説明します。<br>
+.envをコピーして.env.testing作成します。
+
 ```
 cd /var/www/html/connect-cms/
-cp .env.example .env.testing
+cp .env .env.testing
 vi .env.testing
 
 DB_CONNECTION=mysql
-DB_HOST=127.0.0.1      ← localhostに変更
+DB_HOST=localhost
 DB_PORT=3306
 DB_DATABASE=test          ← 作成したテストDB(test)、ユーザ、パスワードに変更
 DB_USERNAME=homestead     ← 同上
@@ -61,7 +64,7 @@ php artisan db:seed --class=TruncateAllTables --env=testing
 ## テスト実行
 
 ```
-php artisan dusk tests\Browser\User\HeaderAreaTest.php
+php artisan dusk tests\Browser\User\HeaderAreaTest.php --env=testing
 ```
 
 ※ スクリーンショットの保存先<br>
