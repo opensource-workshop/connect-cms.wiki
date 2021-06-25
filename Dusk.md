@@ -5,8 +5,9 @@
 * [準備](#準備)
     * [開発ライブラリ インストール](#開発ライブラリ-インストール)
     * [クロームドライバーをインストール](#クロームドライバーをインストール)
-    * [テストdb作成＆env変更](#テストdb作成env変更)
-    * [DB初期化](#db初期化)
+    * [テストDB作成](#テストdb作成)
+    * [.env.testing作成](#envtesting作成)
+    * [テストDB初期化](#テストdb初期化)
 * [テスト実行](#テスト実行)
     * [batでまとめてテスト実行](#batでまとめてテスト実行)
 * [参考URL](#参考url)
@@ -24,38 +25,43 @@ composer install
 php artisan dusk:chrome-driver
 ```
 
-### テストDB作成＆.env変更
+### テストDB作成
 
-テスト実行すると、データ追加したり、DBクリアしたりするため
+テストDB `test` を作成します。
 
-* 念のため現DBのバックアップを取ります。
-* テストDBを作成します。
-* .envを変更します。
+### .env.testing作成
 
-.env 変更例
 ```
-#DB_DATABASE=cms
-DB_DATABASE=cms_test
+cd /var/www/html/connect-cms/
+cp .env.example .env.testing
+vi .env.testing
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1      ← localhostに変更
+DB_PORT=3306
+DB_DATABASE=test          ← 作成したテストDB(test)、ユーザ、パスワードに変更
+DB_USERNAME=homestead     ← 同上
+DB_PASSWORD=secret        ← 同上
 ```
 
-### DB初期化
+### テストDB初期化
 
 キャッシュクリア, データベース作り直し, データ・初期追加
 
 ```
 php artisan cache:clear
 php artisan config:clear
-php artisan migrate:fresh
-php artisan db:seed
+php artisan migrate:fresh --env=testing
+php artisan db:seed --env=testing
 
 // 全テーブルを空にしたいだけであれば、php artisan migrate:fresh の代わりに下記コマンドを利用
-php artisan db:seed --class=TruncateAllTables
+php artisan db:seed --class=TruncateAllTables --env=testing
 ```
 
 ## テスト実行
 
 ```
-php artisan dusk tests\Browser\User\HeaderArea.php
+php artisan dusk tests\Browser\User\HeaderAreaTest.php
 ```
 
 ※ スクリーンショットの保存先<br>
