@@ -6,7 +6,7 @@
     * [開発ライブラリ インストール](#開発ライブラリ-インストール)
     * [クロームドライバーをインストール](#クロームドライバーをインストール)
     * [テストDB作成](#テストdb作成)
-    * [.env.testing作成](#envtesting作成)
+    * [.env.dusk.local作成](#envdusklocal作成)
     * [テストDB初期化](#テストdb初期化)
 * [テスト実行](#テスト実行)
     * [クラス指定して１つだけテスト実行](#クラス指定して１つだけテスト実行)
@@ -32,15 +32,19 @@ php artisan dusk:chrome-driver
 
 テストDB `test` を作成します。
 
-### .env.testing作成
+### .env.dusk.local作成
 
 既にConnect-CMSがインストール済みで、`.env` がある事を前提に説明します。<br>
-.envをコピーして.env.testing作成します。
+`.env` をコピーして `.env.dusk.local` 作成します。
 
 ```
 cd /var/www/html/connect-cms/
-cp .env .env.testing
-vi .env.testing
+cp .env .env.dusk.local
+vi .env.dusk.local
+
+APP_DEBUG=false          ← APP_DEBUGはfalseにします。一部テストで画面下部のボタンとdebbugerが被って、ボタンが押せない判定になりテストがエラーになるためです。
+
+APP_URL=http://localhost     ← この値は、ブラウザからアクセスするアプリケーションで使用するURLと一致させます。
 
 DB_CONNECTION=mysql
 DB_HOST=localhost
@@ -57,11 +61,11 @@ DB_PASSWORD=secret        ← 同上
 ```
 php artisan cache:clear
 php artisan config:clear
-php artisan migrate:fresh --env=testing
-php artisan db:seed --env=testing
+php artisan migrate:fresh --env=dusk.local
+php artisan db:seed --env=dusk.local
 
 // 全テーブルを空にしたいだけであれば、php artisan migrate:fresh の代わりに下記コマンドを利用
-php artisan db:seed --class=TruncateAllTables --env=testing
+php artisan db:seed --class=TruncateAllTables --env=dusk.local
 ```
 
 ## テスト実行
@@ -69,24 +73,30 @@ php artisan db:seed --class=TruncateAllTables --env=testing
 ### クラス指定して１つだけテスト実行
 
 ```
-php artisan dusk tests\Browser\User\HeaderArea.php --env=testing
+php artisan dusk tests\Browser\User\HeaderArea.php
 ```
-
 ※ スクリーンショットの保存先<br>
 tests\Browser\screenshots
+
+※ duskの場合、`--env=dusk.local` を指定しなくても、`.env.dusk.local` があれば自動的に `.env` にその設定が反映されます。
 
 ### グループ指定でまとめてテスト実行
 
 ```
-php artisan dusk --group=user --env=testing
-php artisan dusk --group=manage --env=testing
-php artisan dusk --group=core --env=testing
+### 一般プラグインのテスト
+php artisan dusk --group=user
+
+### 管理プラグインのテスト
+php artisan dusk --group=manage
+
+### コアのテスト
+php artisan dusk --group=core
 ```
 
 ### tests\Browser 配下のファイル末尾Test.phpを全てテスト実行
 
 ```
-php artisan dusk --env=testing
+php artisan dusk
 ```
 
 ### batでまとめてテスト実行
