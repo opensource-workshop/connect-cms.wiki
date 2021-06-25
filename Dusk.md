@@ -28,6 +28,10 @@ php artisan dusk:chrome-driver
 
 テスト実行すると、データ追加したり、DBクリアしたりするため
 
+* 念のため現DBのバックアップを取ります。
+* テストDBを作成します。
+* .envを変更します。
+
 .env 変更例
 ```
 #DB_DATABASE=cms
