@@ -111,3 +111,5 @@ php artisan dusk
 ## 参考URL
 
 * [Laravel 6.x Laravel Dusk](https://readouble.com/laravel/6.x/ja/dusk.html)
+* [データベースのテスト 6.x Laravel](https://readouble.com/laravel/6.x/ja/database-testing.html)
+
