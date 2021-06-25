@@ -9,6 +9,9 @@
     * [.env.testing作成](#envtesting作成)
     * [テストDB初期化](#テストdb初期化)
 * [テスト実行](#テスト実行)
+    * [クラス指定して１つだけテスト実行](#クラス指定して１つだけテスト実行)
+    * [グループ指定でまとめてテスト実行](#グループ指定でまとめてテスト実行)
+    * [tests\Browser 配下のファイル末尾Test.phpを全てテスト実行](#testsbrowser-配下のファイル末尾testphpを全てテスト実行)
     * [batでまとめてテスト実行](#batでまとめてテスト実行)
 * [参考URL](#参考url)
 
@@ -63,21 +66,36 @@ php artisan db:seed --class=TruncateAllTables --env=testing
 
 ## テスト実行
 
+### クラス指定して１つだけテスト実行
+
 ```
-php artisan dusk tests\Browser\User\HeaderAreaTest.php --env=testing
+php artisan dusk tests\Browser\User\HeaderArea.php --env=testing
 ```
 
 ※ スクリーンショットの保存先<br>
 tests\Browser\screenshots
 
+### グループ指定でまとめてテスト実行
+
+```
+php artisan dusk --group=user --env=testing
+php artisan dusk --group=manage --env=testing
+php artisan dusk --group=core --env=testing
+```
+
+### tests\Browser 配下のファイル末尾Test.phpを全てテスト実行
+
+```
+php artisan dusk --env=testing
+```
 
 ### batでまとめてテスト実行
 
 ```
-tests\bin\connect-cms-test.bat
+> tests\bin\connect-cms-test.bat
 
 // ※ 初回はこっち
-tests\bin\connect-cms-test.bat db_clear   
+> tests\bin\connect-cms-test.bat db_clear   
 ```
 
 ## 参考URL
