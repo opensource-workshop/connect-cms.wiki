@@ -14,6 +14,11 @@
     * [tests\Browser 配下のファイル末尾Test.phpを全てテスト実行](#testsbrowser-配下のファイル末尾testphpを全てテスト実行)
     * [失敗したテストを再実行](#失敗したテストを再実行)
     * [batでまとめてテスト実行](#batでまとめてテスト実行)
+* [tips](#tips)
+* [エラー対応](#エラー対応)
+    * [エラー1](#エラー1)
+    * [対応1-1](#対応1-1)
+    * [対応1-2](#対応1-2)
 * [参考URL](#参考url)
 
 ## 準備
@@ -42,8 +47,6 @@ php artisan dusk:chrome-driver
 cd /var/www/html/connect-cms/
 cp .env .env.dusk.local
 vi .env.dusk.local
-
-APP_DEBUG=false          ← APP_DEBUGはfalseにします。一部テストで画面下部のボタンとdebbugerが被って、ボタンが押せない判定になりテストがエラーになるためです。
 
 APP_URL=http://localhost     ← この値は、ブラウザからアクセスするアプリケーションで使用するURLと一致させます。
 
@@ -113,6 +116,51 @@ php artisan dusk:fails
 
 // ※ 初回はこっち
 > tests\bin\connect-cms-test.bat db_clear   
+```
+
+## tips
+
+## エラー対応
+
+### エラー1
+
+`.env.dusk.local` で `APP_DEBUG=true` 時に下記エラーが出る。<br>
+原因は、押そうとしてるボタンが `phpdebugbar-header` と被って押せないため、テストエラーに。
+
+```
+1) Tests\Browser\Manage\PluginManageTest::testInvoke
+Facebook\WebDriver\Exception\ElementClickInterceptedException: element click intercepted: Element <button type="submit" class="btn btn-primary form-horizontal">...</button> is not clickable at point (1109, 1060). Other element would receive the click: <div class="phpdebugbar-header">...</div>
+```
+
+### 対応1-1
+
+`APP_DEBUG=true`でもテストが通るように、ウィンドウサイズを一時的に広げる
+
+修正例）
+```php
+    private function update()
+    {
+        $this->browse(function (Browser $browser) {
+            // bugfix: APP_DEBUG=trueだと,phpdebugbar-header とボタンが被って、ボタンが押せずにテストエラーになるため、ウィンドウサイズを一時的に広げる
+            $browser->resize(1920, 1880);
+
+            $browser->press('更新')
+                    ->assertTitleContains('Connect-CMS');
+            $this->screenshot($browser);
+
+            $browser->resize(1920, 1080);
+        });
+    }
+```
+
+### 対応1-2
+
+`.env.dusk.local` を `APP_DEBUG=false` に修正する
+
+```
+vi .env.dusk.local
+
+APP_DEBUG=false          ← APP_DEBUGはfalseにします。一部テストで画面下部のボタンとdebbugerが被って、ボタンが押せない判定になりテストがエラーになるためです。
 ```
 
 ## 参考URL
