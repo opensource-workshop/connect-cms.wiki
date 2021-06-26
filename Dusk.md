@@ -7,7 +7,6 @@
     * [クロームドライバーをインストール](#クロームドライバーをインストール)
     * [テストDB作成](#テストdb作成)
     * [.env.dusk.local作成](#envdusklocal作成)
-    * [テストDB初期化](#テストdb初期化)
 * [テスト実行](#テスト実行)
     * [クラス指定して１つだけテスト実行](#クラス指定して１つだけテスト実行)
     * [グループ指定でまとめてテスト実行](#グループ指定でまとめてテスト実行)
@@ -17,6 +16,7 @@
 * [tips](#tips)
     * [【重要】.env.duck.localが.envに反映される仕組み](#重要envducklocalがenvに反映される仕組み)
     * [本番環境にDuskをインストールしてはいけません](#本番環境にduskをインストールしてはいけません)
+    * [手動でテストDB初期化](#手動でテストdb初期化)
 * [エラー対応](#エラー対応)
     * [エラー1](#エラー1)
     * [対応1-1](#対応1-1)
@@ -58,20 +58,6 @@ DB_PORT=3306
 DB_DATABASE=test          ← 作成したテストDB(test)、ユーザ、パスワードに変更
 DB_USERNAME=homestead     ← 同上
 DB_PASSWORD=secret        ← 同上
-```
-
-### テストDB初期化
-
-キャッシュクリア, データベース作り直し, データ・初期追加
-
-```
-php artisan cache:clear
-php artisan config:clear
-php artisan migrate:fresh --env=dusk.local
-php artisan db:seed --env=dusk.local
-
-// 全テーブルを空にしたいだけであれば、php artisan migrate:fresh の代わりに下記コマンドを利用
-php artisan db:seed --class=TruncateAllTables --env=dusk.local
 ```
 
 ## テスト実行
@@ -138,6 +124,34 @@ php artisan dusk:fails
 
 [Laravel 6.x Laravel Dusk](https://readouble.com/laravel/6.x/ja/dusk.html)
 > Note: 本番環境にDuskをインストールしてはいけません。インストールすると、アプリケーションに対する未認証でのアクセスを許すようになります。
+
+### 手動でテストDB初期化
+
+テスト実行時に１度だけ、自動で下記を実行するため、テストDB初期化不要です。
+
+```
+php artisan config:clear
+php artisan migrate --env=dusk.local
+
+### 全テーブルを空にする
+php artisan db:seed --class=TruncateAllTables --env=dusk.local
+
+php artisan db:seed --env=dusk.local
+```
+
+手動でテストDB初期化等を行うなら、下記コマンドです。
+
+```
+### キャッシュクリア
+php artisan cache:clear
+php artisan config:clear
+
+### データベース作り直し
+php artisan migrate:fresh --env=dusk.local
+
+### データ・初期追加
+php artisan db:seed --env=dusk.local
+```
 
 ## エラー対応
 
