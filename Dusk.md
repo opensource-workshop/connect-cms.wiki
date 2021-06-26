@@ -15,6 +15,7 @@
     * [失敗したテストを再実行](#失敗したテストを再実行)
     * [batでまとめてテスト実行](#batでまとめてテスト実行)
 * [tips](#tips)
+    * [【重要】.env.duck.localが.envに反映される仕組み](#重要envducklocalがenvに反映される仕組み)
 * [エラー対応](#エラー対応)
     * [エラー1](#エラー1)
     * [対応1-1](#対応1-1)
@@ -120,6 +121,18 @@ php artisan dusk:fails
 
 ## tips
 
+### 【重要】.env.duck.localが.envに反映される仕組み
+
+[Laravel5.7: ブラウザテストを記述する#重要-envのコピー](https://qiita.com/sutara79/items/9190c8444a49842ca25a#重要-envのコピー)
+> ブラウザテストを実行すると `.env`ファイルの内容が一時的に書き換わります。
+具体的には下記の流れをたどるようです。
+> 
+> 1. `.env`のコピーが作られ、`.env.backup`と命名される。
+> 1. `.env`の内容が`.env.duck.local`の内容に置き換わる。
+> 1. ブラウザテスト終了。
+> 1. `.env`の内容が`.env.backup`に置き換わり、元に戻る。
+> 1. `.env.backup`が削除される。
+
 ## エラー対応
 
 ### エラー1
@@ -160,7 +173,8 @@ Facebook\WebDriver\Exception\ElementClickInterceptedException: element click int
 ```
 vi .env.dusk.local
 
-APP_DEBUG=false          ← APP_DEBUGはfalseにします。一部テストで画面下部のボタンとdebbugerが被って、ボタンが押せない判定になりテストがエラーになるためです。
+###APP_DEBUG=true
+APP_DEBUG=false
 ```
 
 ## 参考URL
