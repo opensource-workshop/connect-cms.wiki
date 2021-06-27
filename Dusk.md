@@ -18,6 +18,7 @@
     * [【重要】.env.duck.localが.envに反映される仕組み](#重要envducklocalがenvに反映される仕組み)
     * [本番環境にDuskをインストールしてはいけません](#本番環境にduskをインストールしてはいけません)
     * [手動でテストDB初期化](#手動でテストdb初期化)
+    * [テスト後データを画面で確認](#テスト後データを画面で確認)
 * [エラー対応](#エラー対応)
     * [エラー1](#エラー1)
     * [対応1-1](#対応1-1)
@@ -158,6 +159,14 @@ php artisan migrate:fresh --env=dusk.local
 
 ### データ・初期追加
 php artisan db:seed --env=dusk.local
+```
+
+### テスト後データを画面で確認
+
+`.env`の `DB_DATABASE` を `test` に切り替える事で、テスト後のデータを画面から確認できます。
+
+```.env
+DB_DATABASE=test
 ```
 
 ## エラー対応
