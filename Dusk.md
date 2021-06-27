@@ -9,6 +9,7 @@
     * [.env.dusk.local作成](#envdusklocal作成)
 * [テスト実行](#テスト実行)
     * [クラス指定して１つだけテスト実行](#クラス指定して１つだけテスト実行)
+        * [テストメソッド１つだけ指定してテスト実行](#テストメソッド１つだけ指定してテスト実行)
     * [グループ指定でまとめてテスト実行](#グループ指定でまとめてテスト実行)
     * [tests\Browser 配下のファイル末尾Test.phpを全てテスト実行](#testsbrowser-配下のファイル末尾testphpを全てテスト実行)
     * [失敗したテストを再実行](#失敗したテストを再実行)
@@ -71,6 +72,12 @@ php artisan dusk tests\Browser\User\HeaderArea.php
 tests\Browser\screenshots
 
 ※ duskの場合、`--env=dusk.local` を指定しなくても、`.env.dusk.local` があれば自動的に `.env` にその設定が反映されます。
+
+#### テストメソッド１つだけ指定してテスト実行
+
+```
+php artisan dusk tests\Browser\User\HeaderAreaTest.php --filter testInvoke
+```
 
 ### グループ指定でまとめてテスト実行
 
@@ -201,4 +208,5 @@ APP_DEBUG=false
 
 * [Laravel 6.x Laravel Dusk](https://readouble.com/laravel/6.x/ja/dusk.html)
 * [データベースのテスト 6.x Laravel](https://readouble.com/laravel/6.x/ja/database-testing.html)
+* [3. コマンドラインのテストランナー — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/textui.html)
 
