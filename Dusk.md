@@ -24,6 +24,8 @@
     * [対応1-1](#対応1-1)
     * [対応1-2](#対応1-2)
     * [対応1-3](#対応1-3)
+    * [エラー2](#エラー2)
+    * [対応2](#対応2)
 * [参考URL](#参考url)
 
 ## 準備
@@ -244,6 +246,23 @@ APP_DEBUG=false
     }
 ```
 </details>
+
+### エラー2
+
+テスト実行時に`Connection refused`エラーが発生
+全テスト実行時にまれに発生しました。
+
+```
+1) Tests\Browser\Core\MessageFirstShowTest::testMessageFirstShow
+Facebook\WebDriver\Exception\WebDriverCurlException: Curl error thrown for http POST to /session with params: {"capabilities":{"firstMatch":[{"browserName":"chrome","goog:chromeOptions":{"args":["--disable-gpu","--headless","--window-size=1920,1080"]}}]},"desiredCapabilities":{"browserName":"chrome","platform":"ANY","chromeOptions":{"args":["--disable-gpu","--headless","--window-size=1920,1080"]}}}
+
+Failed to connect to localhost port 9515: Connection refused
+```
+
+### 対応2
+
+再度テスト実施で解消します。
+（テストはPCに負荷がかかるため、通信が不安定になったのかもです。）
 
 
 ## 参考URL
