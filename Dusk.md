@@ -23,6 +23,7 @@
     * [エラー1](#エラー1)
     * [対応1-1](#対応1-1)
     * [対応1-2](#対応1-2)
+    * [対応1-3](#対応1-3)
 * [参考URL](#参考url)
 
 ## 準備
@@ -137,7 +138,8 @@ php artisan dusk:fails
 
 ### 手動でテストDB初期化
 
-テスト実行時に１度だけ、自動で下記を実行するため、テストDB初期化不要です。
+<details>
+<summary>テスト実行時に１度だけ、自動で下記を実行するため、テストDB初期化不要です。</summary>
 
 ```
 php artisan config:clear
@@ -148,8 +150,11 @@ php artisan db:seed --class=TruncateAllTables --env=dusk.local
 
 php artisan db:seed --env=dusk.local
 ```
+</details>
 
-手動でテストDB初期化等を行うなら、下記コマンドです。
+
+<details open>
+<summary>手動でテストDB初期化等を行うなら、下記コマンドです。</summary>
 
 ```
 ### キャッシュクリア
@@ -162,6 +167,7 @@ php artisan migrate:fresh --env=dusk.local
 ### データ・初期追加
 php artisan db:seed --env=dusk.local
 ```
+</details>
 
 ### テスト後データを画面で確認
 
@@ -185,7 +191,19 @@ Facebook\WebDriver\Exception\ElementClickInterceptedException: element click int
 
 ### 対応1-1
 
-`APP_DEBUG=true`でもテストが通るように、ウィンドウサイズを一時的に広げる
+`.env.dusk.local` を `APP_DEBUG=false` に修正する
+
+```
+vi .env.dusk.local
+
+###APP_DEBUG=true
+APP_DEBUG=false
+```
+
+### 対応1-2
+
+<details>
+<summary> APP_DEBUG=true でもテストが通るように、ウィンドウサイズを一時的に広げる</summary>
 
 修正例）
 ```php
@@ -203,17 +221,30 @@ Facebook\WebDriver\Exception\ElementClickInterceptedException: element click int
         });
     }
 ```
+</details>
 
-### 対応1-2
+### 対応1-3
 
-`.env.dusk.local` を `APP_DEBUG=false` に修正する
+<details>
+<summary>テストのsetUp()時に $this->closePhpdebugar() を呼ぶ</summary>
 
+修正例）
+```php
+    /**
+     * テスト前共通処理
+     *
+     * @return void
+     */
+    protected function setUp(): void
+    {
+        parent::setUp();
+
+        // APP_DEBUG=trueだと,phpdebugbar-header とボタンが被って、ボタンが押せずにテストエラーになるため、phpdebugbarを閉じる
+        $this->closePhpdebugar();
+    }
 ```
-vi .env.dusk.local
+</details>
 
-###APP_DEBUG=true
-APP_DEBUG=false
-```
 
 ## 参考URL
 
