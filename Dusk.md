@@ -52,6 +52,8 @@ cd /var/www/html/connect-cms/
 cp .env .env.dusk.local
 vi .env.dusk.local
 
+APP_DEBUG=false              ← falseをお勧めします。trueよりもHTMLの量が減りテストが若干早いです。
+
 APP_URL=http://localhost     ← この値は、ブラウザからアクセスするアプリケーションで使用するURLと一致させます。
 
 DB_CONNECTION=mysql
