@@ -81,4 +81,6 @@ composer phpcbf-any -- app/Plugins/User/Blogs/BlogsPlugin.php
     * [PHP_CodeSniffer/wiki/Annotated-Ruleset](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Annotated-Ruleset)  (phpcs.xmlの書き方の公式ドキュメント)
     * [PHP_CodeSniffer/wiki/Customisable-Sniff-Properties](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Customisable-Sniff-Properties)  (phpcsチェックルール一覧の公式ドキュメント)
     * [phpcs.xml.dist](https://github.com/squizlabs/PHP_CodeSniffer/blob/master/phpcs.xml.dist) (phpcs.xmlサンプル)
+* PHPCS 除外
+    * [Ignoring Parts of a File - Advanced Usage - squizlabs/PHP_CodeSniffer Wiki](https://github.com/squizlabs/PHP_CodeSniffer/wiki/Advanced-Usage#ignoring-parts-of-a-file)
 * [Scripts - Composer](https://getcomposer.org/doc/articles/scripts.md#writing-custom-commands)
