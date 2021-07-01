@@ -56,7 +56,7 @@ cd /var/www/html/connect-cms/
 cp .env .env.dusk.local
 vi .env.dusk.local
 
-APP_DEBUG=false              ← falseをお勧めします。trueよりもHTMLの量が減りテストが若干早いです。
+APP_DEBUG=false              ← falseに変更します。（押そうとしてるボタンが `phpdebugbar-header` と被って押せないエラーの回避と、trueよりもHTMLの量が減りテストが若干早くなります。）
 
 APP_URL=http://localhost     ← この値は、ブラウザからアクセスするアプリケーションで使用するURLと一致させます。
 
