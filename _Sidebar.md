@@ -65,6 +65,7 @@
   * [[Migration from NC2]]
   * [[CaptureFromNC3]]（NC3画面から）
   * [[Import HTML Page]]
+  * [[Migration from other systems]]（ワンクリック移行）
 * Other
   * [[Link]]
   * [[MultiLanguage]]（他言語化の際の注意点）
