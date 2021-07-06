@@ -7,7 +7,7 @@
 ![NC2移行](https://user-images.githubusercontent.com/12688974/124534740-d444e680-de4f-11eb-835e-99456cfe38ae.jpg)
 
 ### 注意する点
-* .env にNC2のDB情報を記載すること 
+* .env にNC2のDB情報を記載すること  
 NC2_DB_HOST=127.0.0.1  
 NC2_DB_PORT=3306  
 NC2_DB_DATABASE=nc2tmp  
