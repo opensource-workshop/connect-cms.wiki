@@ -27,6 +27,8 @@
     * [対応1-3](#対応1-3)
     * [エラー2](#エラー2)
     * [対応2](#対応2)
+    * [エラー3](#エラー3)
+    * [対応3](#対応3)
 * [参考URL](#参考url)
 
 ## 準備
@@ -272,6 +274,20 @@ Failed to connect to localhost port 9515: Connection refused
 再度テスト実施で解消します。
 （テストはPCに負荷がかかるため、通信が不安定になったのかもです。）
 
+### エラー3
+
+テスト実行すると下記エラーが出る。
+```
+ReflectionException: Class TruncateAllTables does not exist
+```
+
+### 対応3
+
+下記を実行してからもう１回やると、正常に実行されます。
+
+```
+composer dump-autoload
+```
 
 ## 参考URL
 
