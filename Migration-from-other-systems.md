@@ -13,7 +13,7 @@ NC2_DB_PORT=3306
 NC2_DB_DATABASE=nc2tmp  
 NC2_DB_USERNAME=nc2_user  
 NC2_DB_PASSWORD=nc2_password  
-NC2_DB_PREFIX=nc2_  
+NC2_DB_PREFIX=netcommons2_  
 NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\  
 
 * phpの設定（post_max_size, upload_max_filesize）が.tar.gzファイルより大きいこと
