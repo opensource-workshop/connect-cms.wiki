@@ -2,7 +2,7 @@
 ## NC2からの移行
 ### 用意するもの
 * Connect-CMS(最新版)
-* NC2䛾バックアップファイル(フルバックアップ.tar.gz)
+* NC2バックアップファイル(フルバックアップ.tar.gz)
 ### 移行イメージ
 ![NC2移行](https://user-images.githubusercontent.com/12688974/124534740-d444e680-de4f-11eb-835e-99456cfe38ae.jpg)
 
@@ -18,3 +18,7 @@ NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\
 
 * phpの設定（post_max_size, upload_max_filesize）が.tar.gzファイルより大きいこと
 * DB（mysql）の設定（max_allowed_packet）が.sqlファイルより大きいこと
+
+### 移行手順
+1. 管理画面の他システム移行ページへ
+2. ファイルをアップロードし、チェックボックスにチェックをし、ボタンを押下
