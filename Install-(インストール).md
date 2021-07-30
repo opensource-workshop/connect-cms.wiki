@@ -1,6 +1,6 @@
 ### 目次
 
-* [Requirements(必要条件)](#requirements%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6)
+* [Requirements(必要なツール等)](#requirements%E5%BF%85%E8%A6%81%E6%9D%A1%E4%BB%B6)
   * [Option](#option)
 * [Installation(インストール作業)](#installation%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E4%BD%9C%E6%A5%AD)
   * [DB/user creation(DB/ユーザ作成)](#dbuser-creationdbユーザ作成)
@@ -18,14 +18,21 @@
   * [Directory install(ディレクトリにインストールする場合)](#directory-installディレクトリにインストールする場合)
   * [関連ページ](#関連ページ)
 
-# Requirements(必要条件)
+# Requirements(必要なツール等)
 
   * PHP7.3 or later(PHP7.3以上)
-    * connect-cms
-        * Laravel 6
-  * apache
+    * PHP本体以外にPHP拡張モジュールのインストールも必要です。
+    * Connect-CMSは「Laravel ver6.X」を採用（2021年7月時点）しており、必要なPHP拡張モジュールはLaravelの要求に依存します。
+        * https://laravel.com/docs/6.x#server-requirements
+```
+（インストールコマンド例）
+$ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php-bcmath php73-php-ctype php73-php-json php73-php-mbstring php73-php-openssl php73-php-PDO php73-php-tokenizer php73-php-xml gcc
+```
+
+  * Apache ※後述の設定例はApache2.4を前提
     * mod_rewrite
   * git
+  * composer
   * MySQL 5.6 or later(MySQL5.6以上) or Maria DB(MySQL5.6以上相当)
 
 ## Option
@@ -43,8 +50,14 @@
 ## git clone
 
 ```
+# ドキュメントルートへ移動
 cd /var/www/html
+
+# GitHubからプログラムをダウンロード
 git clone https://github.com/opensource-workshop/connect-cms.git
+
+# プログラム群がダウンロードされていることを確認
+ls /var/www/html
 ```
 
 ## Download the library using composer(composerで利用ライブラリのダウンロード)
@@ -95,6 +108,8 @@ Syntax OK
 cd /var/www/html/connect-cms/
 cp .env.example .env
 vi .env
+
+「#」はコメントとして扱われます。
 
 APP_NAME=Laravel
 APP_ENV=local
@@ -147,7 +162,9 @@ chmod -R u+wr bootstrap/cache
 
 ## Check site display(サイト表示確認)
 
-http://localhost:8000
+（例：DNS設定済みの場合）http://xxx.com 
+
+（例：ローカル端末の場合）http://localhost:8000
 
 ### Initial login ID(初期ログインID)
 
