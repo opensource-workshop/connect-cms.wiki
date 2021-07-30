@@ -2,6 +2,7 @@
   * [git pull](#git-pull)
   * [Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)](#download-the-latest-library-using-composercomposerで利用ライブラリの最新をダウンロード)
   * Laravel
+    * [コンフィグキャッシュのクリア](#コンフィグキャッシュのクリア)
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
     * [Data import with seeder(seederでデータインポート)](#data-import-with-seederseederでデータインポート)
     * [※ .env手修正(1度のみ)](#env手修正1度のみ)
@@ -32,6 +33,12 @@ php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
 ```
 
 ## Laravel
+
+### コンフィグキャッシュのクリア
+
+```
+# php artisan config:clear
+```
 
 ### DB migration(DBマイグレーション)
 
