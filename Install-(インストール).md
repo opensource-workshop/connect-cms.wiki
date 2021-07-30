@@ -76,6 +76,9 @@ DocumentRoot /var/www/html/connect-cms/public
 
 #<Directory "/var/www/html">
 <Directory "/var/www/html/connect-cms/public">
+    AllowOverride All ←.htaccessの使用を許可する設定です。特段の事情がない限りはAllを設定してください。
+    Require all granted
+</Directory>
 ```
 
 #### apache restart(apache再起動)
