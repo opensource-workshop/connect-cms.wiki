@@ -13,7 +13,8 @@
 * ユーザ名：USERNAME
 * データベース名：USERNAME_test01
 * データベースパスワード：*********
-  
+![sakura_db_new](https://user-images.githubusercontent.com/13323806/127740812-a3d72088-11c2-4245-8b2f-913ac911fdb9.png)
+
 ### SSH 接続
 * さくらインターネットのユーザ名、パスワードでSSH接続する。
 * WinSCPで接続し、puttyでターミナルを立ち上げておくなどすると、便利かなと思います。
@@ -92,6 +93,7 @@ DB_DATABASE=USERNAME_test01
 DB_USERNAME=USERNAME
 DB_PASSWORD=***********
 </pre>
+![sakura_db](https://user-images.githubusercontent.com/13323806/127740803-1af16593-01d8-4a00-9a8c-2e69a7352bc4.png)
 APP_KEYの生成
 <pre>
 % php artisan key:generate
