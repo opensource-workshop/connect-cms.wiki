@@ -26,7 +26,7 @@
 /home/USERNAME/connect-cms
 </pre>
   
-### Connect-CMSコピー
+### Connect-CMSをGitHubよりダウンロード
 <pre>
 % git clone https://github.com/opensource-workshop/connect-cms.git test01
 Cloning into 'test01'...
@@ -38,7 +38,7 @@ Receiving objects: 100% (21847/21847), 9.70 MiB | 5.94 MiB/s, done.
 Resolving deltas: 100% (16263/16263), done.
 </pre>
   
-### Composerインストール
+### Composerをインストール
 ディレクトリ移動＆確認
 <pre>
 % cd /home/USERNAME/connect-cms/test01
@@ -62,7 +62,7 @@ Upgrading to version 1.10.19 (1.x channel).
 
 Use composer self-update --rollback to return to version 2.0.8
 </pre>
-Composerインストール
+ComposerによりConnect-CMS依存ライブラリのインストール
 <pre>
 % php composer.phar install
 Loading composer repositories with package information
@@ -73,13 +73,17 @@ Package operations: 86 installs, 0 updates, 0 removals
   - Installing symfony/polyfill-ctype (v1.13.1): Loading from cache
 ・・・
 </pre>
-### Composer初期設定
-.URL、データベース設定
+### Connect-CMS初期設定
+サイトのURLやConnect-CMSとデータベースとの接続設定等を変更します。
 <pre>
 % cp .env.example .env
 </pre>
-.envの変更点
+.envを編集
 <pre>
+% vi .env
+</pre>
+<pre>
+＜変更点＞
 APP_URL=https://USERNAME.sakura.ne.jp/test01
 DB_HOST=mysqlXX.USERNAME.sakura.ne.jp
 DB_PORT=3306
