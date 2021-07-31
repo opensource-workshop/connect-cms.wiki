@@ -5,6 +5,7 @@
 * https://USERNAME.sakura.ne.jp/test01/
 * HTTPSでインストールする場合は、共有SSL設定は済ませておく。
 * USERNAME はさくらインターネットのユーザ名に置き換えてください。
+* さくらのレンタルサーバでのデータベース作成方法は[コチラ](https://help.sakura.ad.jp/360000225021/)
   
 ### データベース作成
 * MySQL5.7
