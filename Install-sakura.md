@@ -83,6 +83,12 @@ Package operations: 86 installs, 0 updates, 0 removals
 .envを編集
 <pre>
 % vi .env
+※viエディタ参考：
+i - 入力モードへ（キーボードの文字入力でそのまま入力できます。）
+（入力モードで）右クリック - ペースト
+ESC - ノーマルモードへ（キーボードの方向KEYが使用できます。）
+（ノーマルモードで）:wq - 保存して閉じる
+（ノーマルモードで）x - 1文字削除
 </pre>
 <pre>
 ＜変更点＞
@@ -121,7 +127,7 @@ Seeding: DefaultUsersTableSeeder
 ### シンボリックリンク作成
 Laravelのルールではpublic配下をドキュメントルートに設定するが、さくらのレンタルサーバではそれができないため、シンボリックリンクで対応する。
 <pre>
-cd /home/USERNAME/www
+% cd /home/USERNAME/www
 % pwd
 /home/USERNAME/www
 % ln -s /home/USERNAME/connect-cms/test01/public/ test01
