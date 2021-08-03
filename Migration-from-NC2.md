@@ -75,3 +75,41 @@ export した際にmigration\import 以下にデータが作成される。
 Connect-CMS では、ファイルはページに紐づきます。  
 NC2 のグループルームに紐づいていたファイルは、グループルームの最初のページに紐づけられるように移行します。  
 NC2 の標準の公開エリアに紐づいていたものは、Connect-CMS では、紐づきページなし＝公開ファイルとして移行されます。  
+
+### エラー対応
+#### インポート時のエラー
+
+```
+   ErrorException  : parse_ini_file(C:\projects\connect-cms\htdocs\connect-cms\storage/app/migration/@insert/pages/0001/page.ini): failed to open stream: No such file or directory
+
+  at C:\projects\connect-cms\htdocs\connect-cms\app\Traits\Migration\MigrationTrait.php:764
+    760| 
+    761|                 $this->putMonitor(1, "Page data loop.", "dir = " . basename($path));
+    762| 
+    763|                 // ページの設定取得
+  > 764|                 $page_ini = parse_ini_file($path . '/page.ini', true);
+    765|                 //print_r($page_ini);
+    766| 
+    767|                 // @insert で page.ini がない場合は、import から参照する。
+    768|                 if ($this->import_base == '@insert/') {
+
+  Exception trace:
+
+  1   parse_ini_file("C:\projects\connect-cms\htdocs\connect-cms\storage/app/migration/@insert/pages/0001/page.ini")
+      C:\projects\connect-cms\htdocs\connect-cms\app\Traits\Migration\MigrationTrait.php:764
+
+  2   App\Console\Commands\Migration\ImportSite::importSiteImpl("all")
+      C:\projects\connect-cms\htdocs\connect-cms\app\Traits\Migration\MigrationTrait.php:638
+
+  Please use the argument -v to see more details.
+```
+
+#### インポート時のエラー対応
+
+```
+（Linuxの場合）
+cp storage/app/migration/import/pages/0001/page.ini storage/app/migration/@insert/pages/0001/page.ini
+
+（windowsの場合）
+copy storage\app\migration\import\pages\0001\page.ini storage\app\migration\@insert\pages\0001\page.ini
+```
