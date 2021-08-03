@@ -2,12 +2,13 @@ NetCommons2 からの移行について
   
 ### .env
 
-\# migration option (Common)  
+```.env
+# migration option (Common)  
 MIGRATION_JOB_MONITOR=true  
 MIGRATION_JOB_LOG=true  
 MIGRATION_CONFIG_PATH=C:\connect-cms\_migration_config\migration_config.ini  
   
-\# migration option (NetCommons2)  
+# migration option (NetCommons2)  
 NC2_DB_CONNECTION=mysql  
 NC2_DB_HOST=127.0.0.1  
 NC2_DB_PORT=3306  
@@ -16,13 +17,19 @@ NC2_DB_USERNAME=nc_user
 NC2_DB_PASSWORD=nc2_password  
 NC2_DB_PREFIX=nc2_  
 NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\  
+```
     
 上記のように、.env に移行元のNC2 情報を設定する。  
   
 ### エクスポート書式  
+
+```
 $ php artisan command:ExportNc2 対象 [redo(やり直し)]  
+```
   
 ### NC2 からエクスポートの実行  
+
+```
 $ php -d memory_limit=512M artisan command:ExportNc2 all {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 uploads {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 categories {redo}  
@@ -32,12 +39,17 @@ $ php -d memory_limit=512M artisan command:ExportNc2 plugins blogs {redo}
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins databases {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins forms {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 pages {redo}  
-  
+```
+
 ### インポート書式  
   
+```
 $ php artisan command:ImportSite 対象 [redo(やり直し)]  
+```
   
 ### インポートの実行  
+
+```
 $ php artisan command:ImportSite all {redo}  
 $ php artisan command:ImportSite uploads {redo}  
 $ php artisan command:ImportSite categories {redo}  
@@ -47,6 +59,7 @@ $ php artisan command:ImportSite plugins blogs {redo}
 $ php artisan command:ImportSite plugins databases {redo}  
 $ php artisan command:ImportSite plugins forms {redo}  
 $ php artisan command:ImportSite pages {redo}  
+```
   
 ### 説明
 エクスポートは ExportNc2 all が基本。NC2 をエクスポートします。  
@@ -113,3 +126,8 @@ cp storage/app/migration/import/pages/0001/page.ini storage/app/migration/@inser
 （windowsの場合）
 copy storage\app\migration\import\pages\0001\page.ini storage\app\migration\@insert\pages\0001\page.ini
 ```
+
+### 参考
+
+* NC2移行プログラム参考
+  * [NC2キャビネット移行プログラム対応](https://github.com/opensource-workshop/connect-cms/pull/929/files)
