@@ -1,26 +1,9 @@
 # apacheの複数php起動、CentOS7の場合
 
 ・CentOS7にphp7系を追加インストールする。<br />
-・・追加でインストールするphp(7.3)はFastCGI(php-fpm)で動作。システムのデフォルトのphp（5.4）と併用できるようにする<br />
-<br />
 ・php7系はSoftware Collectionリポジトリのphp7最新7.3を利用。<br />
 ・php(7.3)はFastCGI(php-fpm)で動作。システムのデフォルトのphp（5.4）と併用してます。<br />
-・php7.3のSoftware Collectionのサポート期限は、2024年6月まで。<br />
-　※ 参考 PHP7.3公式  2021/12/06まで（セキュリティサポート）<br />
-　※ 参考 PHP7.2公式  2020/11/30まで（セキュリティサポート） ※既に期限切れ<br />
-　※ 参考 PHP7.2ソフトウェアコレクション 2020年11月まで ※既に期限切れ<br />
-<br />
-
-* [ソフトウェアコレクション - サポート期間](https://access.redhat.com/support/policy/updates/rhscl-rhel7)
-* [PHPのリリース日とサポート期限 - Qiita](https://qiita.com/bezeklik/items/72d1ff8393f66673e2bc)
-
-http://www.tooyama.org/el7/scl.html
-> Software Collectionsで提供されるパッケージについて
-> CentOSでSoftware Collectionsパッケージをインストールするには、yumコマンドで次のリポジトリーパッケージをインストールします。
-> CentOS向けにはRHELSC互換の各種パッケージをインストールできるcentos-release-scl-rhと、
-> CentOS SCLo SIGが提供するパッケージをインストールできるcentos-release-sclが用意されています。
-
-⇒ centos-release-scl-rhで問題なし。
+・apache設定で追加インストールしたphp7を指定する。<br />
 
 ```
 yum install centos-release-scl scl-utils
@@ -209,6 +192,28 @@ exclude=kern*
 ```
 yum install --disableexcludes=all --enablerepo=centos-sclo-rh rh-php73 rh-php73-php-devel rh-php73-php-mbstring rh-php73-php-mysqlnd rh-php73-php-xml rh-php73-php-gd rh-php73-php-bcmath rh-php73-php-fpm
 ```
+
+### 参考：Software Collectionのサポート期限
+
+・php7.3のSoftware Collectionのサポート期限は、2024年6月まで。<br />
+　※ 参考 PHP7.3公式  2021/12/06まで（セキュリティサポート）<br />
+　※ 参考 PHP7.2公式  2020/11/30まで（セキュリティサポート） ※既に期限切れ<br />
+　※ 参考 PHP7.2ソフトウェアコレクション 2020年11月まで ※既に期限切れ<br />
+<br />
+
+* [ソフトウェアコレクション - サポート期間](https://access.redhat.com/support/policy/updates/rhscl-rhel7)
+* [PHPのリリース日とサポート期限 - Qiita](https://qiita.com/bezeklik/items/72d1ff8393f66673e2bc)
+
+### 参考：centos-release-scl-rhとcentos-release-sclの違い
+
+http://www.tooyama.org/el7/scl.html
+> Software Collectionsで提供されるパッケージについて
+> CentOSでSoftware Collectionsパッケージをインストールするには、yumコマンドで次のリポジトリーパッケージをインストールします。
+> CentOS向けにはRHELSC互換の各種パッケージをインストールできるcentos-release-scl-rhと、
+> CentOS SCLo SIGが提供するパッケージをインストールできるcentos-release-sclが用意されています。
+
+⇒ centos-release-scl-rhで問題なし。
+
 
 ### 参考リンク
 
