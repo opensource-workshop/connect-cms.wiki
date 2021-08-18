@@ -16,7 +16,10 @@
     * [対応1](#対応1)
     * [エラー2](#エラー2)
     * [対応2](#対応2)
-* [参考リンク](#参考リンク)
+* [参考](#参考)
+    * [参考：Software Collectionのサポート期限](#参考software-collectionのサポート期限)
+    * [参考：centos-release-scl-rhとcentos-release-sclの違い](#参考centos-release-scl-rhとcentos-release-sclの違い)
+    * [参考リンク](#参考リンク)
 
 ## CentOS7＋PHP7
 ### 概要 
@@ -221,6 +224,8 @@ yumの除外設定をオプション指定で無効にする `--disableexcludes=
 ```
 yum install --disableexcludes=all --enablerepo=centos-sclo-rh rh-php73 rh-php73-php-devel rh-php73-php-mbstring rh-php73-php-mysqlnd rh-php73-php-xml rh-php73-php-gd rh-php73-php-bcmath rh-php73-php-fpm
 ```
+
+## 参考
 
 ### 参考：Software Collectionのサポート期限
 
