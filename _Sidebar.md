@@ -6,6 +6,7 @@
   * [[Install-sakura]]（さくらのレンタルサーバ）
   * [[Install-Xserver]]（XServer）
   * [[Install-lolipop]]（ロリポップ-ハイスピードプラン）
+  * [[install-CentOS7]]（CentOS7＋PHP7）
   * [[Update (アップデート)]]
 * Plans
   * [[Road map(ロードマップ)]]  
