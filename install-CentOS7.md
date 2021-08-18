@@ -109,11 +109,11 @@ Syntax OK
 ```
 
 
-
-
-
+## エラー対応
 
 ### エラー１
+
+複数php-fpmを動かしていた時のエラー
 
 ```
 # systemctl status rh-php73-php-fpm -l
@@ -134,6 +134,9 @@ Syntax OK
 
 
 ### 対応１
+
+<details>
+<summary>php-fpmを２つ動かす場合は、listen のポート変更する</summary>
 
 ```
 chown root.wheel -R /etc/opt/rh/rh-php73/
@@ -165,8 +168,11 @@ listen = 127.0.0.1:9001
 12月 08 16:05:18 php73.xxxxxx systemd[1]: Started The PHP FastCGI Process Manager.
 ⇒ 動いた
 ```
+</details>
 
 ### エラー2
+
+yum installで除外設定の影響エラー
 
 ```
 yum install --enablerepo=centos-sclo-rh rh-php73 rh-php73-php-devel rh-php73-php-mbstring rh-php73-php-mysqlnd rh-php73-php-xml rh-php73-php-gd rh-php73-php-bcmath rh-php73-php-fpm
@@ -189,11 +195,16 @@ exclude=kern*
 
 ### 対応２
 
+yumの除外設定をオプション指定で無効にする `--disableexcludes=all`
+
 ```
 yum install --disableexcludes=all --enablerepo=centos-sclo-rh rh-php73 rh-php73-php-devel rh-php73-php-mbstring rh-php73-php-mysqlnd rh-php73-php-xml rh-php73-php-gd rh-php73-php-bcmath rh-php73-php-fpm
 ```
 
 ### 参考：Software Collectionのサポート期限
+
+<details>
+<summary>Software Collectionのサポート期限</summary>
 
 ・php7.3のSoftware Collectionのサポート期限は、2024年6月まで。<br />
 　※ 参考 PHP7.3公式  2021/12/06まで（セキュリティサポート）<br />
@@ -204,7 +215,12 @@ yum install --disableexcludes=all --enablerepo=centos-sclo-rh rh-php73 rh-php73-
 * [ソフトウェアコレクション - サポート期間](https://access.redhat.com/support/policy/updates/rhscl-rhel7)
 * [PHPのリリース日とサポート期限 - Qiita](https://qiita.com/bezeklik/items/72d1ff8393f66673e2bc)
 
+</details>
+
 ### 参考：centos-release-scl-rhとcentos-release-sclの違い
+
+<details>
+<summary>centos-release-scl-rhとcentos-release-sclの違い</summary>
 
 http://www.tooyama.org/el7/scl.html
 > Software Collectionsで提供されるパッケージについて
@@ -214,6 +230,7 @@ http://www.tooyama.org/el7/scl.html
 
 ⇒ centos-release-scl-rhで問題なし。
 
+</details>
 
 ### 参考リンク
 
