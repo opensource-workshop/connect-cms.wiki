@@ -13,10 +13,10 @@
     * [apache設定例 php7系](#apache設定例-php7系)
 * [エラー対応](#エラー対応)
     * [エラー1](#エラー1)
-    * [対応1-1](#対応1)
+    * [対応1](#対応1)
     * [エラー2](#エラー2)
     * [対応2](#対応2)
-* [参考URL](#参考url)
+* [参考リンク](#参考リンク)
 
 ## CentOS7＋PHP7
 ### 概要 
@@ -132,7 +132,7 @@ apachectl graceful
 
 ## エラー対応
 
-### エラー１
+### エラー1
 
 複数php-fpmを動かしていた時のエラー
 
@@ -154,7 +154,7 @@ apachectl graceful
 ```
 
 
-### 対応１
+### 対応1
 
 <details>
 <summary>php-fpmを２つ動かす場合は、listen のポート変更する</summary>
@@ -214,7 +214,7 @@ exclude=kern*
 ⇒ kernelのupdateが止められていた。
 ```
 
-### 対応２
+### 対応2
 
 yumの除外設定をオプション指定で無効にする `--disableexcludes=all`
 
