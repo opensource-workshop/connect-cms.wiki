@@ -24,10 +24,10 @@
 ## CentOS7＋PHP7
 ### 概要 
 
-・CentOS7にphp7系を追加インストールする。<br />
-・php7系はSoftware Collectionリポジトリのphp7最新7.3を利用。<br />
-・php(7.3)はFastCGI(php-fpm)で動作。システムのデフォルトのphp（5.4）と併用してます。<br />
-・apache設定で追加インストールしたphp7を指定する。<br />
+* CentOS7にphp7系を追加インストールする。
+* php7系はSoftware Collectionリポジトリのphp7最新7.3を利用する。
+* php(7.3)はFastCGI(php-fpm)で動作。システムのデフォルトのphp（5.4）と併用する。
+* apache設定で追加インストールしたphp7を指定する。
 
 ### Software Collectionリポジトリをインストール
 
