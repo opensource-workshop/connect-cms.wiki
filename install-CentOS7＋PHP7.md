@@ -115,12 +115,12 @@ systemctl enable rh-php73-php-fpm
 // apache設定例
 ```.conf
 <VirtualHost *:80>
-    DocumentRoot /var/www/html.php73
+    DocumentRoot /var/www/html
     ServerName php73.xxxxxx
-    ErrorLog logs/php73-error_log
-    CustomLog logs/php73-access_log combined
+    ErrorLog logs/error_log
+    CustomLog logs/access_log combined
 
-    # php-fpmで動作させる設定
+    # php-fpm(php7)で動作させる設定
     <FilesMatch \.php$>
         SetHandler "proxy:fcgi://127.0.0.1:9000"
     </FilesMatch>
