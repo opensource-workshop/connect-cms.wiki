@@ -11,6 +11,9 @@
         * [参考：php.ini-production等のサンプル設定がどこにあるか](#参考phpini-production等のサンプル設定がどこにあるか)
     * [php-fpm設定](#php-fpm設定)
     * [apache設定例 php7系](#apache設定例-php7系)
+* [Connect-CMS](#Connect-CMS)
+    * [Connect-CMSインストール](#connect-cmsインストール)
+    * [Connect-CMSアップデート](#connect-cmsアップデート)
 * [エラー対応](#エラー対応)
     * [エラー1](#エラー1)
     * [対応1](#対応1)
@@ -131,7 +134,20 @@ apachectl configtest
 apachectl graceful
 ```
 
-これで設定完了です。
+これでCentOS7＋PHP7の設定完了です。
+
+## Connect-CMS
+### Connect-CMSインストール
+
+1. コマンドでコマンドラインのphpバージョンを7に切り替える。<br />
+`source scl_source enable rh-php73`
+1. [インストール作業](https://github.com/opensource-workshop/connect-cms/wiki/Install-%28インストール%29#installationインストール作業) をする
+
+### Connect-CMSアップデート
+
+1. コマンドでコマンドラインのphpバージョンを7に切り替える。<br />
+`source scl_source enable rh-php73`
+1. [アップデート作業](https://github.com/opensource-workshop/connect-cms/wiki/Update-%28アップデート%29) をする
 
 ## エラー対応
 
