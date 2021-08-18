@@ -68,4 +68,4 @@
   * [[Migration from other systems]]（ワンクリック移行）
 * Other
   * [[Link]]
-  * [[MultiLanguage]]（他言語化の際の注意点）
+  * [[MultiLanguage]]（多言語化の際の注意点）
