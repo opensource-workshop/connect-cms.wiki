@@ -1,18 +1,38 @@
-# apacheの複数php起動、CentOS7の場合
+### 目次
+
+* [CentOS7＋PHP7](#centos7php7)
+    * [概要](#概要)
+    * [Software Collectionリポジトリをインストール](#software-collectionリポジトリをインストール)
+    * [Software Collectionリポジトリの無効化](#software-collectionリポジトリの無効化)
+    * [Software Collectionリポジトリのphp7インストール](#software-collectionリポジトリのphp7インストール)
+    * [Software Collectionのphp7設定](#software-collectionのphp7設定)
+        * [参考：コマンドラインのphpバージョン切り替え](#参考コマンドラインのphpバージョン切り替え)
+        * [参考：php.iniの設定か所はこれでわかる](#参考phpiniの設定か所はこれでわかる)
+        * [参考：php.ini-production等のサンプル設定がどこにあるか](#参考phpini-production等のサンプル設定がどこにあるか)
+    * [php-fpm設定](#php-fpm設定)
+    * [apache設定例 php7系](#apache設定例-php7系)
+* [エラー対応](#エラー対応)
+    * [エラー1](#エラー1)
+    * [対応1-1](#対応1)
+    * [エラー2](#エラー2)
+    * [対応2](#対応2)
+* [参考URL](#参考url)
+
+## CentOS7＋PHP7
+### 概要 
 
 ・CentOS7にphp7系を追加インストールする。<br />
 ・php7系はSoftware Collectionリポジトリのphp7最新7.3を利用。<br />
 ・php(7.3)はFastCGI(php-fpm)で動作。システムのデフォルトのphp（5.4）と併用してます。<br />
 ・apache設定で追加インストールしたphp7を指定する。<br />
 
+### Software Collectionリポジトリをインストール
+
 ```
 yum install centos-release-scl scl-utils
-
-## yum-cronがある場合は下記実行
-cp /etc/yum.repos.d/CentOS-SCLo-scl.repo /etc/yum-cron.repos.d/
-cp /etc/yum.repos.d/CentOS-SCLo-scl-rh.repo /etc/yum-cron.repos.d/
 ```
 
+### Software Collectionリポジトリの無効化
 
 ```
 vi /etc/yum.repos.d/CentOS-SCLo-scl.repo
@@ -28,33 +48,15 @@ enabled=1
 enabled=0
 ```
 
+### Software Collectionリポジトリのphp7インストール
 
 ```
 yum install --enablerepo=centos-sclo-rh rh-php73 rh-php73-php-devel rh-php73-php-mbstring rh-php73-php-mysqlnd rh-php73-php-xml rh-php73-php-gd rh-php73-php-bcmath rh-php73-php-fpm
 ```
 
-```
-## phpバージョン切り替え
-source scl_source enable rh-php73
-php -v
+### Software Collectionのphp7設定
 
-PHP 7.3.11 (cli) (built: Dec 10 2019 16:14:50) ( NTS )
-Copyright (c) 1997-2018 The PHP Group
-Zend Engine v3.3.11, Copyright (c) 1998-2018 Zend Technologies
-```
-
-
-```
-## (2) phpの設定
-## phpのtarball内のphp.ini-developmentもしくはphp.ini-productionを<<installed dir>>/etc/php.iniにコピーして、適宜編集する。
-
-cd /opt/rh/rh-php73/root
-find . -name *php.ini*
-
-./usr/share/doc/rh-php73-php-common-7.3.11/php.ini-development
-./usr/share/doc/rh-php73-php-common-7.3.11/php.ini-production
-```
-
+php.ini-productionを/etc/php.iniにコピーして、適宜編集する。
 
 ```
 mv /etc/opt/rh/rh-php73/php.ini /etc/opt/rh/rh-php73/php.ini.`date +\%Y\%m\%d`
@@ -65,11 +67,31 @@ chown root.wheel /etc/opt/rh/rh-php73/php.ini
 chmod g+w /etc/opt/rh/rh-php73/php.ini
 ```
 
-※ 参考：php.iniの設定か所はこれでわかる
+#### 参考：コマンドラインのphpバージョン切り替え
+```
+source scl_source enable rh-php73
+php -v
+
+PHP 7.3.11 (cli) (built: Dec 10 2019 16:14:50) ( NTS )
+Copyright (c) 1997-2018 The PHP Group
+Zend Engine v3.3.11, Copyright (c) 1998-2018 Zend Technologies
+```
+
+#### 参考：php.iniの設定か所はこれでわかる
 ```
 php -i | grep "Loaded Configuration File"
 Loaded Configuration File => /etc/opt/rh/rh-php73/php.ini 
 ```
+
+#### 参考：php.ini-production等のサンプル設定がどこにあるか
+```
+cd /opt/rh/rh-php73/root
+find . -name *php.ini*
+
+./usr/share/doc/rh-php73-php-common-7.3.11/php.ini-development
+./usr/share/doc/rh-php73-php-common-7.3.11/php.ini-production
+```
+
 
 ### php-fpm設定
 
@@ -84,7 +106,7 @@ systemctl enable rh-php73-php-fpm
 
 ### apache設定例 php7系
 
-// 例
+// apache設定例
 ```.conf
 <VirtualHost *:80>
     DocumentRoot /var/www/html.php73
@@ -99,15 +121,14 @@ systemctl enable rh-php73-php-fpm
 </VirtualHost>
 ```
 
-
+設定を反映させるために、apacheをゆるやかに再起動
 
 ```
-# apachectl configtest
-Syntax OK
-# apachectl graceful
-→ できた。
+apachectl configtest
+apachectl graceful
 ```
 
+これで設定完了です。
 
 ## エラー対応
 
