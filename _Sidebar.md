@@ -4,7 +4,7 @@
 * Install
   * [[Install (インストール)]]
   * [[Install-sakura]]（さくらのレンタルサーバ）
-    * [[Install-sakura-root]] ドキュメントルート版  
+    * [[Install-sakura-root]]（ドキュメントルート版）  
   * [[Install-Xserver]]（XServer）
   * [[Install-lolipop]]（ロリポップ-ハイスピードプラン）
   * [[install-CentOS7＋PHP7]]
