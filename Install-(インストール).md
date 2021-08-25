@@ -33,7 +33,7 @@ $ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php
     * mod_rewrite
   * git
   * composer
-  * MySQL 5.6 or later(MySQL5.6以上) or Maria DB(MySQL5.6以上相当)
+  * MySQL 5.7 or later(MySQL5.7以上) or Maria DB(MySQL5.7以上相当)
 
 ## Option
 
