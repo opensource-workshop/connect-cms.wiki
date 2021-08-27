@@ -39,6 +39,7 @@ $ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php
 
   * PHP
     * GD (wysiwygの画像リサイズ)
+    * php_ldap (LDAP認証)
   * Apache
     * mod_shib (Shibboleth認証)
 
