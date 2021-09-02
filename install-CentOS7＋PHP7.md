@@ -32,6 +32,7 @@
 * php(7.3)はFastCGI(php-fpm)で動作。システムのデフォルトのphp（5.4）と併用する。
 * apache設定で追加インストールしたphp7を指定する。
 
+
 ### Software Collectionリポジトリをインストール
 
 ```
