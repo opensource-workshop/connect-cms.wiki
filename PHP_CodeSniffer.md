@@ -1,3 +1,5 @@
+PHP_CodeSniffer (略称phpcs) は、コーディング規約チェックツールです。<br>
+
 // phpcsのルール<br>
 [/phpcs.xml](https://github.com/opensource-workshop/connect-cms/blob/master/phpcs.xml)
 
