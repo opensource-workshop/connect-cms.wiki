@@ -223,6 +223,25 @@ https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/De
 
 ### インストール完了
 以上で、レンタルサーバColorfulBoxへのConnect-CMSのインストールは完了です。  
+
+#### 参考 
+インストール失敗で、ディレクトリ「test01」を削除して、最初からやり直す場合  
+ディレクトリ「connect-cms」に移動して、ディレクトリ「test01」を削除する。
+<pre>
+[UserName@ｻｰﾊﾞｰ名 public_html]$ cd /home/UserName/connect-cms
+
+(説明：現在居るディレクトリを確認）
+[UserName@ｻｰﾊﾞｰ名 connect-cms]$ pwd 
+
+（実行結果）
+/home/UserName/connect-cms
+
+[UserName@ｻｰﾊﾞｰ名 connect-cms]$ rm -r test01
+rm: remove write-protected regular file 'test01/.git/objects/pack/pack-6c967df1f4031205c5b5b6383635a7882a9b56ac.idx'? y　 ※イェス（y）を入力
+rm: remove write-protected regular file 'test01/.git/objects/pack/pack-6c967df1f4031205c5b5b6383635a7882a9b56ac.pack'? y  ※イェス（y）を入力
+[UserName@ｻｰﾊﾞｰ名 connect-cms]$
+</pre>
+
 ### アップデート
 Connect-CMSは現在（2021-01-04）、活発に開発されているCMSです。  
 適宜アップデートすることをお勧めします。  
