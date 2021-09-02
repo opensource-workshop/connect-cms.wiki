@@ -226,8 +226,11 @@ https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/De
 
 #### 参考 
 インストール失敗で、ディレクトリ「test01」を削除して、最初からやり直す場合  
-ディレクトリ「connect-cms」に移動して、ディレクトリ「test01」を削除する。
+データベースと、ディレクトリ「test01」を削除する。  
+データベース削除は、cPnelの「データベース」の「MySQLデータベース」を使い削除する
 <pre>
+ディレクトリ「test01」の削除方法
+
 [UserName@ｻｰﾊﾞｰ名 public_html]$ cd /home/UserName/connect-cms
 
 (説明：現在居るディレクトリを確認）
