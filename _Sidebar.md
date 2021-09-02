@@ -7,6 +7,7 @@
     * [[Install-sakura-root]]（ドキュメントルート版）  
   * [[Install-Xserver]]（XServer）
   * [[Install-lolipop]]（ロリポップ-ハイスピードプラン）
+  * [[Install-ColorfulBox]]（カラフルボックス）
   * [[install-CentOS7＋PHP7]]
   * [[Update (アップデート)]]
 * Plans
