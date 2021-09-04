@@ -200,6 +200,8 @@ Laravelのルールではpublic配下をドキュメントルートに設定す�
 <pre>
 [UserName@ｻｰﾊﾞｰ名 test01]$ cd /home/UserName/public_html（※UserNameを変更して実行）
 [UserName@ｻｰﾊﾞｰ名  public_html]$ pwd
+
+（実行結果）
 /home/UserName/wwwpublic_html
 
 [UserName@ｻｰﾊﾞｰ名  public_html]$ ln -s /home/UserName/connect-cms/test01/public/ test01
