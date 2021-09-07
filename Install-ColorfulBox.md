@@ -43,7 +43,7 @@ cPnelの「データベース」の「MySQLデータベース」か「MySQLデ�
 ### ②ドキュメントルート（/home/ユーザーネーム/public_html　配下）以外のディレクトリに、Connect-CMSをインストール  
 ### ②-1　Connect-CMSをダウンロード    
 #### Connect-CMS インストール用ディレクトリ作成
-<pre>
+```
 
 ※SSH接続した時の既定ディレクトリは「/home/UserName」
  　
@@ -62,7 +62,7 @@ cPnelの「データベース」の「MySQLデータベース」か「MySQLデ�
 （実行結果）
 /home/UserName/connect-cms
 
-</pre>
+```
   
 #### Connect-CMSをGitHubよりダウンロード
 <pre>
