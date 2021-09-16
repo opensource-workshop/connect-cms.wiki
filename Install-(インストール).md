@@ -200,7 +200,7 @@ APP_URL=http://localhost/dir_laravel
 
 # 複数のサイトをディレクトリインストールする場合 APP_NAME をサイト毎に変更します。
 # 変更する事で SESSION_COOKIE の名前が重複しなくなり、ディレクトリインストールしたサイトの片方ログインしたら、もう片方が強制ログアウトされる問題が解消します。
-APP_NAME=Laravel
+APP_NAME="Connect-CMS"
 </pre>
 
 ## 関連ページ
