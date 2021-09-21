@@ -21,7 +21,9 @@ https://www.tiny.cloud/docs-4x/
 
 * [ファイル添付](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/file)
 * [翻訳（外部サービス）](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/translate)
-* [PDFアップロード（外部サービス）](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/pdf)<br />[APIドキュメント](https://github.com/opensource-workshop/connect-cms/wiki/PDF-Upload-API)
+* [PDFアップロード（外部サービス）](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/pdf)
+  * [APIドキュメント](https://github.com/opensource-workshop/connect-cms/wiki/PDF-Upload-API)
+  * [セットアップ](https://github.com/opensource-workshop/connect-cms/wiki/PDF-Upload-Setup)
 
 ### テーマ毎に変更できるWYSIWYG設定
 
