@@ -21,6 +21,7 @@ https://www.tiny.cloud/docs-4x/
 
 * [ファイル添付](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/file)
 * [翻訳 ※有償機能](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/translate)
+* [PDFアップロード ※有償機能](https://github.com/opensource-workshop/connect-cms/tree/master/public/js/tinymce/plugins/pdf)
 
 ### テーマ毎に変更できるWYSIWYG設定
 
