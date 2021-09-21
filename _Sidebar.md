@@ -40,6 +40,7 @@
   * [[Approval]]（承認機能）
 * WYSIWYG
   * [[WYSIWYG]]
+    * [[PDF Upload Setup]]
 * Session
   * [[Session]]
 * Programing tips
