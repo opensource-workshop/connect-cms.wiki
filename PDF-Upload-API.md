@@ -1,5 +1,5 @@
-WYSIWYGのPDFアップロードプラグインのAPI仕様を記載します。
-PDFアップロードプラグインは、PDFサムネイルを自動作成します。
+WYSIWYGのPDFアップロードプラグインから呼び出している、外部サービスAPIの仕様を記載します。<br />
+PDFアップロードプラグインは、PDFサムネイルを自動作成するプラグインです。<br />
 
 ## Request
 
@@ -13,3 +13,15 @@ POST URL
 
 | Parameter name | Value | Required | Description |
 | -------------- | ----- | -------- | ----------- |
+
+## Response
+
+```json
+{
+}
+```
+
+### Parameters
+
+| Parameter name | Value | Description |
+| -------------- | ----- | ----------- |
