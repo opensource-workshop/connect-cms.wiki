@@ -46,3 +46,21 @@ php artisan make:migration create_tablenames --create=tablenames
 // テーブル変更
 php artisan make:migration add_columnname_tablenames --table=tablenames
 </pre>
+  
+HTTP レスポンスコードを元に決めていく。  
+  
+1. 情報レスポンス (100–199),
+1. 成功レスポンス (200–299),
+1. リダイレクト (300–399),
+1. クライアントエラー (400–499),
+1. サーバエラー (500–599)
+  
+### フォーマット  
+JSON  
+{  
+    "code":{レスポンスコード},  
+    "message":"{メッセージ}",  
+    "API固有の名前":"{API固有の返答}"  
+}  
+
+
