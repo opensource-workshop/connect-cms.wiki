@@ -2,10 +2,8 @@
 ここでは、Connect-CMS のWYSIWYG 機能について、説明します。  
   
 ## TinyMCE
-* valid_elements  
-<a href="https://www.tiny.cloud/docs-3x/reference/configuration/Configuration3x@valid_elements/" target="_blank">https://www.tiny.cloud/docs-3x/reference/configuration/Configuration3x@valid_elements/</a>
-* TinyMCE | Documentation<br>
-https://www.tiny.cloud/docs-4x/
+### TinyMCE | Documentation  
+https://www.tiny.cloud/docs/
 
 ### lib
 
