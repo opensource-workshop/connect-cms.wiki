@@ -1,6 +1,5 @@
 ## WYSIWYG  
-* CSS 反映  
-* 多言語のリンク埋め込み  
+ここでは、Connect-CMS のWYSIWYG 機能について、説明します。  
   
 ## TinyMCE
 * valid_elements  
