@@ -30,3 +30,9 @@ Connect-CMS(WYSIWYG)、Connect-CMS(サーバ・PHP)までは、Connect-CMS に�
 外部サービスの部分は、Connect-CMS をサービス提供する事業者などが実装する部分というルールになっています。  
   
 各外部サービスのインターフェースは、このページの下の階層にある、それぞれの外部サービスページを参照してください。
+
+### Connect-CMS 自体のAPI
+
+[オンラインマニュアルのAPIページ](https://connect-cms.jp/manual/api)を参照してください。
+
+
