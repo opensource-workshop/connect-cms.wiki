@@ -60,8 +60,9 @@
   * [[npm]]
   * [[package.json]]
   * [[コントローラー側の$this--can()-の調査]]
-  * [[API]]
+  * [[API]] (外部サービスAPI)
     * [[PDF Upload API]]
+    * [[Translate API]]
   * [[Test Case]]（テストケース）
   * [[memo]]（永原のメモ）
   * [[TCPDF]]（実装サンプル）
