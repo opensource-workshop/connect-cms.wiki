@@ -40,6 +40,7 @@
   * [[Approval]]（承認機能）
 * WYSIWYG
   * [[WYSIWYG]]
+    * [[Translate Setup]]
     * [[PDF Upload Setup]]
 * Session
   * [[Session]]
@@ -61,8 +62,8 @@
   * [[package.json]]
   * [[コントローラー側の$this--can()-の調査]]
   * [[API]] (外部サービスAPI)
-    * [[PDF Upload API]]
     * [[Translate API]]
+    * [[PDF Upload API]]
   * [[Test Case]]（テストケース）
   * [[memo]]（永原のメモ）
   * [[TCPDF]]（実装サンプル）
