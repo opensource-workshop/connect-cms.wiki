@@ -3,7 +3,7 @@ Programing tips package.json.
 # Connect-CMSは、`package.json`及び`package-lock.json`のJavascriptライブラリは開発に使用していません。
 
 2021-05-21時点で使ってないです。<br />
-今後使いたいなぁ。
+[今後使いたいなぁ。](https://github.com/opensource-workshop/connect-cms/issues/990#issuecomment-934030859)
 
 [package.json blame](https://github.com/opensource-workshop/connect-cms/blame/master/package.json)<br />
 [package-lock.json.bk20211005](https://github.com/opensource-workshop/connect-cms/blob/master/package-lock.json.bk20211005) ※ 使ってないため、`package-lock.json` ⇒ `package-lock.json.bk20211005` にリネームして退避
