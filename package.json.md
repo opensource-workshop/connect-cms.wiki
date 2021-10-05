@@ -6,7 +6,7 @@ Programing tips package.json.
 今後使いたいなぁ。
 
 [package.json blame](https://github.com/opensource-workshop/connect-cms/blame/master/package.json)<br />
-[package-lock.json](https://github.com/opensource-workshop/connect-cms/blob/master/package-lock.json)
+[package-lock.json.bk20211005](https://github.com/opensource-workshop/connect-cms/blob/master/package-lock.json.bk20211005) ※ 使ってないため、`package-lock.json` ⇒ `package-lock.json.bk20211005` にリネームして退避
 
 ## private
 
