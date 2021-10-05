@@ -1,4 +1,4 @@
-（今後対応予定：https://github.com/opensource-workshop/connect-cms/pull/989）<br />
+
 WYSIWYGの翻訳プラグインから呼び出している、外部サービスAPIの仕様を記載します。<br />
 
 ## Request
