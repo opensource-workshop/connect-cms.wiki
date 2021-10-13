@@ -134,4 +134,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/De
 Connect-CMSは現在（2021-01-04）、活発に開発されているCMSです。  
 適宜アップデートすることをお勧めします。  
 アップデート方法は以下のページを参考にしてください。  
+アップデート方法の `php` コマンドは `/usr/local/php/7.3/bin/php` に読み替えて実施してください。<br />
 [[Update (アップデート)]]
+
+
