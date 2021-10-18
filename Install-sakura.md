@@ -56,14 +56,6 @@ Downloading...
 Composer (version 2.0.8) successfully installed to: /home/USERNAME/connect-cms/test01/composer.phar
 Use it: php composer.phar
 </pre>
-Composerバージョンダウン（Connect-CMSで使っているライブラリに合わせるため）
-<pre>
-% php composer.phar self-update --1
-Warning: You forced the install of 1.10.19 via --1, but 2.0.8 is the latest stable version. Updating to it via composer self-update --stable is recommended.
-Upgrading to version 1.10.19 (1.x channel).
-
-Use composer self-update --rollback to return to version 2.0.8
-</pre>
 ComposerによりConnect-CMS依存ライブラリのインストール
 <pre>
 % php composer.phar install
