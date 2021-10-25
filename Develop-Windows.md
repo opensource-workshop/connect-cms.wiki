@@ -7,7 +7,7 @@ Windows開発環境
 * Composer - [https://getcomposer.org/doc/00-intro.md#installation-windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
 * GitHub Desktop - [https://desktop.github.com/](https://desktop.github.com/)
   
-インストール＆設定  
+開発環境のインストール＆設定
 * XAMPP  
   * ファイルの展開（C:\Connect-CMS）  
   * setup_xampp.bat を実行する。（XAMPP 内のパスが編集される）
