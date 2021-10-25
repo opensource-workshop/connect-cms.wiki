@@ -16,3 +16,5 @@ Windows開発環境
   * PHPパスの指定＆システムにもPHPのパス追加（Connect-CMS のアップデートなどで、コマンドラインでphp コマンドを実行するため）  
 * GitHub Desktop
   * インストーラの実行
+  * 初期リポジトリとして、opensource-workshop/connect-cms を選択し、Local Path にC:\Connect-CMS\htdocs\connect-cms を指定して Clone する。
+
