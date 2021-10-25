@@ -10,3 +10,4 @@ Windows開発環境
   setup_xampp.bat を実行する。（XAMPP 内のパスが編集される）
 * Composer  
   インストーラの実行  
+  PHPパスの指定＆システムにもPHPのパス追加（Connect-CMS のアップデートなどで、コマンドラインでphp コマンドを実行するため）  
