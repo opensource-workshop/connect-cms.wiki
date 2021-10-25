@@ -29,4 +29,6 @@ Apache設定
   * `127.0.0.1  cms.localhost` を1行追加して保存
 
 Connect-CMSインストール  
-* コマンドプロンプト
+* コマンドプロンプト（DOS窓）を起動  
+  *  `>cd C:\Connect-CMS\htdocs\connect-cms`  
+  * 
