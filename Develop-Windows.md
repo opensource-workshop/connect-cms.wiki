@@ -31,4 +31,4 @@ Apache設定
 Connect-CMSインストール  
 * コマンドプロンプト（DOS窓）を起動  
   *  `>cd C:\Connect-CMS\htdocs\connect-cms`  
-  * 
+  *  `>composer install`
