@@ -42,11 +42,17 @@ Connect-CMSインストール
   * .env.example をコピーして、ファイル名を .env にする。
   * Application key initialization(アプリケーションキーの初期化)
   * `> php artisan key:generate`
-  * 以降はエディタで .env ファイルを編集
-  * 以下の内容を編集
+
+* 以下はエディタで .env ファイルを編集
 ```
 APP_URL=http://cms.localhost
 DB_DATABASE=connect-cms  
 DB_USERNAME=root  
 DB_PASSWORD=
 ```
+
+* DB migration(DBマイグレーション)  
+`>php artisan migrate`
+  
+* Initial data import with seeder(seederで初期データインポート)  
+`php artisan db:seed`  
