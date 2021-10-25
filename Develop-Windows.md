@@ -6,3 +6,4 @@ Windows開発環境
 インストール＆設定  
 * XAMPP  
   ファイルの展開（C:\Connect-CMS）  
+  setup_xampp.bat を実行する。（XAMPP 内のパスが編集される）
