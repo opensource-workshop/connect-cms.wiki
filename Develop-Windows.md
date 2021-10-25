@@ -40,3 +40,13 @@ Connect-CMSインストール
   *  `>composer install`
 * .envファイル作成
   * .env.example をコピーして、ファイル名を .env にする。
+  * Application key initialization(アプリケーションキーの初期化)
+  * `> php artisan key:generate`
+  * 以降はエディタで .env ファイルを編集
+  * 以下の内容を編集
+  
+`
+DB_DATABASE=connect-cms  
+DB_USERNAME=root  
+DB_PASSWORD=
+`
