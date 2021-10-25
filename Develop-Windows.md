@@ -17,4 +17,9 @@ Windows開発環境
 * GitHub Desktop
   * インストーラの実行
   * 初期リポジトリとして、opensource-workshop/connect-cms を選択し、Local Path にC:\Connect-CMS\htdocs\connect-cms を指定して Clone する。
+  
+環境起動  
+* xampp-control.exe 実行  
+  * ポートの開放を確認されたら、チェックを外して、ローカルのみ許可でOK
 
+Connect-CMS
