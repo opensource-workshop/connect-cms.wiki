@@ -28,4 +28,5 @@ Apache設定
   * C:\Windows\System32\drivers\etc\hosts ファイルを開く（※ ファイル種別をすべてのファイル (*.*) にすると表示されます）
   * `127.0.0.1  cms.localhost` を1行追加して保存
 
-Connect-CMS
+Connect-CMSインストール  
+* コマンドプロンプト
