@@ -3,8 +3,9 @@ Windows開発環境
 実験的に、PHP8 で開発環境を作ってみます。  
   
 必要なソフトウェア  
-* XAMPP（[https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/8.0.12/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/8.0.12/)）
-* Composer[https://getcomposer.org/doc/00-intro.md#installation-windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
+* XAMPP - [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/8.0.12/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/8.0.12/)
+* Composer - [https://getcomposer.org/doc/00-intro.md#installation-windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
+* GitHub Desktop - [https://desktop.github.com/](https://desktop.github.com/)
   
 インストール＆設定  
 * XAMPP  
@@ -13,3 +14,5 @@ Windows開発環境
 * Composer  
   * インストーラの実行  
   * PHPパスの指定＆システムにもPHPのパス追加（Connect-CMS のアップデートなどで、コマンドラインでphp コマンドを実行するため）  
+* GitHub Desktop
+  * インストーラの実行
