@@ -23,12 +23,27 @@ Windows開発環境
 * xampp-control.exe 実行  
   * ポートの開放を確認されたら、チェックを外して、ローカルのみ許可でOK
   
-Apache設定
-* バーチャルホストの設定  
+Hosts設定
+* バーチャルホストの名前解決設定  
   * メモ帳を管理者として実行する（スタートメニューのメモ帳を右クリック ＞ その他 ＞ 管理者として実行）
   * C:\Windows\System32\drivers\etc\hosts ファイルを開く（※ ファイル種別をすべてのファイル (*.*) にすると表示されます）
   * `127.0.0.1  cms.localhost` を1行追加して保存
 
+Apache設定
+* バーチャルホストの設定
+  * C:\Connect-CMS\apache\conf\extra\httpd-vhosts.conf をエディタで開く  
+  * 以下の内容を追加
+```
+<VirtualHost *:80>
+    ServerAdmin webmaster@dummy-host2.example.com
+    DocumentRoot "C:\Connect-CMS\htdocs\connect-cms\public"
+    ServerName cms.localhost
+    ErrorLog "logs/connect-cms.error.log"
+    CustomLog "logs/connect-cms.access.log" common
+</VirtualHost>
+```
+
+  
 データベースの用意  
 * http://localhost/phpmyadmin でphpMyAdmin を起動する。  
 * データベース名 connect-cms、照合順序 utf8mb4_general_ci でデータベースを作成する。  
