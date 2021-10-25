@@ -74,5 +74,5 @@ DB_PASSWORD=
   
 サイトの表示  
 * ブラウザで、http://cms.localhost/ で表示。
-* Initial login ID(初期ログインID)
+* Initial login ID(初期ログインID)  
 [https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php](https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php)
