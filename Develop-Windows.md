@@ -29,7 +29,14 @@ Apache設定
   * C:\Windows\System32\drivers\etc\hosts ファイルを開く（※ ファイル種別をすべてのファイル (*.*) にすると表示されます）
   * `127.0.0.1  cms.localhost` を1行追加して保存
 
+データベースの用意  
+* http://localhost/phpmyadmin でphpMyAdmin を起動する。  
+* データベース名 connect-cms、照合順序 utf8mb4_general_ci でデータベースを作成する。  
+  
 Connect-CMSインストール  
 * コマンドプロンプト（DOS窓）を起動  
+* ライブラリをgithub からコピーする。  
   *  `>cd C:\Connect-CMS\htdocs\connect-cms`  
   *  `>composer install`
+* .envファイル作成
+  * .env.example をコピーして、ファイル名を .env にする。
