@@ -42,7 +42,7 @@ Apache設定
     CustomLog "logs/connect-cms.access.log" common
 </VirtualHost>
 ```
-
+  * Apache の再起動
   
 データベースの用意  
 * http://localhost/phpmyadmin でphpMyAdmin を起動する。  
