@@ -21,5 +21,8 @@ Windows開発環境
 環境起動  
 * xampp-control.exe 実行  
   * ポートの開放を確認されたら、チェックを外して、ローカルのみ許可でOK
-
+  
+Apache設定
+* バーチャルホストの設定  
+  
 Connect-CMS
