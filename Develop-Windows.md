@@ -44,9 +44,9 @@ Connect-CMSインストール
   * `> php artisan key:generate`
   * 以降はエディタで .env ファイルを編集
   * 以下の内容を編集
-  
-`
+```
+APP_URL=http://cms.localhost
 DB_DATABASE=connect-cms  
 DB_USERNAME=root  
 DB_PASSWORD=
-`
+```
