@@ -71,3 +71,8 @@ DB_PASSWORD=
   
 * Initial data import with seeder(seederで初期データインポート)  
 `php artisan db:seed`  
+  
+サイトの表示  
+* ブラウザで、http://cms.localhost/ で表示。
+* Initial login ID(初期ログインID)
+[https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php](https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php)
