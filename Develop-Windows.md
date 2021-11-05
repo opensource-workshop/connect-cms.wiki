@@ -1,10 +1,9 @@
 Windows開発環境  
   
-実験的に、PHP7 で開発環境を作ってみます。  
-※ 2021-10-25 現在、使用しているライブラリ（laravel-enum）のLaravel6 対応バージョンが、PHP8 では動かないため、Connect-CMS もPHP8 では動きません。  
+実験的に、PHP8 で開発環境を作ってみます。  
   
 必要なソフトウェア  
-* XAMPP - [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.4.25/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.4.25/)
+* XAMPP - [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/8.0.12/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/8.0.12/)
 * Composer - [https://getcomposer.org/doc/00-intro.md#installation-windows](https://getcomposer.org/doc/00-intro.md#installation-windows)
 * GitHub Desktop - [https://desktop.github.com/](https://desktop.github.com/)
   
