@@ -75,3 +75,11 @@ DB_PASSWORD=
 * ブラウザで、http://cms.localhost/ で表示。
 * Initial login ID(初期ログインID)  
 [https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php](https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php)
+  
+注意点  
+* GD  
+XAMPP8.0.12 では、初期設定でGD が無効になっていました。  
+Connect-CMS では、画像アップロードの際、リサイズ処理にGD を使います。  
+C:\Connect-CMS\php\php.ini をエディタで開き、以下の行の先頭のコメント";"を消して、Apache を再起動してください。  
+`extension=gd`  
+
