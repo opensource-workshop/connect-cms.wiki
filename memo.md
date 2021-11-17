@@ -5,6 +5,7 @@ request 経由
 Middleware/ConnectInit でConfig など取得。この方式を試してイケそうなら、共通的に使用するデータはこの方法へ修正していきたい。  
   
 ### 独自のエラーメッセージ
+[https://readouble.com/laravel/6.x/ja/validation.html#custom-error-messages](https://readouble.com/laravel/6.x/ja/validation.html#custom-error-messages)
 * サンプルはphotoalbumでのmimetypeチェック
 <pre>
 // オリジナルメッセージ（image/jpeg, image/png, image/gifのうちいずれかの形式のファイルを指定してください。では、わかりにくいので。）
