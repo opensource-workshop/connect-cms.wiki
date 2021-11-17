@@ -4,6 +4,23 @@
 request 経由  
 Middleware/ConnectInit でConfig など取得。この方式を試してイケそうなら、共通的に使用するデータはこの方法へ修正していきたい。  
   
+### 独自のエラーメッセージ
+* サンプルはphotoalbumでのmimetypeチェック
+<pre>
+// オリジナルメッセージ（image/jpeg, image/png, image/gifのうちいずれかの形式のファイルを指定してください。では、わかりにくいので。）
+$error_message = [
+    'upload_video.*.mimetypes' => '動画ファイルには、mp4形式のファイルを指定してください。',
+    'upload_poster.*.mimetypes' => '画像ファイルには、jpeg, png, gif のうちいずれかの形式のファイルを指定してください。',
+];
+
+// 項目名設定
+$validator = Validator::make($request->all(), $rules, $error_message);
+$validator->setAttributeNames([
+    'upload_video.*' => '動画ファイル',
+    'upload_poster.*' => 'ポスター画像',
+]);
+</pre>
+
 ### 独自のエラー
 * サンプルはsitemanagerでのケース
 <pre>
