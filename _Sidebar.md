@@ -64,6 +64,7 @@
   * [[API]] (外部サービスAPI)
     * [[Translate API]]
     * [[PDF Upload API]]
+    * [[FACE-AI-API]]
   * [[Test Case]]（テストケース）
   * [[memo]]（永原のメモ）
   * [[TCPDF]]（実装サンプル）
