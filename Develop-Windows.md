@@ -69,7 +69,7 @@ DB_PASSWORD=
 `>php artisan migrate`
   
 * Initial data import with seeder(seederで初期データインポート)  
-`php artisan db:seed`  
+`>php artisan db:seed`  
   
 サイトの表示  
 * ブラウザで、http://cms.localhost/ で表示。
