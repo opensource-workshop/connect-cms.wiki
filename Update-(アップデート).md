@@ -24,7 +24,7 @@
 cd /var/www/html/connect-cms/
 git pull
 
-・さくらの場合
+・さくらレンタルサーバー（ディレクトリインストール）の場合
 cd /home/USERNAME/connect-cms/test01
 git pull
 
