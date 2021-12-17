@@ -20,8 +20,25 @@
 ## git pull
 
 ```
+・xanppなどの場合
 cd /var/www/html/connect-cms/
 git pull
+
+・さくらの場合
+cd /home/USERNAME/connect-cms/test01
+git pull
+
+・Xserverの場合
+cd /home/USERNAME/USERNAME.xsrv.jp/connect-cms
+git pull
+
+・ロリポップの場合
+cd /home/users/xx/アカウント/web/connect-cms
+git pull
+
+・カラフルボックスの場合
+cd /home/UserName/connect-cms/test01
+git pull 
 ```
 
 ## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
