@@ -44,7 +44,7 @@ Composer (version 2.0.14) successfully installed to: /home/users/xx/アカウン
 Use it: php composer.phar
 </pre>
    
-### Composerバージョンダウン
+### Composerバージョンダウン(ここでの作業「Composerバージョンダウン」は不要となる　2021/12/17追記）
 <pre>
 $ /usr/local/php/7.3/bin/php composer.phar self-update --1
 Warning: You forced the install of 1.10.22 via --1, but 2.0.14 is the latest stable version. Updating to it via composer self-update --stable is recommended.
