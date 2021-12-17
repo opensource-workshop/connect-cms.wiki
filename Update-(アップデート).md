@@ -44,8 +44,26 @@ git pull
 ## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
 
 ```
+・xanppなどの場合
 cd /var/www/html/connect-cms/
 php -d allow_url_fopen=1 composer.phar install --no-dev
+
+・さくらの場合
+cd /home/USERNAME/connect-cms/test01
+php -d allow_url_fopen=1 composer.phar install --no-dev
+
+・Xserverの場合
+cd /home/USERNAME/USERNAME.xsrv.jp/connect-cms
+php -d allow_url_fopen=1 composer.phar install --no-dev
+
+・ロリポップの場合
+cd /home/users/xx/アカウント/web/connect-cms
+php -d allow_url_fopen=1 composer.phar install --no-dev
+
+・カラフルボックスの場合
+cd /home/UserName/connect-cms/test01
+php -d allow_url_fopen=1 composer.phar install --no-dev
+
 
 他のコマンド例)
 php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
