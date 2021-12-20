@@ -23,7 +23,7 @@ $ cd /home/users/xx/アカウント/web
   
 ### Connect-CMSコピー
 <pre>
-$ git clone https://github.com/opensource-workshop/connect-cms.git .
+$ git clone https://github.com/opensource-workshop/connect-cms.git
 </pre>
   
 ### .htaccess ファイルをwebディレクトリに配置
