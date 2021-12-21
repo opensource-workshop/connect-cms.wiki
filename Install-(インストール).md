@@ -1,3 +1,5 @@
+xamppなどへのインストール、root権限ある場合
+
 ### 目次
 
 * [Requirements(必要なツール等)](#requirements必要なツール等)
