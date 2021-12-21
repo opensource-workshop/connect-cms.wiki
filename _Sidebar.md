@@ -2,7 +2,7 @@
 * Overview
   * [[Okinawa rail means logo（ヤンバルクイナ）]]
 * Install
-  * [[Install (インストール)]]
+  * [[Install (インストール)]]（xamppなどへのインストール：root権限ある場合）
   * [[Install-sakura]]（さくらのレンタルサーバ）
     * [[Install-sakura-root]]（ドキュメントルート版）  
   * [[Install-Xserver]]（XServer）
