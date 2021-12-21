@@ -1,6 +1,6 @@
 ## レンタルサーバColorfulBoxへのインストール方法を説明します。
 ### 目的：「初期無料サブドメイン」にConnect-CMSを、「ディレクトリインストール」する。  
-　　 （初期無料サブドメインのディレクトリ「https://hoge.cfbx.jp/test01/」にConnect-CMSをインストールする。）  
+　　 （初期無料サブドメインのディレクトリ「https://hoge.cfbx.jp/connect-cms/test01/」にConnect-CMSをインストールする。）  
 　　&emsp;&emsp;※初期無料サブドメイン：https://hoge.cfbx.jp（各自のものに読み替えてください）  
    &emsp;&emsp;&emsp;&thinsp;※ディレクトリ:test01（各自のものに読み替えてください）  
 
