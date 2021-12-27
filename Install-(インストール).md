@@ -116,12 +116,13 @@ vi .env
 
 「#」はコメントとして扱われます。
 
-APP_NAME=Laravel
+APP_NAME="Connect-CMS"
 APP_ENV=local
 APP_KEY=               ←Enter an appropriate string(適当な文字列を入力)
-APP_DEBUG=true
-APP_LOG_LEVEL=debug
+APP_DEBUG=false
 APP_URL=http://localhost    ← http://localhost:8000
+
+LOG_CHANNEL=daily
 
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1      ← Change to localhost(localhostに変更)
