@@ -53,7 +53,7 @@ php artisan dusk:chrome-driver
 既にConnect-CMSがインストール済みで、`.env` がある事を前提に説明します。<br>
 `.env` をコピーして `.env.dusk.local` 作成します。
   
-<span style="color: red;">これがないと、本番DBがクリアされるので、要注意！</span>  
+**これがないと、本番DBがクリアされるので、要注意！**  
   
 ```
 cd /var/www/html/connect-cms/
