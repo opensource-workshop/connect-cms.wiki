@@ -302,7 +302,18 @@ NOTES:
         // set document signature
         $pdf->setSignature($certificate, $certificate, 'tcpdfdemo', '', 2, $info);
 ```
-
+## エラー対応3
+  
+画面からPDF出力時に「TCPDF ERROR: Could not include font definition file: ipaexg」が出る場合。  
+  
+### 原因3  
+  
+vendor/tecnickcom/tcpdf/fonts ディレクトリにApache 実行ユーザの書き込み権限がない場合。  
+  
+### 対応3  
+  
+上記ディレクトリにApache 実行ユーザの書き込み権限を付与する。  
+  
 ### 情報源2
 
 * [Laravel - TCPDFを用いた電子署名について｜teratail](https://teratail.com/questions/218886)
