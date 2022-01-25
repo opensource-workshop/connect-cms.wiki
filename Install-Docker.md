@@ -1,0 +1,108 @@
+# 概要
+
+Windows11で開発環境をDockerで構築する手順です。
+
+# WSL2にディストリビューションをインストールする
+
+コマンドプロンプト、もしくはPowerShellを管理者権限で起動し、インストールしてください。
+
+``` bash
+wsl --install -d {distribution}
+```
+
+任意のユーザー、パスワードを入力すれば完了です。
+
+参考：以下のコマンドでインストール可能なディストリビューションを確認できます。
+
+``` bash
+wsl -l -o
+```
+
+# Docker Desktopをインストールする
+
+Docker公式サイトからダウンロード、インストールをしてください。  
+[Docker Desktop for Mac and Windows | Docker](https://www.docker.com/products/docker-desktop)
+
+# Connect-CMSをダウンロードする
+
+WSLのターミナルにて、Connect-CMSをgit cloneして、ソースコードをダウンロードします。
+
+## VS CodeでWSLのターミナルを開く
+
+以下の手順でターミナルを開きます。
+
+1. 「Remote - WSL」 をインストールする
+2. VSCの左下「><」をクリック、「New WSL Window」を選択しWSLに入る
+3. ターミナル(T) -> 新しいターミナル でWSLのターミナルを開く
+
+## git clone
+
+Connec-CMSのソースコードをダウンロードします。
+
+``` bash
+mkdir src # お好きなディレクトリにgit clone してください。
+cd src
+git clone https://github.com/opensource-workshop/connect-cms.git
+```
+
+# DockerでConnect-CMSを立ち上げる
+
+Docker Composeを利用して、WEB、DB、メールサーバーを立ち上げます。
+
+``` bash
+docker-compose up -d
+```
+
+# Connect-CMSをセットアップする
+
+セットアップのシェルを用意しています。コンテナに入り、シェルを実行します。
+
+``` bash
+docker exec -it app bash
+
+# appコンテナにログイン
+
+bash /var/www/html/connect-cms/docker/app/setup.sh
+```
+
+# 動作確認
+
+ブラウザからlocalhostを確認してください。
+Connect-CMSの画面が確認出来れば完了です。
+
+ソースコードを修正したい場合は、このままVSCのリモートウィンドウで進めると便利です。  
+もちろん、githubへpushできます。
+
+# 他、やっておいたほうがよいこと
+
+## git設定 (WSL)
+
+``` bash
+# github の ユーザー名、メールアドレスを設定
+# これをやらないと、githubでcommit log がgithubのアカウントと紐づかないです
+git config --global user.name {username}
+git config --global user.email "{mail address}"
+```
+
+``` bash
+# 改行コードの自動変換 OFF
+git config --global core.autocrlf false
+```
+
+## Dockerがメモリを食いすぎてPCが重い場合
+
+メモリが16GBあれば問題なさそうですが、8GBだと激重になることがあります。  
+そういうときは、WSLが使えるメモリを制限することで解消します。
+
+[Qiita 結論: 暫定対処でメモリサイズを固定する](https://qiita.com/yoichiwo7/items/e3e13b6fe2f32c4c6120#%E7%B5%90%E8%AB%96-%E6%9A%AB%E5%AE%9A%E5%AF%BE%E5%87%A6%E3%81%A7%E3%83%A1%E3%83%A2%E3%83%AA%E3%82%B5%E3%82%A4%E3%82%BA%E3%82%92%E5%9B%BA%E5%AE%9A%E3%81%99%E3%82%8B)
+
+Windowsにある.wslconfigを修正します。  
+メモリ8GBのPCでは、2GBでちょうどよかったです。
+
+%USERPROFILE%\.wslconfig
+
+``` bash
+[wsl2]
+memory=2GB
+swap=0
+```
