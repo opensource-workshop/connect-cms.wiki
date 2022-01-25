@@ -9,6 +9,7 @@
   * [[Install-lolipop]]（ロリポップ-ハイスピードプラン）
   * [[Install-ColorfulBox]]（カラフルボックス）
   * [[install-CentOS7＋PHP7]]
+  * [[install-Docker]]
   * [[Update (アップデート)]]
 * Plans
   * [[Road map(ロードマップ)]]  
