@@ -1,6 +1,6 @@
 # 移行プログラム
 
-https://github.com/opensource-workshop/connect-cms/blob/95033272851201bdf31424277de291f2c79cab80/app/Traits/Migration/MigrationTrait.php
+app/Traits/Migration/MigrationTrait.php
 
 # 確認内容
 
@@ -9,7 +9,7 @@ https://github.com/opensource-workshop/connect-cms/blob/95033272851201bdf3142427
 
 ## 移行対象プラグインであるか
 
-https://github.com/opensource-workshop/connect-cms/blob/95033272851201bdf31424277de291f2c79cab80/app/Traits/Migration/MigrationTrait.php#L183-L214  
+app/Traits/Migration/MigrationTrait.php  protected $plugin_name  
 上記フィールド変数$plugin_name（key->value配列）のvalueに修正したプラグインが存在していれば、以下の確認を行います。
 
 ## 移行プログラムに影響するか
