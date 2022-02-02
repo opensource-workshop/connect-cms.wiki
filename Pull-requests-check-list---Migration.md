@@ -9,7 +9,9 @@ app/Traits/Migration/MigrationTrait.php
 
 ## 移行対象プラグインであるか
 
-app/Traits/Migration/MigrationTrait.php  protected $plugin_name  
+app/Traits/Migration/MigrationTrait.php  protected
+$plugin_name  
+
 上記フィールド変数$plugin_name（key->value配列）のvalueに修正したプラグインが存在していれば、以下の確認を行います。
 
 ## 移行プログラムに影響するか
