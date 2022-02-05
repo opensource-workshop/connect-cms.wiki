@@ -191,6 +191,10 @@ DB_DATABASE=test
 fwrite(STDOUT, __METHOD__ . PHP_EOL);
 ```
 
+### テストケース記載時の注意点など
+
+Bootstrapカスタムラジオボタンの選択は、LabelをClickすることで可能（Input radio のClick はエラーになる）  
+
 ## エラー対応
 
 ### エラー1
