@@ -71,6 +71,9 @@ DB_PORT=3306
 DB_DATABASE=test          ← 作成したテストDB(test)、ユーザ、パスワードに変更
 DB_USERNAME=homestead     ← 同上
 DB_PASSWORD=secret        ← 同上
+
+# dusk use uploads dir.
+UPLOADS_DIRECTORY_BASE=uploads_dusk/        ← これがないと、本番用uploads フォルダにテストの画像が追加されます。
 ```
 
 ## テスト実行
