@@ -22,33 +22,41 @@ if ($this->can('role_reporter')) {
     * 結論：ちょっとわかりにくい動きだけど、正常に動くコントローラー側の$this->can()を使う。
 
 ## can()メソッド・isCan()メソッド
-https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/ConnectCommonTrait.php#L190-L221
+https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/ConnectCommonTrait.php#L37-L76
 ```php
     /**
-     * 権限チェック
+     * 権限チェック ＆ エラー時
      * roll_or_auth : 権限 or 役割
+     *
+     * @return view|null 権限チェックの結果、エラーがあればエラー表示用HTML が返ってくる。
+     *
+     * @see \App\Providers\AppServiceProvider AppServiceProvider::boot()
      */
-    public function can($roll_or_auth, $post = null, $plugin_name = null, $buckets = null)
+    public function can($roll_or_auth, $post = null, $plugin_name = null, $buckets = null, $frame = null)
     {
         $args = null;
-        if ($post != null || $plugin_name != null || $buckets != null) {
-            $args = [[$post, $plugin_name, $buckets]];
+        if ($post != null || $plugin_name != null || $buckets != null || $frame != null) {
+            $args = [[$post, $plugin_name, $buckets, $frame]];
         }
 
         if (!Auth::check() || !Auth::user()->can($roll_or_auth, $args)) {
-            return $this->view_error("403_inframe", null, "canメソッドチェック");
+            return $this->view_error("403_inframe", null, "canメソッドチェック:{$roll_or_auth}");
         }
     }
 
     /**
      * 権限チェック
      * roll_or_auth : 権限 or 役割
+     *
+     * @return bool
+     *
+     * @see \App\Providers\AppServiceProvider AppServiceProvider::boot()
      */
-    public function isCan($roll_or_auth, $post = null, $plugin_name = null)
+    public function isCan($roll_or_auth, $post = null, $plugin_name = null, $buckets = null, $frame = null): bool
     {
         $args = null;
-        if ($post != null || $plugin_name != null) {
-            $args = [[$post, $plugin_name]];
+        if ($post != null || $plugin_name != null || $buckets != null || $frame != null) {
+            $args = [[$post, $plugin_name, $buckets, $frame]];
         }
 
         if (!Auth::check() || !Auth::user()->can($roll_or_auth, $args)) {
