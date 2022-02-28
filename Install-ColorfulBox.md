@@ -202,7 +202,7 @@ Laravelのルールではpublic配下をドキュメントルートに設定す�
 [UserName@ｻｰﾊﾞｰ名  public_html]$ pwd
 
 （実行結果）
-/home/UserName/wwwpublic_html
+/home/UserName/public_html
 
 [UserName@ｻｰﾊﾞｰ名  public_html]$ ln -s /home/UserName/connect-cms/test01/public/ test01
 
