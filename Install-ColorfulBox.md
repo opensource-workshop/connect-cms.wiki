@@ -204,7 +204,7 @@ Laravelのルールではpublic配下をドキュメントルートに設定す�
 （実行結果）
 /home/UserName/public_html
 
-[UserName@ｻｰﾊﾞｰ名  public_html]$ ln -s /home/UserName/connect-cms/test01/public/ test01
+[UserName@ｻｰﾊﾞｰ名  public_html]$ ln -s /home/UserName/connect-cms/test01/public/ test01（※UserName、test01を変更して実行）
 
 (説明：ドキュメントルートのディレクトリ「public_html」内で上記「ln -s」を実行し、  
 「public_html」内に「tes01」という名前で、「/home/UserName/connect-cms/test01/public/」のリンクをつくる。）
