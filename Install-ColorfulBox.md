@@ -211,7 +211,7 @@ Laravelのルールではpublic配下をドキュメントルートに設定す�
 </pre>
 ### サイトにアクセスする
 <pre>
-https://UserName.cfbx.jp/test01/    
+https://hoge.cfbx.jp/test01/ （※https://hoge.cfbx.jp➡初期無料サブドメイン）   
 </pre>
 でサイトにアクセスする。
 ### ログイン
