@@ -71,8 +71,8 @@
   * [[memo]]（永原のメモ）
   * [[TCPDF]]（実装サンプル）
   * [[Dusk]]（ブラウザテスト）
+    * [[Github-Actions-Dusk]]（Github Actionsでブラウザテスト）
   * [[Dusk-Manual]]（マニュアル自動生成）
-  * [[Github-Actions-Dusk]]（Github Actionsでブラウザテスト）
   * [[Develop-Windows]]（Windows開発環境）
 * Migration
   * [[Migration from NC2]]
