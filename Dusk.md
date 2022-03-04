@@ -5,8 +5,9 @@
 * [準備](#準備)
     * [開発ライブラリ インストール](#開発ライブラリ-インストール)
     * [クロームドライバーをインストール](#クロームドライバーをインストール)
-    * [テストDB作成](#テストdb作成)
     * [.env.dusk.local作成](#envdusklocal作成)
+    * [テストDB作成](#テストdb作成)
+    * [テストDB初期化](#テストdb初期化)
 * [テスト実行](#テスト実行)
     * [クラス指定して１つだけテスト実行](#クラス指定して１つだけテスト実行)
         * [テストメソッド１つだけ指定してテスト実行](#テストメソッド１つだけ指定してテスト実行)
@@ -45,10 +46,6 @@ composer install
 php artisan dusk:chrome-driver 98
 ```
 
-### テストDB作成
-
-テストDB `test` を作成します。
-
 ### .env.dusk.local作成
 
 既にConnect-CMSがインストール済みで、`.env` がある事を前提に説明します。<br>
@@ -74,6 +71,22 @@ DB_PASSWORD=secret        ← 同上
 
 # dusk use uploads dir.
 UPLOADS_DIRECTORY_BASE=uploads_dusk/        ← これがないと、本番用uploads フォルダにテストの画像が追加されます。
+```
+
+### テストDB作成
+
+テストDB `test` を作成します。
+
+### テストDB初期化
+
+```
+php artisan config:clear
+php artisan migrate --env=dusk.local
+
+### 全テーブルを空にする
+php artisan db:seed --class=TruncateAllTables --env=dusk.local
+
+php artisan db:seed --env=dusk.local
 ```
 
 ## テスト実行
