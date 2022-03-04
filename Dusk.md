@@ -82,10 +82,6 @@ UPLOADS_DIRECTORY_BASE=uploads_dusk/        ← これがないと、本番用up
 ```
 php artisan config:clear
 php artisan migrate --env=dusk.local
-
-### 全テーブルを空にする
-php artisan db:seed --class=TruncateAllTables --env=dusk.local
-
 php artisan db:seed --env=dusk.local
 ```
 
