@@ -93,7 +93,7 @@ php artisan db:seed --env=dusk.local
 php artisan dusk tests\Browser\User\BbsesPluginTest.php
 ```
 ※ スクリーンショットの保存先<br>
-tests\Browser\screenshots
+`tests\Browser\screenshots`
 
 ※ duskの場合、`--env=dusk.local` を指定しなくても、`.env.dusk.local` があれば自動的に `.env` にその設定が反映されます。
 
