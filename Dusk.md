@@ -42,7 +42,7 @@ composer install
 ### クロームドライバーをインストール
 
 ```
-php artisan dusk:chrome-driver
+php artisan dusk:chrome-driver 98
 ```
 
 ### テストDB作成
