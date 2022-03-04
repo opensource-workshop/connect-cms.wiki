@@ -81,7 +81,7 @@ UPLOADS_DIRECTORY_BASE=uploads_dusk/        ← これがないと、本番用up
 ### クラス指定して１つだけテスト実行
 
 ```
-php artisan dusk tests\Browser\User\HeaderArea.php
+php artisan dusk tests\Browser\User\BbsesPluginTest.php
 ```
 ※ スクリーンショットの保存先<br>
 tests\Browser\screenshots
