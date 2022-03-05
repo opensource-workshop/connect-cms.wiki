@@ -313,5 +313,6 @@ composer dump-autoload
 * [Laravel 6.x Laravel Dusk](https://readouble.com/laravel/6.x/ja/dusk.html)
 * [データベースのテスト 6.x Laravel](https://readouble.com/laravel/6.x/ja/database-testing.html)
 * [3. コマンドラインのテストランナー — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/textui.html)
+* [1. アサーション — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/assertions.html)
 * [PHPUnitのテストクラスのメソッドの動く順番を調べてみた - なおのつぼやき](https://nao-tuboyaki.hatenablog.jp/entry/2020/05/03/000000)
 
