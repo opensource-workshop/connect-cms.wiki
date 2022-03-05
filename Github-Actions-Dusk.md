@@ -13,3 +13,4 @@ Github Actions でブラウザテスト`Dusk`は、[手動で実行](https://doc
   > Storing artifacts uses storage space on GitHub. GitHub Actions パブリックリポジトリとセルフホストランナーでは、どちらも利用は無料です。
 * [Laravel Dusk 6.x - #GitHub Actions](https://laravel.com/docs/6.x/dusk#running-tests-on-github-actions)
   * [参考：Laravel Dusk 9.x - #GitHub Actions](https://laravel.com/docs/9.x/dusk#running-tests-on-github-actions)
+* [shivammathur/setup-php](https://github.com/shivammathur/setup-php)
