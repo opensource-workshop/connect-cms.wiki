@@ -50,7 +50,7 @@
   * [[Laravel method tips]]
   * [[Laravel reference pages]]
   * [[PHP]]
-  * [[PHP_CodeSniffer]]
+  * [[phpcs]]
   * [[Datetimepicker]]
   * [[Hook（処理のフック）]]
   * [[Mail]]
