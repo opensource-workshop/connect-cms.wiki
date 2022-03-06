@@ -22,7 +22,7 @@ xamppなどへのインストール、root権限ある場合
 
 # Requirements(必要なツール等)
 
-  * PHP7.3 or later(PHP7.3以上)
+  * PHP7.3 or later(PHP7.3以上) ※ 2022-03時点では、PHP8.1 では動かないとの情報があります。ご注意ください。  
     * PHP本体以外にPHP拡張モジュールのインストールも必要です。
     * Connect-CMSは「Laravel ver6.X」を採用（2021年7月時点）しており、必要なPHP拡張モジュールはLaravelの要求に依存します。
         * https://laravel.com/docs/6.x#server-requirements
