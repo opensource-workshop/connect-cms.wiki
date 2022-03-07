@@ -26,6 +26,7 @@ xamppなどへのインストール、root権限ある場合
     * PHP本体以外にPHP拡張モジュールのインストールも必要です。
     * Connect-CMSは「Laravel ver6.X」を採用（2021年7月時点）しており、必要なPHP拡張モジュールはLaravelの要求に依存します。
         * https://laravel.com/docs/6.x#server-requirements
+        * https://github.com/laravel/laravel/blob/6.x/composer.json
 ```
 （インストールコマンド例）
 $ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php-bcmath php73-php-ctype php73-php-json php73-php-mbstring php73-php-openssl php73-php-PDO php73-php-tokenizer php73-php-xml gcc
