@@ -33,7 +33,7 @@ composer phpcs -- --colors
 
 ## 関連ページ
 
-[[PHP_CodeSniffer]]
+[[phpcs]]
 
 ## 参考URL
 
