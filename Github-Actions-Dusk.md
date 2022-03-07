@@ -14,3 +14,4 @@ Github Actions でブラウザテスト`Dusk`は、[手動で実行](https://doc
 * [Laravel Dusk 6.x - #GitHub Actions](https://laravel.com/docs/6.x/dusk#running-tests-on-github-actions)
   * [参考：Laravel Dusk 9.x - #GitHub Actions](https://laravel.com/docs/9.x/dusk#running-tests-on-github-actions)
 * [shivammathur/setup-php](https://github.com/shivammathur/setup-php)
+* [GitHub Actions で真偽値を正しく扱う](https://note.sarisia.cc/entry/boolean-in-github-actions/)
