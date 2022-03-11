@@ -128,7 +128,9 @@ public function index($request, $page_id, $frame_id, $post_id = null)
     $sample = $this->getPluginBucket($this->buckets->id);
 
     // 記事一覧
-    $posts = SamplePost::where('sample_id', $sample->id)->get();
+    $posts = SamplePost::where('sample_id', $sample->id)
+        ->orderBy('id', 'desc')
+        ->paginate(20, ["*"], "frame_{$frame_id}_page");
 
     // 表示テンプレートを呼び出す。
     return $this->view('index', [
@@ -139,3 +141,101 @@ public function index($request, $page_id, $frame_id, $post_id = null)
 ```
 * index 関数は、画面が開いた際にコアが最初に呼び出す関数です。
 * バケツの存在チェック、バケツデータ、記事一覧を取得して画面に渡します。
+* 記事一覧の取得は、新しいもの順、ページング処理のために20件ずつの指定をしています。
+* 画面テンプレートは $this->view 関数で呼び出します。（Laravel 標準は view 関数。ここでは、$this->view）
+* 画面テンプレート名は index、$sample と $posts 変数を画面に渡します。
+```
+
+/**
+ * 記事編集画面
+ *
+ * @method_title 記事編集
+ * @method_desc 記事を編集します。
+ * @method_detail 記事の削除もこの画面から行います。
+ */
+public function edit($request, $page_id, $frame_id, $post_id = null)
+{
+    // 記事取得
+    $post = $this->getPost($post_id);
+
+    // 編集画面を呼び出す。
+    return $this->view('edit', [
+        'post' => $post,
+    ]);
+}
+```
+* 記事1件を取得して、編集画面に渡す。
+* 新規登録の場合は、記事は取得できずに空を渡す。
+
+```
+/**
+ * POST コンテンツを登録する。
+ *
+ * @param \Illuminate\Http\Request $request リクエスト
+ * @param int $frame_id フレームID
+ * @param int $bucket_id バケツID
+ * @return int バケツID
+ */
+public function save($request, $page_id, $frame_id, $post_id = null)
+{
+    // 入力エラーがあった場合は入力画面に戻る。
+    $validator = $this->getPostValidator($request);
+    if ($validator->fails()) {
+        return back()->withErrors($validator)->withInput();
+    }
+
+    // 記事の保存
+    $sample = $this->getPluginBucket($this->buckets->id);
+    $post = SamplePost::updateOrCreate(
+        ['id' => $post_id],
+        [
+            'sample_id' => $sample->id,
+            'title' => $request->title,
+            'content' => $request->content,
+        ],
+    );
+    // 登録後はリダイレクトして編集ページを開く。
+    return new Collection(['redirect_path' => url('/') . "/plugin/samples/index/" . $page_id . "/" . $frame_id . "/" . $post->id . "#frame-" . $frame_id]);
+}
+```
+* 記事の登録処理
+* getPostValidator 関数でエラーチェックの定義を取得。エラーチェックを実行し、エラーがあれば入力画面に戻る。
+* 記事を保存する。記事は、プラグインのバケツに紐づける。
+* 登録後は、記事一覧画面をリダイレクトで表示する。これにより、登録後のF5 押下でのトラブルも防ぐ。
+```
+
+/**
+ * 詳細表示
+ *
+ * @method_title 記事表示
+ * @method_desc 記事を1件、表示します。
+ * @method_detail 記事のURLを特定したい場合にはこの画面のURLを使用します。
+ */
+public function show($request, $page_id, $frame_id, $post_id)
+{
+    // 記事取得
+    $post = $this->getPost($post_id);
+
+    // 編集画面を呼び出す。
+    return $this->view('show', [
+        'post' => $post,
+    ]);
+}
+```
+* 指定された記事の表示処理
+
+```
+/**
+ * 削除処理
+ */
+public function delete($request, $page_id, $frame_id, $post_id)
+{
+    // データを削除
+    SamplePost::where('id', $post_id)->delete();
+
+    // 削除後はリダイレクトして一覧ページを開く。
+    return new Collection(['redirect_path' => url('/') . "/plugin/samples/index/" . $page_id . "/" . $frame_id . "#frame-" . $frame_id]);
+}
+```
+* 指定された記事の削除処理
+
