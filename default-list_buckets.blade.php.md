@@ -62,3 +62,4 @@
 @endif
 @endsection
 ```
+* プラグイン名の部分のみ変更すればOK
