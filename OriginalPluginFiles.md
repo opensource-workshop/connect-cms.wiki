@@ -2,61 +2,87 @@
 <table>
 <thead>
 <tr>
-  <th>ディレクトリ</th>
-  <th>ファイル名</th>
-  <th>説明</th>
+  <th align="left" colspan="3">ディレクトリ</th>
+</tr>
+<tr>
+  <th align="left">　</th>
+  <th align="left">ファイル名</th>
+  <th align="left">説明</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <th align="left" rowspan="2">app\ModelsOption\User\Samples</th>
-  <th align="left">Sample.php</th>
-  <th align="left">プラグインのバケツ・テーブル</th>
+  <th align="left" colspan="3">app\ModelsOption\User\Samples</th>
 </tr>
 <tr>
-  <th align="left">SamplePost.php</th>
-  <th align="left">プラグインの記事テーブル</th>
+  <td align="left">　</td>
+  <td align="left">Sample.php</td>
+  <td align="left">プラグインのバケツ・テーブル</td>
 </tr>
 <tr>
-  <th align="left" rowspan="2">app\PluginsOption\User\Samples</th>
-  <th align="left">plugin.ini</th>
-  <th align="left">プラグイン定義ファイル</th>
+  <td align="left">　</td>
+  <td align="left">SamplePost.php</td>
+  <td align="left">プラグインの記事テーブル</td>
 </tr>
 <tr>
-  <th align="left">SamplesPlugin.php</th>
-  <th align="left">プラグイン・プログラム</th>
+  <th align="left" colspan="3">app\PluginsOption\User\Samples</th>
 </tr>
 <tr>
-  <th align="left" rowspan="2">database\migrations_option</th>
-  <th align="left">2022_03_10_221356_create_samples_table.php</th>
-  <th align="left">プラグイン・バケツテーブル</th>
+  <td align="left">　</td>
+  <td align="left">plugin.ini</td>
+  <td align="left">プラグイン定義ファイル</td>
 </tr>
 <tr>
-  <th align="left">2022_03_11_091238_create_sample_posts_table.php</th>
-  <th align="left">記事テーブル</th>
+  <td align="left">　</td>
+  <td align="left">SamplesPlugin.php</td>
+  <td align="left">プラグイン・プログラム</td>
 </tr>
 <tr>
-  <th align="left">resources\views\plugins_option\user\samples</th>
-  <th align="left">samples_frame_edit_tab.blade.php</th>
-  <th align="left">編集画面tabテンプレート</th>
+  <th align="left" colspan="3">database\migrations_option</th>
 </tr>
 <tr>
-  <th align="left" rowspan="2">resources\views\plugins_option\user\samples\card</th>
-  <th align="left">index.blade.php</th>
-  <th align="left">カードタイプ・テンプレート</th>
+  <td align="left">　</td>
+  <td align="left">2022_03_10_221356_create_samples_table.php</td>
+  <td align="left">プラグイン・バケツテーブル</td>
 </tr>
 <tr>
-  <th align="left">template.ini</th>
-  <th align="left">テンプレート定義ファイル</th>
+  <td align="left">　</td>
+  <td align="left">2022_03_11_091238_create_sample_posts_table.php</td>
+  <td align="left">記事テーブル</td>
 </tr>
 <tr>
-  <th align="left" rowspan="7">resources\views\plugins_option\user\samples\default</th>
-  <th align="left">index.blade.php</th>
-  <th align="left">カードタイプ・テンプレート</th>
+  <th align="left" colspan="3">resources\views\plugins_option\user\samples</th>
 </tr>
 <tr>
-  <th align="left">template.ini</th>
-  <th align="left">テンプレート定義ファイル</th>
+  <td align="left">　</td>
+  <td align="left">samples_frame_edit_tab.blade.php</td>
+  <td align="left">編集画面tabテンプレート</td>
+</tr>
+<tr>
+  <th align="left" colspan="3">resources\views\plugins_option\user\samples\card</th>
+</tr>
+<tr>
+  <td align="left">　</td>
+  <td align="left">index.blade.php</td>
+  <td align="left">カードタイプ・テンプレート</td>
+</tr>
+<tr>
+  <td align="left">　</td>
+  <td align="left">template.ini</td>
+  <td align="left">テンプレート定義ファイル</td>
+</tr>
+<tr>
+  <th align="left" colspan="3">resources\views\plugins_option\user\samples\default</th>
+</tr>
+<tr>
+  <td align="left">　</td>
+  <td align="left">index.blade.php</td>
+  <td align="left">カードタイプ・テンプレート</td>
+</tr>
+<tr>
+  <td align="left">　</td>
+  <td align="left">template.ini</td>
+  <td align="left">テンプレート定義ファイル</td>
 </tr>
 </tbody>
 </table>
