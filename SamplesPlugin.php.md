@@ -91,11 +91,12 @@
   <td align="left">権限設定　変更画面を表示する</td>
 </tr>
 <tr>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9A%E5%A4%89%E6%9B%B4%E7%94%BB%E9%9D%A2%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B">editBucketsRoles</a></td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9A%E5%A4%89%E6%9B%B4%E7%94%BB%E9%9D%A2%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B">saveBucketsRoles</a></td>
   <td align="left">権限設定を保存する（権限設定　変更画面を表示する）</td>
 </tr>
 </tbody>
 </table>
+
 
 #### 使用クラス定義部分
 ```
