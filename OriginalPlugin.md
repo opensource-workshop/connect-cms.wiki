@@ -34,3 +34,36 @@ Option プラグインで作成する。
 > php artisan make:migration create_samples_table --path=database/migrations_option  
 Created Migration: YYYY_MM_DD_HHiiss_create_samples_table
 ```  
+※ database\migrations_option\YYYY_MM_DD_HHiiss_create_samples_table.php が作成される。  
+  
+```
+> php artisan make:migration create_sample_posts_table --path=database/migrations_option  
+Created Migration: YYYY_MM_DD_HHiiss_create_sample_posts_table
+```
+※ database\migrations_option\YYYY_MM_DD_HHiiss_create_sample_posts_table.php  が作成される。  
+  
+### DB 定義の作成（Migration ファイルの修正）
+  
+--- samples テーブル  
+  
+// 必要なカラムの追加  
+  
+$table->integer('bucket_id');  
+$table->string('bucket_name', 255)->comment('バケツ名');  
+  
+// 標準のtimestamps()を削除  
+  
+    //$table->timestamps();  
+  
+// Connect-CMSのテーブルサフィックスを追加  
+  
+$table->integer('created_id')->nullable();  
+$table->string('created_name', 255)->nullable();  
+$table->timestamp('created_at')->nullable();  
+$table->integer('updated_id')->nullable();  
+$table->string('updated_name', 255)->nullable();  
+$table->timestamp('updated_at')->nullable();  
+$table->integer('deleted_id')->nullable();  
+$table->string('deleted_name', 255)->nullable();  
+$table->timestamp('deleted_at')->nullable();  
+  
