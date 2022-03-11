@@ -16,12 +16,12 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">Sample.php</td>
+  <td align="left">[[Sample.php]]</td>
   <td align="left">プラグインのバケツ・テーブル</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">SamplePost.php</td>
+  <td align="left">[[SamplePost.php]]</td>
   <td align="left">プラグインの記事テーブル</td>
 </tr>
 <tr>
@@ -29,12 +29,12 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">plugin.ini</td>
+  <td align="left">[[plugin.ini]]</td>
   <td align="left">プラグイン定義ファイル</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">SamplesPlugin.php</td>
+  <td align="left">[[SamplesPlugin.php]]</td>
   <td align="left">プラグイン・プログラム</td>
 </tr>
 <tr>
@@ -42,12 +42,12 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">2022_03_10_221356_create_samples_table.php</td>
+  <td align="left">[[create_samples_table.php]]</td>
   <td align="left">プラグイン・バケツテーブル</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">2022_03_11_091238_create_sample_posts_table.php</td>
+  <td align="left">[[create_sample_posts_table.php]]</td>
   <td align="left">記事テーブル</td>
 </tr>
 <tr>
@@ -55,7 +55,7 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">samples_frame_edit_tab.blade.php</td>
+  <td align="left">[[samples_frame_edit_tab.blade.php]]</td>
   <td align="left">編集画面tabテンプレート</td>
 </tr>
 <tr>
@@ -63,12 +63,12 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">index.blade.php</td>
+  <td align="left">[[index.blade.php]]</td>
   <td align="left">カードタイプ・テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">template.ini</td>
+  <td align="left">[[template.ini]]</td>
   <td align="left">テンプレート定義ファイル</td>
 </tr>
 <tr>
@@ -76,37 +76,37 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">bucket.blade.php</td>
+  <td align="left">[[bucket.blade.php]]</td>
   <td align="left">バケツ編集画面テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">edit.blade.php</td>
+  <td align="left">[[edit.blade.php]]</td>
   <td align="left">記事登録画面テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">empty_bucket.blade.php</td>
+  <td align="left">[[empty_bucket.blade.php]]</td>
   <td align="left">バケツなし画面テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">index.blade.php</td>
+  <td align="left">[[index.blade.php]]</td>
   <td align="left">デフォルト・テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">list_buckets.blade.php</td>
+  <td align="left">[[list_buckets.blade.php]]</td>
   <td align="left">編集画面(データ選択)テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">show.blade.php</td>
+  <td align="left">[[show.blade.php]]</td>
   <td align="left">記事詳細画面テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">template.ini</td>
+  <td align="left">[[template.ini]]</td>
   <td align="left">テンプレート定義ファイル</td>
 </tr>
 </tbody>
