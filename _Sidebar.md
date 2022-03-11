@@ -45,6 +45,7 @@
   * [[SamplePost.php]]
   * [[plugin.ini]]
   * [[SamplesPlugin.php]]
+  * [[create_samples_table.php]]
 * WYSIWYG
   * [[WYSIWYG]]
     * [[Translate Setup]]
