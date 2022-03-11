@@ -169,6 +169,31 @@ public function edit($request, $page_id, $frame_id, $post_id = null)
 
 ```
 /**
+ * POST 登録/更新のバリデーターを取得する。
+ *
+ * @param \Illuminate\Http\Request $request リクエスト
+ * @return \Illuminate\Contracts\Validation\Validator バリデーター
+ */
+private function getPostValidator($request)
+{
+    // 項目のエラーチェック
+    $validator = Validator::make($request->all(), [
+        'title' => [
+            'required',
+            'max:255'
+        ],
+    ]);
+    $validator->setAttributeNames([
+        'title' => 'タイトル',
+    ]);
+    return $validator;
+}
+}
+```
+* 記事登録時のエラーチェックの定義
+
+```
+/**
  * POST コンテンツを登録する。
  *
  * @param \Illuminate\Http\Request $request リクエスト
@@ -239,3 +264,182 @@ public function delete($request, $page_id, $frame_id, $post_id)
 ```
 * 指定された記事の削除処理
 
+```
+/**
+ * プラグインのバケツ選択表示関数
+ *
+ * @method_title 選択
+ * @method_desc このフレームに表示する掲示板を選択します。
+ * @method_detail
+ */
+public function listBuckets($request, $page_id, $frame_id, $id = null)
+{
+    // 表示テンプレートを呼び出す。
+    return $this->view('list_buckets', [
+        'plugin_buckets' => Sample::orderBy('created_at', 'desc')->paginate(10, ["*"], "frame_{$frame_id}_page"),
+    ]);
+}
+```
+```
+/**
+ * バケツ新規作成画面
+ *
+ * @method_title 作成
+ * @method_desc 掲示板を新しく作成します。
+ * @method_detail 掲示板名やいいねボタンの表示を入力して掲示板を作成できます。
+ */
+public function createBuckets($request, $page_id, $frame_id)
+{
+    // 処理的には編集画面を呼ぶ
+    return $this->editBuckets($request, $page_id, $frame_id);
+}
+```
+```
+/**
+ * バケツ設定変更画面の表示
+ */
+public function editBuckets($request, $page_id, $frame_id)
+{
+    // コアがbucket_id なしで呼び出してくるため、bucket_id は frame_id から探す。
+    if ($this->action == 'createBuckets') {
+        $bucket_id = null;
+    } else {
+        $bucket_id = $this->getBucketId();
+    }
+
+    // 表示テンプレートを呼び出す。
+    return $this->view('bucket', [
+        // 表示中のバケツデータ
+        'sample' => $this->getPluginBucket($bucket_id),
+    ]);
+}
+```
+* プラグインのバケツ関係の選択表示画面、新規作成画面、設定変更画面
+* 処理は基本的に共通のため、プラグイン名などの変更で動きます。
+
+```
+/**
+ *  バケツ登録処理
+ */
+public function saveBuckets($request, $page_id, $frame_id, $bucket_id = null)
+{
+    // 入力エラーがあった場合は入力画面に戻る。
+    $validator = $this->getBucketValidator($request);
+    if ($validator->fails()) {
+        return back()->withErrors($validator)->withInput();
+    }
+
+    $bucket_id = $this->saveSample($request, $frame_id, $bucket_id);
+
+    // 登録後はリダイレクトして編集ページを開く。
+    return new Collection(['redirect_path' => url('/') . "/plugin/samples/editBuckets/" . $page_id . "/" . $frame_id . "/" . $bucket_id . "#frame-" . $frame_id]);
+}
+```
+* プラグイン・バケツの登録時エラー定義
+
+```
+/**
+ * バケツを登録する。
+ *
+ * @param \Illuminate\Http\Request $request リクエスト
+ * @param int $frame_id フレームID
+ * @param int $bucket_id バケツID
+ * @return int バケツID
+ */
+private function saveSample($request, $frame_id, $bucket_id)
+{
+    // バケツの取得。なければ登録。
+    $bucket = Buckets::updateOrCreate(
+        ['id' => $bucket_id],
+        ['bucket_name' => $request->bucket_name, 'plugin_name' => 'samples'],
+    );
+
+    // フレームにバケツの紐づけ
+    $frame = Frame::find($frame_id)->update(['bucket_id' => $bucket->id]);
+
+    // プラグインバケツを取得(なければ新規オブジェクト)
+    // プラグインバケツにデータを設定して保存
+    $sample = $this->getPluginBucket($bucket->id);
+    $sample->bucket_name = $request->bucket_name;
+    $sample->save();
+
+    return $bucket->id;
+}
+```
+* プラグイン・バケツの登録。
+* フレームとバケツの紐づけや画面で入力された項目をバケツに設定します。
+
+```
+/**
+ * データ紐づけ変更関数
+ *
+ * @param \Illuminate\Http\Request $request リクエスト
+ * @param int $page_id ページID
+ * @param int $frame_id フレームID
+ */
+public function changeBuckets($request, $page_id, $frame_id)
+{
+    // FrameのバケツIDの更新
+    Frame::where('id', $frame_id)->update(['bucket_id' => $request->select_bucket]);
+}
+```
+* フレームとバケツの紐づけの更新処理
+
+```
+/**
+ *  バケツ削除処理
+ *
+ * @param \Illuminate\Http\Request $request リクエスト
+ * @param int $page_id ページID
+ * @param int $frame_id フレームID
+ */
+public function destroyBuckets($request, $page_id, $frame_id, $sample_id)
+{
+    // プラグインバケツの取得
+    $sample = Sample::find($sample_id);
+    if (empty($sample)) {
+        return;
+    }
+
+    // FrameのバケツIDのクリア
+    Frame::where('id', $frame_id)->update(['bucket_id' => null]);
+
+    // バケツ削除
+    Buckets::find($sample->bucket_id)->delete();
+
+    // コンテンツ削除
+    SamplePost::where('sample_id', $sample->id)->delete();
+
+    // プラグイン・バケツ削除
+    $sample->delete();
+
+    return;
+}
+```
+* フレームに設定されているバケツのクリア
+* 共通のバケツ、記事（コンテンツ）、プラグイン・バケツを削除
+
+```
+/**
+ * 権限設定　変更画面を表示する
+ *
+ * @see UserPluginBase::editBucketsRoles()
+ */
+public function editBucketsRoles($request, $page_id, $frame_id, $id = null, $use_approval = false)
+{
+    // 承認機能は使わない
+    return parent::editBucketsRoles($request, $page_id, $frame_id, $id, $use_approval);
+}
+```
+```
+/**
+ * 権限設定を保存する
+ *
+ * @see UserPluginBase::saveBucketsRoles()
+ */
+public function saveBucketsRoles($request, $page_id, $frame_id, $id = null, $use_approval = false)
+{
+    // 承認機能は使わない
+    return parent::saveBucketsRoles($request, $page_id, $frame_id, $id, $use_approval);
+}
+```
