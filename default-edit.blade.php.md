@@ -13,10 +13,16 @@
 
 ```
 @section("plugin_contents_$frame->id")
+```
+* メイン部分をsection で囲む。これで、継承している共通部分に埋め込まれる。
 
+```
 {{-- 共通エラーメッセージ 呼び出し --}}
 @include('plugins.common.errors_form_line')
+```
+* エラーメッセージの表示は上記の共通部品を使用します。
 
+```
 {{-- 投稿用フォーム --}}
 @if (empty($post->id))
     <form action="{{url('/')}}/redirect/plugin/samples/save/{{$page->id}}/{{$frame_id}}#frame-{{$frame->id}}" method="POST" class="" name="form_post{{$frame_id}}">
@@ -26,6 +32,11 @@
         <input type="hidden" name="redirect_path" value="{{url('/')}}/plugin/samples/edit/{{$page->id}}/{{$frame_id}}/{{$post->id}}#frame-{{$frame_id}}">
 @endif
     {{ csrf_field() }}
+```
+* HTML の form 定義は登録時と変更時で分けます。変更時は記事のID（post->id）まで指定します。
+* CSRF対策は{{ csrf_field() }}でトークンが挿入されます。
+
+```
     <div class="form-group row">
         <label class="col-md-2 control-label text-md-right">タイトル <label class="badge badge-danger">必須</label></label>
         <div class="col-md-10">
@@ -33,7 +44,10 @@
             @include('plugins.common.errors_inline', ['name' => 'title'])
         </div>
     </div>
+```
+* タイトルの入力エリア。
 
+```
     <div class="form-group row">
         <label class="col-md-2 control-label text-md-right">説明</label>
         <div class="col-md-10">
@@ -41,7 +55,10 @@
             @include('plugins.common.errors_inline', ['name' => 'content'])
         </div>
     </div>
+```
+* 記事の入力エリア
 
+```
     <div class="form-group">
         <div class="row">
             @if (empty($post->id))
@@ -76,7 +93,10 @@
         </div>
     </div>
 </form>
+```
+* 各ボタンの配置
 
+```
 <div id="collapse{{$frame_id}}" class="collapse">
     <div class="card border-danger">
         <div class="card-body">
@@ -94,5 +114,10 @@
         </div>
     </div>
 </div>
+```
+* 確認用削除ボタン
+
+```
 @endsection
 ```
+* section の終わり。
