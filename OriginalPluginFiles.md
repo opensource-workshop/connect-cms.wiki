@@ -106,7 +106,7 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-template.blade.php">template.blade.php</a></td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-template.ini">template.ini</a></td>
   <td align="left">テンプレート定義ファイル</td>
 </tr>
 </tbody>
