@@ -68,7 +68,7 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[card-template.ini]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/card-template.ini">template.ini</a></td>
   <td align="left">テンプレート定義ファイル</td>
 </tr>
 <tr>
@@ -76,7 +76,7 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[bucket.blade.php]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-bucket.blade.php">bucket.blade.php</a></td>
   <td align="left">バケツ編集画面テンプレート</td>
 </tr>
 <tr>
