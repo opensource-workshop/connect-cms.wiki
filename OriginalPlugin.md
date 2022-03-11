@@ -99,3 +99,62 @@ Migrated:  2022_03_11_091238_create_sample_posts_table (0.03 seconds)
 ```
 ※ これで、データベースが生成されます。  
 ※ データベースを見るツールは各自で勉強してください。  
+  
+### モデル・クラスの作成
+  
+app\ModelsOption\User\Samples ディレクトリの作成  
+※ ディレクトリ名は複数形  
+  
+Sample.php を作成  
+※ ファイル名（クラス名）は単数形  
+  
+SamplePost.php を作成  
+※ ファイル名（クラス名）は単数形  
+  
+### プラグイン・クラスのディレクトリの作成
+  
+app\PluginsOption\User\Samples ディレクトリの作成  
+  
+### プラグイン定義の作成
+  
+plugin.ini ファイルを作成  
+plugin_name_full の値を修正  
+  
+### プラグイン・クラスの作成  
+  
+SamplesPlugin.php ファイルを作成  
+  
+### 画面の準備
+  
+resources\views\plugins_option\user\samples ディレクトリの作成  
+
+### 編集画面tabテンプレートの作成
+  
+samples_frame_edit_tab.blade.php ファイルの作成  
+  
+### テンプレート・ディレクトリの作成
+  
+default ディレクトリの作成  
+  
+### 画面の作成
+  
+* bucket.blade.php
+* edit.blade.php
+* empty_bucket.blade.php
+* index.blade.php
+* index_main.blade.php
+* list_buckets.blade.php
+* show.blade.php
+  
+### プラグイン管理で有効に設定
+  
+管理画面 ＞ プラグイン管理  
+  
+### プラグイン配置
+  
+通常の操作でプラグイン配置  
+  
+### デバック方法
+  
+システムエラーの場合  
+storage\logs\laravel.log を見る。  
