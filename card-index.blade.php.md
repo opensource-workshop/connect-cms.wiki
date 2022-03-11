@@ -51,3 +51,4 @@
     @endif
 @endsection
 ```
+* default 以外のテンプレートは、default を上書きするもののみ、作成することで使用できます。
