@@ -50,7 +50,12 @@
   * [[samples_frame_edit_tab.blade.php]]
   * [[card/index.blade.php]]
   * [[card/template.ini]]
+  * [[default/bucket.blade.php]]
+  * [[default/edit.blade.php]]
+  * [[default/empty_bucket.blade.php]]
   * [[default/index.blade.php]]
+  * [[default/list_buckets.blade.php]]
+  * [[default/show.blade.php]]
   * [[default/template.ini]]
 * WYSIWYG
   * [[WYSIWYG]]
