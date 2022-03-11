@@ -282,6 +282,22 @@ public function listBuckets($request, $page_id, $frame_id, $id = null)
 ```
 ```
 /**
+ * データ紐づけ変更関数
+ *
+ * @param \Illuminate\Http\Request $request リクエスト
+ * @param int $page_id ページID
+ * @param int $frame_id フレームID
+ */
+public function changeBuckets($request, $page_id, $frame_id)
+{
+    // FrameのバケツIDの更新
+    Frame::where('id', $frame_id)->update(['bucket_id' => $request->select_bucket]);
+}
+```
+* バケツの選択表示画面と、フレームとバケツの紐づけの更新処理
+
+```
+/**
  * バケツ新規作成画面
  *
  * @method_title 作成
@@ -314,7 +330,7 @@ public function editBuckets($request, $page_id, $frame_id)
     ]);
 }
 ```
-* プラグインのバケツ関係の選択表示画面、新規作成画面、設定変更画面
+* プラグインのバケツ関係の新規作成画面、設定変更画面
 * 処理は基本的に共通のため、プラグイン名などの変更で動きます。
 
 ```
@@ -368,22 +384,6 @@ private function saveSample($request, $frame_id, $bucket_id)
 ```
 * プラグイン・バケツの登録。
 * フレームとバケツの紐づけや画面で入力された項目をバケツに設定します。
-
-```
-/**
- * データ紐づけ変更関数
- *
- * @param \Illuminate\Http\Request $request リクエスト
- * @param int $page_id ページID
- * @param int $frame_id フレームID
- */
-public function changeBuckets($request, $page_id, $frame_id)
-{
-    // FrameのバケツIDの更新
-    Frame::where('id', $frame_id)->update(['bucket_id' => $request->select_bucket]);
-}
-```
-* フレームとバケツの紐づけの更新処理
 
 ```
 /**
