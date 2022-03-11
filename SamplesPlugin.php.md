@@ -65,5 +65,77 @@ public function declareRole()
 $role_check_table['remote'] = array('role_article');
 ```
 
+```
+/**
+ * プラグインのバケツ取得関数
+ */
+private function getPluginBucket($bucket_id)
+{
+    // プラグインのメインデータを取得する。
+    return Sample::firstOrNew(['bucket_id' => $bucket_id]);
+}
+```
+* プラグインのバケツ取得。自クラス内でのみ使用するため private 指定します。
 
+```
+/**
+ * POST取得関数（コアから呼び出す）
+ * コアがPOSTチェックの際に呼び出す関数
+ */
+public function getPost($id, $action = null)
+{
+    if (is_null($action)) {
+        // プラグイン内からの呼び出しを想定。処理を通す。
+    } elseif (in_array($action, ['index', 'save', 'delete'])) {
+        // コアから呼び出し。posts.update|posts.deleteの権限チェックを指定したアクションは、処理を通す。
+    } else {
+        // それ以外のアクションは null で返す。
+        return null;
+    }
 
+    // 一度読んでいれば、そのPOSTを再利用する。
+    if (!empty($this->post)) {
+        return $this->post;
+    }
+
+    // 指定された記事を取得
+    $this->post = SamplePost::firstOrNew(['id' => $id]);
+
+    return $this->post;
+}
+```
+* 記事データを取得する関数。コアからも呼ばれるために、public 指定します。
+* インスタンス変数 $this->post にして、シングルトンにしているのは、処理速度を向上させるためです。
+
+```
+/**
+ * データ初期表示関数
+ * コアがページ表示の際に呼び出す関数
+ *
+ * @method_title 記事編集
+ * @method_desc 記事一覧を表示します。
+ * @method_detail
+ */
+public function index($request, $page_id, $frame_id, $post_id = null)
+{
+    // バケツ未設定の場合はバケツ空テンプレートを呼び出す
+    if (!isset($this->frame) || !$this->frame->bucket_id) {
+        // バケツ空テンプレートを呼び出す。
+        return $this->view('empty_bucket');
+    }
+
+    // バケツデータ取得
+    $sample = $this->getPluginBucket($this->buckets->id);
+
+    // 記事一覧
+    $posts = SamplePost::where('sample_id', $sample->id)->get();
+
+    // 表示テンプレートを呼び出す。
+    return $this->view('index', [
+        'sample' => $sample,
+        'posts' => $posts,
+    ]);
+}
+```
+* index 関数は、画面が開いた際にコアが最初に呼び出す関数です。
+* バケツの存在チェック、バケツデータ、記事一覧を取得して画面に渡します。
