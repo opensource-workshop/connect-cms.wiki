@@ -443,3 +443,5 @@ public function saveBucketsRoles($request, $page_id, $frame_id, $id = null, $use
     return parent::saveBucketsRoles($request, $page_id, $frame_id, $id, $use_approval);
 }
 ```
+* 権限設定を実装する場合は、上記の関数を使用する。（このサンプルでは、権限設定は行っていません）
+* 権限設定を実装する場合は、記事テーブルにも、公開フラグなどが必要です。
