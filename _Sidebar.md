@@ -47,6 +47,11 @@
   * [[SamplesPlugin.php]]
   * [[create_samples_table.php]]
   * [[create_sample_posts_table.php]]
+  * [[samples_frame_edit_tab.blade.php]]
+  * [[card\index.blade.php]]
+  * [[card\template.ini]]
+  * [[default\index.blade.php]]
+  * [[default\template.ini]]
 * WYSIWYG
   * [[WYSIWYG]]
     * [[Translate Setup]]
