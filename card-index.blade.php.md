@@ -41,6 +41,9 @@
                 </div>
             @endforeach
         </dl>
+
+        {{-- ページング処理 --}}
+        @include('plugins.common.user_paginate', ['posts' => $posts, 'frame' => $frame, 'aria_label_name' => $frame->id, 'class' => 'mt-3'])
     @else
         {{-- バケツなし --}}
         <div class="card border-danger">
@@ -52,3 +55,4 @@
 @endsection
 ```
 * default 以外のテンプレートは、default を上書きするもののみ、作成することで使用できます。
+* plugins.common.user_paginate の include でページネータが表示されます。
