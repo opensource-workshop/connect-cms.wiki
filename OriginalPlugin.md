@@ -65,4 +65,37 @@ $table->integer('deleted_id')->nullable();
 $table->string('deleted_name', 255)->nullable();  
 $table->timestamp('deleted_at')->nullable();  
 ```
+#### sample_posts テーブル  
+* 必要なカラムの追加    
+```
+$table->integer('sample_id');
+$table->string('title', 255)->comment('タイトル');
+$table->text('content')->nullable()->comment('内容');  
+```  
+* 標準のtimestamps()を削除  
+```
+//$table->timestamps();  
+```  
+* Connect-CMSのテーブルサフィックスを追加    
+```
+$table->integer('created_id')->nullable();  
+$table->string('created_name', 255)->nullable();  
+$table->timestamp('created_at')->nullable();  
+$table->integer('updated_id')->nullable();  
+$table->string('updated_name', 255)->nullable();  
+$table->timestamp('updated_at')->nullable();  
+$table->integer('deleted_id')->nullable();  
+$table->string('deleted_name', 255)->nullable();  
+$table->timestamp('deleted_at')->nullable();  
+```
   
+### DB 定義の作成（Migration ファイルの実行）
+```
+C:\SitesLaravel\connect-cms\htdocs\connect-cms>php artisan migrate --path=database/migrations_option
+Migrating: 2022_03_10_221356_create_samples_table
+Migrated:  2022_03_10_221356_create_samples_table (0.03 seconds)
+Migrating: 2022_03_11_091238_create_sample_posts_table
+Migrated:  2022_03_11_091238_create_sample_posts_table (0.03 seconds)
+```
+※ これで、データベースが生成されます。  
+※ データベースを見るツールは各自で勉強してください。  
