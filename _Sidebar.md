@@ -39,6 +39,7 @@
   * [[Whatsnew]]（新着）
   * [[Search]]（サイト内検索）
   * [[Approval]]（承認機能）
+  * [[NewPlugin]]（新規プラグイン開発）
 * WYSIWYG
   * [[WYSIWYG]]
     * [[Translate Setup]]
