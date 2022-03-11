@@ -28,7 +28,7 @@
             @endif
         @endcan
 
-        <dl class="row">
+        <div class="row">
             @foreach($posts as $post_item)
                 <dt class="col-3">
                     <a href="{{URL::to('/')}}/plugin/samples/show/{{$page->id}}/{{$frame_id}}/{{$post_item->id}}#frame-{{$frame->id}}">
@@ -37,7 +37,7 @@
                 </dt>
                 <dd class="col-9">{{$post_item->content}}</dd>
             @endforeach
-        </dl>
+        </div>
 
         {{-- ページング処理 --}}
         @include('plugins.common.user_paginate', ['posts' => $posts, 'frame' => $frame, 'aria_label_name' => $frame->id, 'class' => 'mt-3'])
