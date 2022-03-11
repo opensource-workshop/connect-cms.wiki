@@ -23,12 +23,79 @@
   <td align="left">関数の実行許可設定</td>
 </tr>
 <tr>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E9%96%A2%E6%95%B0%E3%81%AE%E5%AE%9F%E8%A1%8C%E8%A8%B1%E5%8F%AF%E8%A8%AD%E5%AE%9Agetpublicfunctions">getPublicFunctions</a></td>
-  <td align="left">関数の実行許可設定</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E9%96%A2%E6%95%B0%E3%81%AE%E8%A8%B1%E5%8F%AF%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9Adeclarerole">declareRole</a></td>
+  <td align="left">関数の許可権限設定</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E3%83%90%E3%82%B1%E3%83%84%E5%8F%96%E5%BE%97%E9%96%A2%E6%95%B0getpluginbucket">getPluginBucket</a></td>
+  <td align="left">プラグインのバケツ取得関数</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E5%8F%96%E5%BE%97%E9%96%A2%E6%95%B0getpost">getPost</a></td>
+  <td align="left">記事取得関数</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E5%88%9D%E6%9C%9F%E8%A1%A8%E7%A4%BA%E9%96%A2%E6%95%B0index">index</a></td>
+  <td align="left">初期表示関数</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E7%B7%A8%E9%9B%86%E7%94%BB%E9%9D%A2edit">edit</a></td>
+  <td align="left">記事編集画面</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E3%81%AE%E3%83%90%E3%83%AA%E3%83%87%E3%83%BC%E3%82%BFgetpostvalidator">getPostValidator</a></td>
+  <td align="left">記事のバリデータ</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E3%81%AE%E7%99%BB%E9%8C%B2%E6%9B%B4%E6%96%B0save">getPostValidator</a></td>
+  <td align="left">記事の登録・更新</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E3%81%AE%E8%A9%B3%E7%B4%B0%E8%A1%A8%E7%A4%BAshow">show</a></td>
+  <td align="left">記事の詳細表示</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E3%81%AE%E5%89%8A%E9%99%A4delete">delete</a></td>
+  <td align="left">記事の削除</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%AE%E3%83%90%E3%82%B1%E3%83%84%E9%81%B8%E6%8A%9E%E8%A1%A8%E7%A4%BA%E9%96%A2%E6%95%B0listbuckets">listBuckets</a></td>
+  <td align="left">プラグインのバケツ選択表示関数</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%87%E3%83%BC%E3%82%BF%E7%B4%90%E3%81%A5%E3%81%91%E5%A4%89%E6%9B%B4%E9%96%A2%E6%95%B0changebuckets">changeBuckets</a></td>
+  <td align="left">データ紐づけ変更関数</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%90%E3%82%B1%E3%83%84%E6%96%B0%E8%A6%8F%E4%BD%9C%E6%88%90%E7%94%BB%E9%9D%A2createbuckets">createBuckets</a></td>
+  <td align="left">バケツ新規作成画面</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%90%E3%82%B1%E3%83%84%E8%A8%AD%E5%AE%9A%E5%A4%89%E6%9B%B4%E7%94%BB%E9%9D%A2%E3%81%AE%E8%A1%A8%E7%A4%BAeditbuckets">editBuckets</a></td>
+  <td align="left">バケツ設定変更画面の表示</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%90%E3%82%B1%E3%83%84%E7%99%BB%E9%8C%B2%E5%87%A6%E7%90%86savebuckets">saveBuckets</a></td>
+  <td align="left">バケツ登録処理</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%90%E3%82%B1%E3%83%84%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8Bsavesample">saveSample</a></td>
+  <td align="left">バケツを登録する。</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%83%90%E3%82%B1%E3%83%84%E5%89%8A%E9%99%A4%E5%87%A6%E7%90%86destroybuckets">destroyBuckets</a></td>
+  <td align="left">バケツ削除処理</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9A%E5%A4%89%E6%9B%B4%E7%94%BB%E9%9D%A2%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8Beditbucketsroles">editBucketsRoles</a></td>
+  <td align="left">権限設定　変更画面を表示する</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9A%E3%82%92%E4%BF%9D%E5%AD%98%E3%81%99%E3%82%8B%E6%A8%A9%E9%99%90%E8%A8%AD%E5%AE%9A%E5%A4%89%E6%9B%B4%E7%94%BB%E9%9D%A2%E3%82%92%E8%A1%A8%E7%A4%BA%E3%81%99%E3%82%8B">editBucketsRoles</a></td>
+  <td align="left">権限設定を保存する（権限設定　変更画面を表示する）</td>
 </tr>
 </tbody>
 </table>
-
 
 
 #### 使用クラス定義部分
