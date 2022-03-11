@@ -11,19 +11,24 @@
 </thead>
 <tbody>
 <tr>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/_edit#%E4%BD%BF%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9%E5%AE%9A%E7%BE%A9%E9%83%A8%E5%88%86">namespace ＆ use</a></td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E4%BD%BF%E7%94%A8%E3%82%AF%E3%83%A9%E3%82%B9%E5%AE%9A%E7%BE%A9%E9%83%A8%E5%88%86">namespace ＆ use</a></td>
   <td align="left">使用クラス定義部分</td>
 </tr>
 <tr>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/_edit#%E3%82%AF%E3%83%A9%E3%82%B9%E5%AE%9A%E7%BE%A9%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%82%B9%E5%A4%89%E6%95%B0">class</a></td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E3%82%AF%E3%83%A9%E3%82%B9%E5%AE%9A%E7%BE%A9%E3%81%A8%E3%82%A4%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%B3%E3%82%B9%E5%A4%89%E6%95%B0">class</a></td>
   <td align="left">クラス定義とインスタンス変数</td>
 </tr>
 <tr>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/_edit#%E9%96%A2%E6%95%B0%E3%81%AE%E5%AE%9F%E8%A1%8C%E8%A8%B1%E5%8F%AF%E8%A8%AD%E5%AE%9Agetpublicfunctions">getPublicFunctions</a></td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E9%96%A2%E6%95%B0%E3%81%AE%E5%AE%9F%E8%A1%8C%E8%A8%B1%E5%8F%AF%E8%A8%AD%E5%AE%9Agetpublicfunctions">getPublicFunctions</a></td>
+  <td align="left">関数の実行許可設定</td>
+</tr>
+<tr>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E9%96%A2%E6%95%B0%E3%81%AE%E5%AE%9F%E8%A1%8C%E8%A8%B1%E5%8F%AF%E8%A8%AD%E5%AE%9Agetpublicfunctions">getPublicFunctions</a></td>
   <td align="left">関数の実行許可設定</td>
 </tr>
 </tbody>
 </table>
+
 
 
 #### 使用クラス定義部分
