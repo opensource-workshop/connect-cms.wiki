@@ -1,5 +1,7 @@
 ### SamplesPlugin.php（プラグイン・プログラム）
 以下、部分ごとに解説します。
+
+#### 使用クラス定義部分
 ```
 namespace App\PluginsOption\User\Samples;
 
@@ -22,6 +24,7 @@ use App\PluginsOption\User\UserPluginOptionBase;
 * App\ModelsOption\User\Samples\SamplePost  サンプルプラグインの記事
 * App\PluginsOption\User\UserPluginOptionBase  オプションプラグインを開発する場合の継承元
 
+#### クラス定義とインスタンス変数
 ```
 class SamplesPlugin extends UserPluginOptionBase
 {
@@ -33,6 +36,7 @@ class SamplesPlugin extends UserPluginOptionBase
 * クラス定義と継承指定
 * $post は記事が指定されたときのための変数
 
+#### 関数の実行許可設定（getPublicFunctions）
 ```
 /**
  * 関数定義（コアから呼び出す）
@@ -48,6 +52,7 @@ public function getPublicFunctions()
 * 標準関数は config\cc_role.php の CC_METHOD_AUTHORITY と CC_METHOD_REQUEST_METHOD で定義されています。
 * 標準関数にないものは、ここで定義することで、画面から呼ばれて実行可能になります。
 
+#### 関数の許可権限設定（declareRole）
 ```
 /**
  *  権限定義
@@ -65,6 +70,7 @@ public function declareRole()
 $role_check_table['remote'] = array('role_article');
 ```
 
+#### プラグインのバケツ取得関数（getPluginBucket）
 ```
 /**
  * プラグインのバケツ取得関数
@@ -77,6 +83,7 @@ private function getPluginBucket($bucket_id)
 ```
 * プラグインのバケツ取得。自クラス内でのみ使用するため private 指定します。
 
+#### 記事取得関数（getPost）
 ```
 /**
  * POST取得関数（コアから呼び出す）
@@ -107,6 +114,7 @@ public function getPost($id, $action = null)
 * 記事データを取得する関数。コアからも呼ばれるために、public 指定します。
 * インスタンス変数 $this->post にして、シングルトンにしているのは、処理速度を向上させるためです。
 
+#### 初期表示関数（index）
 ```
 /**
  * データ初期表示関数
@@ -144,8 +152,9 @@ public function index($request, $page_id, $frame_id, $post_id = null)
 * 記事一覧の取得は、新しいもの順、ページング処理のために20件ずつの指定をしています。
 * 画面テンプレートは $this->view 関数で呼び出します。（Laravel 標準は view 関数。ここでは、$this->view）
 * 画面テンプレート名は index、$sample と $posts 変数を画面に渡します。
-```
 
+#### 記事編集画面（edit）
+```
 /**
  * 記事編集画面
  *
@@ -167,6 +176,7 @@ public function edit($request, $page_id, $frame_id, $post_id = null)
 * 記事1件を取得して、編集画面に渡す。
 * 新規登録の場合は、記事は取得できずに空を渡す。
 
+#### 記事のバリデータ（getPostValidator）
 ```
 /**
  * POST 登録/更新のバリデーターを取得する。
@@ -192,6 +202,7 @@ private function getPostValidator($request)
 ```
 * 記事登録時のエラーチェックの定義
 
+#### 記事の登録・更新（save）
 ```
 /**
  * POST コンテンツを登録する。
@@ -229,6 +240,7 @@ public function save($request, $page_id, $frame_id, $post_id = null)
 * 登録後は、記事一覧画面をリダイレクトで表示する。これにより、登録後のF5 押下でのトラブルも防ぐ。
 ```
 
+#### 記事の詳細表示（show）
 /**
  * 詳細表示
  *
@@ -249,6 +261,7 @@ public function show($request, $page_id, $frame_id, $post_id)
 ```
 * 指定された記事の表示処理
 
+#### 記事の削除（delete）
 ```
 /**
  * 削除処理
@@ -264,6 +277,7 @@ public function delete($request, $page_id, $frame_id, $post_id)
 ```
 * 指定された記事の削除処理
 
+#### プラグインのバケツ選択表示関数（listBuckets）
 ```
 /**
  * プラグインのバケツ選択表示関数
@@ -280,6 +294,8 @@ public function listBuckets($request, $page_id, $frame_id, $id = null)
     ]);
 }
 ```
+
+#### データ紐づけ変更関数（changeBuckets）
 ```
 /**
  * データ紐づけ変更関数
@@ -296,6 +312,7 @@ public function changeBuckets($request, $page_id, $frame_id)
 ```
 * バケツの選択表示画面と、フレームとバケツの紐づけの更新処理
 
+#### バケツ新規作成画面（createBuckets）
 ```
 /**
  * バケツ新規作成画面
@@ -310,6 +327,8 @@ public function createBuckets($request, $page_id, $frame_id)
     return $this->editBuckets($request, $page_id, $frame_id);
 }
 ```
+
+#### バケツ設定変更画面の表示（editBuckets）
 ```
 /**
  * バケツ設定変更画面の表示
@@ -333,6 +352,7 @@ public function editBuckets($request, $page_id, $frame_id)
 * プラグインのバケツ関係の新規作成画面、設定変更画面
 * 処理は基本的に共通のため、プラグイン名などの変更で動きます。
 
+#### バケツ登録処理（saveBuckets）
 ```
 /**
  *  バケツ登録処理
@@ -353,6 +373,7 @@ public function saveBuckets($request, $page_id, $frame_id, $bucket_id = null)
 ```
 * プラグイン・バケツの登録時エラー定義
 
+#### バケツを登録する。（saveSample）
 ```
 /**
  * バケツを登録する。
@@ -385,6 +406,7 @@ private function saveSample($request, $frame_id, $bucket_id)
 * プラグイン・バケツの登録。
 * フレームとバケツの紐づけや画面で入力された項目をバケツに設定します。
 
+#### バケツ削除処理（destroyBuckets）
 ```
 /**
  *  バケツ削除処理
@@ -419,6 +441,7 @@ public function destroyBuckets($request, $page_id, $frame_id, $sample_id)
 * フレームに設定されているバケツのクリア
 * 共通のバケツ、記事（コンテンツ）、プラグイン・バケツを削除
 
+#### 権限設定　変更画面を表示する（editBucketsRoles）
 ```
 /**
  * 権限設定　変更画面を表示する
@@ -431,11 +454,13 @@ public function editBucketsRoles($request, $page_id, $frame_id, $id = null, $use
     return parent::editBucketsRoles($request, $page_id, $frame_id, $id, $use_approval);
 }
 ```
+
+#### 権限設定を保存する（権限設定　変更画面を表示する）
 ```
 /**
  * 権限設定を保存する
  *
- * @see UserPluginBase::saveBucketsRoles()
+ * @see UserPluginBase::権限設定　変更画面を表示する()
  */
 public function saveBucketsRoles($request, $page_id, $frame_id, $id = null, $use_approval = false)
 {
