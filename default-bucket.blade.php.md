@@ -9,7 +9,7 @@
 --}}
 @extends('core.cms_frame_base_setting')
 ```
-* core.cms_frame_base_setting を継承することで、共通部分が表示されます。
+* core.cms_frame_base_setting を継承することで、設定画面の共通部分が表示されます。
 
 ```
 @section("core.cms_frame_edit_tab_$frame->id")
