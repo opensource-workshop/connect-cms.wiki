@@ -15,3 +15,19 @@ Connect-CMS では、プラグインを開発して追加することもでき�
   
 バケツ、ページ、フレームの理解  
 https://manual.connect-cms.jp/blueprint/index/index/index.html  
+※ DB定義では、バケツを表すDBテーブルと、記事を表すDBテーブルの2つを作成します。  
+  
+Option プラグインで作成する。  
+※ Option プラグインは今後、マニュアルを追加  
+  
+進め方  
+□ migration コマンドでDB 定義のひな型を生成するところは、コマンドを実行してみる。  
+□ その他のファイルは、Sample プラグインのファイルをひとつずつコピーしてきて、解説していく。  
+   以下の説明で、○○ ファイルを作成。とある部分は、コピーしてくる。と読み替えながら進める。  
+□ 動かしてみる。  
+  
+### DB 定義の作成（DB 定義の生成）
+  
+--- Migration でDB 定義の生成（オプションプラグイン用）
+  
+`> php artisan make:migration create_samples_table --path=database/migrations_option`  
