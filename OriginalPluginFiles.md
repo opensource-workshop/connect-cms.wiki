@@ -81,32 +81,32 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[edit.blade.php]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-edit.blade.php">edit.blade.php</a></td>
   <td align="left">記事登録画面テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[empty_bucket.blade.php]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-empty_bucket.blade.php">empty_bucket.blade.php</a></td>
   <td align="left">バケツなし画面テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[index.blade.php]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-index.blade.php">index.blade.php</a></td>
   <td align="left">デフォルト・テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[list_buckets.blade.php]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-list_buckets.blade.php">list_buckets.blade.php</a></td>
   <td align="left">編集画面(データ選択)テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[show.blade.php]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-show.blade.php">show.blade.php</a></td>
   <td align="left">記事詳細画面テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[template.ini]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-template.blade.php">template.blade.php</a></td>
   <td align="left">テンプレート定義ファイル</td>
 </tr>
 </tbody>
