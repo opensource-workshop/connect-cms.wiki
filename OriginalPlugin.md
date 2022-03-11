@@ -30,5 +30,7 @@ Option プラグインで作成する。
   
 --- Migration でDB 定義の生成（オプションプラグイン用）
   
-`> php artisan make:migration create_samples_table --path=database/migrations_option  
-Created Migration: YYYY_MM_DD_HHiiss_create_samples_table`  
+```
+> php artisan make:migration create_samples_table --path=database/migrations_option  
+Created Migration: YYYY_MM_DD_HHiiss_create_samples_table
+```  
