@@ -47,7 +47,7 @@
   <td align="left">記事のバリデータ</td>
 </tr>
 <tr>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E3%81%AE%E7%99%BB%E9%8C%B2%E6%9B%B4%E6%96%B0save">getPostValidator</a></td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/SamplesPlugin.php/#%E8%A8%98%E4%BA%8B%E3%81%AE%E7%99%BB%E9%8C%B2%E6%9B%B4%E6%96%B0save">save</a></td>
   <td align="left">記事の登録・更新</td>
 </tr>
 <tr>
@@ -96,7 +96,6 @@
 </tr>
 </tbody>
 </table>
-
 
 #### 使用クラス定義部分
 ```
