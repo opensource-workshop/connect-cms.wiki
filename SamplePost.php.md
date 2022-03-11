@@ -24,4 +24,5 @@ class SamplePost extends Model
     protected $fillable = ['sample_id', 'title', 'content'];
 }
 ```
-* 
+* UserableNohistory をuse することで、Connect-CMS のテーブルサフィックスが自動で登録されます。
+* $fillable はLaravel の複数代入です。
