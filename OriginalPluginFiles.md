@@ -63,12 +63,12 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[index.blade.php]]</td>
+  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/card-index.blade.php">index.blade.php</a></td>
   <td align="left">カードタイプ・テンプレート</td>
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left">[[template.ini]]</td>
+  <td align="left">[[card-template.ini]]</td>
   <td align="left">テンプレート定義ファイル</td>
 </tr>
 <tr>
