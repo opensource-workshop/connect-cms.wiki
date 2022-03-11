@@ -41,8 +41,8 @@
   * [[Approval]]（承認機能）
 * [[OriginalPlugin]]（オリジナル・プラグイン開発）
   * [[OriginalPluginFiles]]（ファイル一覧）
-    * [[Sample.php]]（プラグイン・バケツ モデル）
-    * [[SamplePost.php]]（記事 モデル）
+    * [[Sample.php]]
+    * [[SamplePost.php]]
 * WYSIWYG
   * [[WYSIWYG]]
     * [[Translate Setup]]
