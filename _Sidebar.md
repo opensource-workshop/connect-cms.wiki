@@ -43,6 +43,8 @@
   * [[OriginalPluginFiles]]（ファイル一覧）
   * [[Sample.php]]
   * [[SamplePost.php]]
+  * [[plugin.ini]]
+  * [[SamplesPlugin.php]]
 * WYSIWYG
   * [[WYSIWYG]]
     * [[Translate Setup]]
