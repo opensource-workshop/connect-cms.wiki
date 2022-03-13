@@ -8,6 +8,12 @@
     * 例）`C:\sites\connect_cms_php_7427`
 * XAMPPはポータブル版を使用します。
 * PHPバージョンは要件にあったものを選択してください。
+* DB作成時、パスワード設定には触れておりませんが、セキュリティ観点からパスワード設定が推奨されます。
+    * DBのパスワード設定時は手順内の.env編集内容にもパスワードの内容を加味してください。
+* gitは事前にインストールしておいてください。 
+    * 「Windows git インストール」等で検索すれば情報を辿れます。
+    * コマンドプロンプトで「git --version」でバージョン確認が出来る状態であればOKです。
+
 
 ### Connect-CMS インストール用ディレクトリ作成
 <pre>
@@ -70,7 +76,7 @@ C:\sites\connect_cms_php_7422\htdocs\.env
 ＜修正内容＞
 DB_DATABASE=connect_cms_php_7427
 DB_USERNAME=root
-DB_PASSWORD=
+DB_PASSWORD=※DB作成時にパスワード設定している場合はそのパスワードをセット
 
 MAIL_DRIVER=smtp
 MAIL_HOST=mail.test.jp
@@ -99,9 +105,14 @@ DocumentRoot "/sites/connect_cms_php_7422/htdocs/public"
 cd C:\sites\connect_cms_php_7427\htdocs
 </pre>
 
+### （コマンドプロンプト作業）composerをダウンロード ※Connect-CMS動作に必要な周辺プログラムをダウンロードする為の管理ソフトウェアを取得
+<pre>
+C:\sites\connect_cms_php_7427\php\php -r "eval('?>'.file_get_contents('https://getcomposer.org/installer'));"
+</pre>
+
 ### （コマンドプロンプト作業）composer installを実行 ※Connect-CMS動作に必要な周辺プログラムのダウンロード
 <pre>
-composer install
+C:\sites\connect_cms_php_7427\php\php composer.phar install
 </pre>
 
 ### （コマンドプロンプト作業）APP KEY生成
@@ -113,6 +124,9 @@ php artisan key:generate
 <pre>
 php artisan migrate:fresh --seed
 </pre>
+
+### XAMPPコントロールパネルからapacheを再起動 ※「Stop」->「Start」でOKです。
+![image](https://user-images.githubusercontent.com/13323806/158019741-6db2dd58-76ef-4a5c-aae7-fbc998bae783.png)
 
 ### （ブラウザ）動作確認
 http://localhost
