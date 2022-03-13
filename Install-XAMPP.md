@@ -13,28 +13,37 @@
 * gitは事前にインストールしておいてください。 
     * 「Windows git インストール」等で検索すれば情報を辿れます。
     * コマンドプロンプトで「git --version」でバージョン確認が出来る状態であればOKです。
+* PHPについて
+    * 本ページの手順では環境変数にPHP設定（いわゆる「PHPのPATHを通す」こと）をしていません。
+    * 他ページの手順と同様「php artisan ～」として実行したい場合、Windowsの環境変数にPHPのPATHを設定してください。
+        * 「windows php パスを通す」等で検索すれば情報を辿れます。
+    * PATHを通した場合、本ページ手順の「 C:\sites\connect_cms_php_7427\php\php ～」等の「php ～」コマンドは「php artisan ～」として読み替えて実行してください。
 
-
-### Connect-CMS インストール用ディレクトリ作成
+### XAMPPインストール用フォルダ作成
 <pre>
-C:\sites\connect_cms_php_7427
+C:\sites
 </pre>
 
 ### 下記からXAMPPポータブル版（欲しいPHPバージョン）をダウンロード
 [https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/](https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/)  
 ※今回は「xampp-portable-windows-x64-7.4.27-2-VC15.zip」
 
-### ダウンロードしたzipファイルを該当フォルダに解凍
+### ダウンロードしたzipファイルを解凍、格納されているxamppフォルダを`C:\sites`配下に配置
+<pre>
+C:\sites\xampp
+</pre>
+
+### 解凍したフォルダ名を変更 ※「xampp」->「connect_cms_php_7427」
 <pre>
 C:\sites\connect_cms_php_7427
 </pre>
 
-### 下記のbatを実行
+### 下記のファイルを実行
 <pre>
-C:\sites\connect_cms_php_7422\setup_xampp.bat
+C:\sites\connect_cms_php_7427\setup_xampp.bat
 </pre>
 
-### コントロールパネルを起動
+### 下記のファイルを実行
 <pre>
 C:\sites\connect_cms_php_7427\xampp-control.exe
 </pre>
@@ -51,9 +60,10 @@ http://localhost/phpmyadmin
 （例）DB名「connect_cms_php_7427」、文字コード「utf8mb4_general_ci」
 ![image](https://user-images.githubusercontent.com/13323806/158019886-342b58eb-4080-419a-b11c-66475e7cb419.png)
 
-### htdocsの中身を全削除
+### htdocsの中にあるファイルとフォルダをすべて削除
 <pre>
-C:\sites\connect_cms_php_7422\htdocs
+C:\sites\connect_cms_php_7427\htdocs
+※「htdocs」フォルダは残します。
 </pre>
 
 ### （コマンドプロンプト作業）コマンドプロンプトを起動
@@ -64,13 +74,13 @@ C:\sites\connect_cms_php_7422\htdocs
 git clone https://github.com/opensource-workshop/connect-cms.git C:\sites\connect_cms_php_7427\htdocs
 </pre>
 
-### .env.sampleを.envにリネームコピーして中身修正
+### ファイル「.env.sample」をコピーして「.env」にファイル名を変更
 <pre>
-C:\sites\connect_cms_php_7422\htdocs\.env.example
+C:\sites\connect_cms_php_7427\htdocs\.env.example
 
 ↓
 
-C:\sites\connect_cms_php_7422\htdocs\.env
+C:\sites\connect_cms_php_7427\htdocs\.env
 </pre>
 <pre>
 ＜修正内容＞
@@ -78,6 +88,8 @@ DB_DATABASE=connect_cms_php_7427
 DB_USERNAME=root
 DB_PASSWORD=※DB作成時にパスワード設定している場合はそのパスワードをセット
 
+※メールサーバがある場合はさらに下記を編集
+※使用しない場合はデフォルトのまま
 MAIL_DRIVER=smtp
 MAIL_HOST=mail.test.jp
 MAIL_PORT=587
@@ -86,21 +98,21 @@ MAIL_PASSWORD=xyz
 MAIL_ENCRYPTION=null
 </pre>
 
-### httpd.confを修正
+### 下記のファイルをテキストエディタ等で編集
 <pre>
 C:\sites\connect_cms_php_7427\apache\conf\httpd.conf
 </pre>
 <pre>
-＜修正内容＞
-DocumentRoot "/sites/connect_cms_php_7422/htdocs"
-<Directory "/sites/connect_cms_php_7422/htdocs">
+＜編集内容＞
+DocumentRoot "/sites/connect_cms_php_7427/htdocs"
+<Directory "/sites/connect_cms_php_7427/htdocs">
 ↓
 
-DocumentRoot "/sites/connect_cms_php_7422/htdocs/public"
-<Directory "/sites/connect_cms_php_7422/htdocs/public">
+DocumentRoot "/sites/connect_cms_php_7427/htdocs/public"
+<Directory "/sites/connect_cms_php_7427/htdocs/public">
 </pre>
 
-### （コマンドプロンプト作業）ルートディレクトリに移動
+### （コマンドプロンプト作業）ルートフォルダに移動
 <pre>
 cd C:\sites\connect_cms_php_7427\htdocs
 </pre>
@@ -117,12 +129,12 @@ C:\sites\connect_cms_php_7427\php\php composer.phar install
 
 ### （コマンドプロンプト作業）APP KEY生成
 <pre>
-php artisan key:generate
+C:\sites\connect_cms_php_7427\php\php artisan key:generate
 </pre>
 
 ### （コマンドプロンプト作業）Connect-CMS用のテーブルと初期レコード生成
 <pre>
-php artisan migrate:fresh --seed
+C:\sites\connect_cms_php_7427\php\php artisan migrate:fresh --seed
 </pre>
 
 ### XAMPPコントロールパネルからapacheを再起動 ※「Stop」->「Start」でOKです。
@@ -142,3 +154,8 @@ https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/De
 ### アップデート
 アップデート方法は以下のページを参考にしてください。  
 [[Update (アップデート)]]
+- PHPについて
+    - 本手順では環境変数にPHP設定（いわゆる「PHPのPATHを通す」こと）をしていません。
+    - この為、他手順の「php artisan ～」等の「php ～」コマンドは「 C:\sites\connect_cms_php_7427\php\php ～」として読み替えて実行する必要があります。
+    - 他手順と同様「php artisan ～」として実行したい場合、Windowsの環境変数にPHPのPATHを設定してください。
+        - 「windows php パスを通す」等で検索すれば情報を辿れます。
