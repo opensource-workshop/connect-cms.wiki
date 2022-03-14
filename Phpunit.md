@@ -30,3 +30,5 @@ composer phpunit -- -v tests\Unit\Migration\MigrationTraitTest.php
 ## 参考リンク
 
 * [1. アサーション — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/assertions.html)
+* [3. コマンドラインのテストランナー — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/textui.html)
+
