@@ -37,4 +37,4 @@ composer phpunit -- -v tests\Unit\Migration\MigrationTraitTest.php
 * [テスト: テストの準備 6.x Laravel](https://readouble.com/laravel/6.x/ja/testing.html)
 * [1. アサーション — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/assertions.html)
 * [3. コマンドラインのテストランナー — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/textui.html)
-
+* [PHP: ReflectionClass - Manual](https://www.php.net/manual/ja/class.reflectionclass.php)
