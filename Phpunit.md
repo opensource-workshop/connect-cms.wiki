@@ -27,6 +27,11 @@ php composer.phar phpunit
 composer phpunit -- -v tests\Unit\Migration\MigrationTraitTest.php
 ```
 
+### テストケースディレクトリ
+
+* [tests/Unit](https://github.com/opensource-workshop/connect-cms/tree/master/tests/Unit) ユニット(Unit)テスト
+* [tests/Feature](https://github.com/opensource-workshop/connect-cms/tree/master/tests/Feature) 機能(Feature)テスト
+
 ## 参考リンク
 
 * [テスト: テストの準備 6.x Laravel](https://readouble.com/laravel/6.x/ja/testing.html)
