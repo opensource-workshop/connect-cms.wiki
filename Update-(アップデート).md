@@ -20,7 +20,7 @@
 ## git pull
 
 ```
-・xamppなどの場合
+・Linux等へのインストール：root権限ある場合
 cd /var/www/html/connect-cms/
 git pull
 
@@ -44,7 +44,7 @@ git pull
 ## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
 
 ```
-・xamppなどの場合
+・Linux等へのインストール：root権限ある場合
 cd /var/www/html/connect-cms/
 php -d allow_url_fopen=1 composer.phar install --no-dev
 
