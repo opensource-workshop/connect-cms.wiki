@@ -20,8 +20,12 @@
 ## git pull
 
 ```
-・Linux等へのインストール：root権限ある場合
+・Linux等へのインストールした場合：root権限ある場合
 cd /var/www/html/connect-cms/
+git pull
+
+・Install-XAMPP（Windows＋XAMPP）の場合
+cd  C:\sites\connect_cms_php_7427\htdocs\ 
 git pull
 
 ・さくらレンタルサーバー（ディレクトリインストール）の場合
@@ -47,6 +51,10 @@ git pull
 ・Linux等へのインストール：root権限ある場合
 cd /var/www/html/connect-cms/
 php -d allow_url_fopen=1 composer.phar install --no-dev
+
+・Install-XAMPP（Windows＋XAMPP）の場合
+cd  C:\sites\connect_cms_php_7427\htdocs\ 
+C:\sites\connect_cms_php_7427\php\php -d allow_url_fopen=1 composer.phar install --no-dev
 
 ・さくらの場合
 cd /home/USERNAME/connect-cms/test01
