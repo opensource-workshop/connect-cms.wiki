@@ -134,7 +134,7 @@ php artisan dusk:fails
 > tests\bin\connect-cms-test.bat
 
 // ※ 初回はこっち
-> tests\bin\connect-cms-test.bat db_clear   
+> tests\bin\connect-cms-test.bat fresh
 ```
 
 ## tips
