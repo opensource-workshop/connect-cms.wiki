@@ -1,7 +1,7 @@
 ## ユーザ管理
 
-* 一旦、 ユーザの任意項目設定画面なし。
-  * 任意項目は、DBに直接設定する形で対応する。
+* 画面作成した。[#717](https://github.com/opensource-workshop/connect-cms/issues/717)
+* 任意項目をDBに直接設定するには、下記例を参考。
 
 ## 例：ユーザ任意項目のDB登録例
 ### users_columns
