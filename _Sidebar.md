@@ -36,7 +36,6 @@
   * [[OpeningCalendar（開館カレンダー）]]
   * [[Template（テンプレート）]]
   * [[Cabinet]]（キャビネット）
-  * [[User]]（ユーザ管理）
   * [[Whatsnew]]（新着）
   * [[Search]]（サイト内検索）
   * [[Approval]]（承認機能）
@@ -94,6 +93,7 @@
   * [[Dusk-Manual]]（マニュアル自動生成）
   * [[Develop-Windows]]（Windows開発環境）
   * [[Phpunit]]（ユニットテスト）
+  * [[users_columns]]（ユーザ任意項目）
 * Migration
   * [[Migration from NC2]]
   * [[CaptureFromNC3]]（NC3画面から）
