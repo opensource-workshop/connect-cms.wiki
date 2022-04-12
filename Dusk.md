@@ -43,7 +43,7 @@ composer install
 ### クロームドライバーをインストール
 
 ```
-php artisan dusk:chrome-driver 98
+php artisan dusk:chrome-driver
 ```
 
 ### .env.dusk.local作成
