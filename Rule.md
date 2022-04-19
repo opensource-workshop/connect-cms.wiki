@@ -4,7 +4,7 @@
 
 * PSR-2を基に下記表のルールを準拠します。<br>
     * 参考：PSR-2 コーディングガイド ([ ja ](http://www.infiniteloop.co.jp/docs/psr/psr-2-coding-style-guide.html)/[ en ](https://www.php-fig.org/psr/psr-2/))<br>
-* [[PHP_CodeSniffer]]ページ記載のコマンドでコーディングルールをチェックできます。
+* [[phpcs]]ページ記載のコマンドでコーディングルールをチェックできます。
 
 ルール | PHP_CodeSniffer設定
 --- | ----
