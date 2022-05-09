@@ -1,1 +1,1 @@
-[公式サイト](https://connect-cms.jp) | [オンラインマニュアル](https://manual.connect-cms.jp/) | [フォーラム](https://connect-cms.jp/forum) | [オンライン勉強会](https://connect-cms.jp/forum/study) | [FAQ](https://connect-cms.jp/faq) | [マーケット](https://market.connect-cms.jp/)
+[公式サイト](https://connect-cms.jp) | [機能一覧・仕様](https://connect-cms.jp/manual/function) | [FAQ](https://connect-cms.jp/faq) | [マニュアル](https://manual.connect-cms.jp/) | [マーケット](https://market.connect-cms.jp/) | [フォーラム](https://connect-cms.jp/forum) | [オンライン勉強会](https://connect-cms.jp/forum/study)
