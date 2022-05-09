@@ -1,3 +1,5 @@
+Sassを使って Bootstrap4 をカスタマイズしたテーマを作成する。
+
 ## 前提
 
 * VSCode
@@ -5,10 +7,10 @@
 
 ## 詳細
 
-4.3.1. ソースをダウンロード<br />
+Bootstrap 4.3.1. ソースをダウンロード<br />
 https://getbootstrap.jp/docs/4.3/getting-started/download/
 
-下記にbootstrapを解凍<br />
+下記にBootstrapを解凍<br />
 C:\projects\connect-cms\htdocs\node_modules\bootstrap
 
 フォルダ作成
@@ -29,6 +31,13 @@ $blue: #555555;
 
 ⇒ 保存するとコンパイルされて、下記にcss保存される。<br />
 C:\projects\connect-cms\htdocs\public\themes\Originals\bt431\themes.css
+
+完成したテーマをConnect-CMSに適用する。<br />
+ブラウザでConnect-CMSのサイトを開いて、(画面上部)管理機能＞管理者メニュー＞サイト管理<br />
+　基本テーマ：bt431<br />
+　「更新」ボタン押下<br />
+
+トップページを開くと、テーマが反映されたサイトが見れます。
 
 ## 参考
 * [VSCodeでSASS・SCSSをコンパイルする方法【初心者向き】](https://miya-system-works.com/blog/detail/vscode-sass-compiler/)
