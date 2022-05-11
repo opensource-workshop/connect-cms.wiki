@@ -58,7 +58,7 @@ Use it: php composer.phar
 </pre>
 ComposerによりConnect-CMS依存ライブラリのインストール
 <pre>
-% php composer.phar install
+% php composer.phar install --no-dev
 Loading composer repositories with package information
 Installing dependencies (including require-dev) from lock file
 Package operations: 86 installs, 0 updates, 0 removals
@@ -101,6 +101,13 @@ Application key [base64:***************************************] set successfull
 <pre>
 % php artisan migrate
 
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
+
 Migration table created successfully.
 Migrating: 2014_10_12_000000_create_users_table
 Migrated:  2014_10_12_000000_create_users_table
@@ -111,6 +118,13 @@ Migrated:  2014_10_12_100000_create_password_resets_table
 データベーステーブルへ初期データ追加
 <pre>
 % php artisan db:seed
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 
 Seeding: DefaultPagesTableSeeder
 Seeding: DefaultUsersTableSeeder
