@@ -110,7 +110,7 @@ Use it: php composer.phar
 </pre>
 #### ComposerによりConnect-CMS依存ライブラリのインストール
 <pre>
-[UserName@ｻｰﾊﾞｰ名 test01]$ php composer.phar install
+[UserName@ｻｰﾊﾞｰ名 test01]$ php composer.phar install --no-dev
 
 （実行結果）
 Installing dependencies from lock file (including require-dev)
@@ -150,7 +150,7 @@ ESC - ノーマルモードへ（キーボードの方向KEYが使用できま�
 (「i」を入力すると、画面左下に「--INSERT--」と表示される）
 
 APP_NAME="Connect-CMS"
-APP_ENV=local
+APP_ENV=production
 APP_KEY=
 APP_DEBUG=false
 APP_URL=https://hoge.cfbx.jp/test01【■変更箇所】
@@ -178,6 +178,13 @@ Application key set successfully.
 <pre>
 [UserName@ｻｰﾊﾞｰ名 test01]$ php artisan migrate
 
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
+
 （実行結果）
 Migration table created successfully.
 Migrating: 2014_10_12_000000_create_users_table
@@ -189,6 +196,13 @@ Migrated:  2014_10_12_100000_create_password_resets_table
 #### データベーステーブルへ初期データ追加
 <pre>
 [UserName@ｻｰﾊﾞｰ名 test01]$ php artisan db:seed
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 
 （実行結果）
 Seeding: DefaultPagesTableSeeder
