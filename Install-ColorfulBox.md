@@ -1,7 +1,7 @@
 ## レンタルサーバColorfulBoxへのインストール方法を説明します。
 ### 目的：「初期無料サブドメイン」にConnect-CMSを、「ディレクトリインストール」する。  
-　　 （初期無料サブドメインのディレクトリ「https://hoge.cfbx.jp/connect-cms/test01/」にConnect-CMSをインストールする。）  
-　　&emsp;&emsp;※初期無料サブドメイン：https://hoge.cfbx.jp（各自のものに読み替えてください）  
+　　 （初期無料サブドメインのディレクトリ「https://hoge.cfbx.jp/connect-cms/test01/ 」にConnect-CMSをインストールする。）  
+　　&emsp;&emsp;※初期無料サブドメイン：https://hoge.cfbx.jp （各自のものに読み替えてください）  
    &emsp;&emsp;&emsp;&thinsp;※ディレクトリ:test01（各自のものに読み替えてください）  
 
 ### 用語の説明（ColorfulBox）  
@@ -9,7 +9,7 @@
 ・ユーザーネームとは、契約後に会社側が決め、FTP通信・cPanelログイン時のユーザーネームとして使います。  
 （ここでの説明では、  
 　　ユーザーネームを「UserName」  
-　　初期無料サブドメインを「https://hoge.cfbx.jp」と表記します。    
+　　初期無料サブドメインを「https://hoge.cfbx.jp 」と表記します。    
 　実行時、各自のものに読み替えてください。）  
 
 
