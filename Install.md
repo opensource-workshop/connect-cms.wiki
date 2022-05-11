@@ -8,10 +8,11 @@ Linux等へのインストール、root権限ある場合
   * [DB/user creation(DB/ユーザ作成)](#dbuser-creationdbユーザ作成)
   * [git clone](#git-clone)
   * [Download the library using composer(composerで利用ライブラリのダウンロード)](#download-the-library-using-composercomposerで利用ライブラリのダウンロード)
-    * [※ 開発ライブラリ（phpunit等）を入れるバージョン](#-開発ライブラリphpunit等を入れるバージョン)
+    * [※1 開発ライブラリ（phpunit等）を入れるバージョン](#1-開発ライブラリphpunit等を入れるバージョン)
   * [apache settings(apache設定)](#apache-settingsapache設定)
   * [Laravel](#laravel)
     * [Create .env file(.envファイル作成)](#create-env-fileenvファイル作成)
+      * [※2 開発環境の .envファイル](#2-開発環境の-envファイル)
     * [Application key initialization(アプリケーションキーの初期化)](#application-key-initializationアプリケーションキーの初期化)
     * [DB migration(DBマイグレーション)](#db-migrationdbマイグレーション)
     * [Initial data import with seeder(seederで初期データインポート)](#initial-data-import-with-seederseederで初期データインポート)
@@ -77,11 +78,11 @@ php -r "if (hash_file('SHA384', 'composer-setup.php') === 'ハッシュ値はcom
 php -d allow_url_fopen=1 composer-setup.php
 php -r "unlink('composer-setup.php');"
 
-// ※
 php -d allow_url_fopen=1 composer.phar install --no-dev
+// （開発ライブラリをダウンロードしたい場合は ※1 参照）
 ```
 
-### ※ 開発ライブラリ（phpunit等）を入れるバージョン
+### ※1 開発ライブラリ（phpunit等）を入れるバージョン
 ```
 ・Linuxの場合
 COMPOSER=composer-dev.json php -d allow_url_fopen=1 composer.phar install
@@ -134,7 +135,7 @@ vi .env
 「#」はコメントとして扱われます。
 
 APP_NAME="Connect-CMS"
-APP_ENV=production
+APP_ENV=production     ← 開発環境は ※2参照
 APP_KEY=               ←Enter an appropriate string(適当な文字列を入力)
 APP_DEBUG=false
 APP_URL=http://localhost    ← http://localhost:8000
@@ -147,6 +148,14 @@ DB_PORT=3306
 DB_DATABASE=homestead     ← Change to created DB, user, password(作成したDB、ユーザ、パスワードに変更)
 DB_USERNAME=homestead     ← Same as above(同上)
 DB_PASSWORD=secret        ← Same as above(同上)
+```
+
+#### ※2 開発環境の .envファイル
+
+下記の該当箇所を修正する。<br />
+他は [Create .env file(.envファイル作成)](#create-env-fileenvファイル作成) と同様です。
+```
+APP_ENV=local
 ```
 
 ### Application key initialization(アプリケーションキーの初期化)
