@@ -134,7 +134,7 @@ vi .env
 「#」はコメントとして扱われます。
 
 APP_NAME="Connect-CMS"
-APP_ENV=local
+APP_ENV=production
 APP_KEY=               ←Enter an appropriate string(適当な文字列を入力)
 APP_DEBUG=false
 APP_URL=http://localhost    ← http://localhost:8000
@@ -159,12 +159,26 @@ DB_PASSWORD=secret        ← Same as above(同上)
 
 ```
 # php artisan migrate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 ```
 
 ### Initial data import with seeder(seederで初期データインポート)
 
 ```
 # php artisan db:seed
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 ```
 
 ### Directory permissions(ディレクトリパーミッション)
