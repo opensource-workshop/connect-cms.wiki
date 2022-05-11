@@ -44,6 +44,7 @@ Composer (version 2.0.14) successfully installed to: /home/users/xx/アカウン
 Use it: php composer.phar
 </pre>
    
+<!--
 ### Composerバージョンダウン(ここでの作業「Composerバージョンダウン」は不要となる　2021/12/17追記）
 <pre>
 $ /usr/local/php/7.3/bin/php composer.phar self-update --1
@@ -52,10 +53,11 @@ Upgrading to version 1.10.22 (1.x channel).
 
 Use composer self-update --rollback to return to version 2.0.14
 </pre>
+-->
    
 ### Composerインストール
 <pre>
-$ /usr/local/php/7.3/bin/php composer.phar install
+$ /usr/local/php/7.3/bin/php composer.phar install --no-dev
 Loading composer repositories with package information
 Installing dependencies (including require-dev) from lock file
 Package operations: 118 installs, 0 updates, 0 removals
@@ -89,6 +91,14 @@ DB_PASSWORD=*********
 データベーステーブルの初期構築  
 <pre>
 $ /usr/local/php/7.3/bin/php artisan migrate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
+
 Migration table created successfully.
 Migrating: 2014_10_12_000000_create_users_table
 Migrated:  2014_10_12_000000_create_users_table (0.01 seconds)
@@ -98,6 +108,14 @@ Migrating: 2014_10_12_100000_create_password_resets_table
 データベーステーブルへ初期データ追加  
 <pre>
 $ /usr/local/php/7.3/bin/php artisan db:seed
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
+
 Seeding: DefaultPagesTableSeeder
 Seeded:  DefaultPagesTableSeeder (0.01 seconds)
 Seeding: DefaultUsersTableSeeder
