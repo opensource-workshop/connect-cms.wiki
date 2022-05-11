@@ -89,12 +89,26 @@ php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
 
 ```
 # php artisan migrate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 ```
 
 ### Data import with seeder(seederでデータインポート)
 
 ```
 # php artisan db:seed
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 ```
 
 ### ※ .env手修正(1度のみ)
