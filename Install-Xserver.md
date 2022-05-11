@@ -67,11 +67,25 @@ Application key [base64:***************************************] set successfull
 データベーステーブルの初期構築
 <pre>
 % php artisan migrate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 ・・・
 </pre>
 データベーステーブルへ初期データ追加
 <pre>
 % php artisan db:seed
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 
 Seeding: DefaultPagesTableSeeder
 Seeding: DefaultUsersTableSeeder
