@@ -85,6 +85,9 @@ php -d allow_url_fopen=1 composer.phar install
 ### ※ 本番運用ならこちら。開発ライブラリ（phpunit等）を入れないバージョン
 ```
 php -d allow_url_fopen=1 composer.phar install --no-dev
+
+他のコマンド例)
+php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
 ```
 
 ## apache settings(apache設定)
