@@ -8,7 +8,7 @@ Linux等へのインストール、root権限ある場合
   * [DB/user creation(DB/ユーザ作成)](#dbuser-creationdbユーザ作成)
   * [git clone](#git-clone)
   * [Download the library using composer(composerで利用ライブラリのダウンロード)](#download-the-library-using-composercomposerで利用ライブラリのダウンロード)
-    * [※ 本番運用ならこちら。開発ライブラリ（phpunit等）を入れないバージョン](#-本番運用ならこちら開発ライブラリphpunit等を入れないバージョン)
+    * [※ 開発ライブラリ（phpunit等）を入れるバージョン](#-開発ライブラリphpunit等を入れるバージョン)
   * [apache settings(apache設定)](#apache-settingsapache設定)
   * [Laravel](#laravel)
     * [Create .env file(.envファイル作成)](#create-env-fileenvファイル作成)
@@ -78,16 +78,24 @@ php -d allow_url_fopen=1 composer-setup.php
 php -r "unlink('composer-setup.php');"
 
 // ※
-php -d allow_url_fopen=1 composer.phar install
-
-```
-
-### ※ 本番運用ならこちら。開発ライブラリ（phpunit等）を入れないバージョン
-```
 php -d allow_url_fopen=1 composer.phar install --no-dev
+```
+
+### ※ 開発ライブラリ（phpunit等）を入れるバージョン
+```
+・Linuxの場合
+COMPOSER=composer-dev.json php -d allow_url_fopen=1 composer.phar install
 
 他のコマンド例)
-php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
+COMPOSER=composer-dev.json php -d allow_url_fopen=1 /usr/bin/composer install
+
+・Windows（コマンドプロンプト）の場合
+set COMPOSER=composer-dev.json
+php -d allow_url_fopen=1 composer.phar install
+
+他のコマンド例)
+set COMPOSER=composer-dev.json
+composer install
 ```
 
 ## apache settings(apache設定)
