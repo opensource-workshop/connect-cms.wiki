@@ -44,8 +44,26 @@ $ pwd
 /home/USERNAME/USERNAME.xsrv.jp/connect-cms
 </pre>
 
-### Composerダウンロード
-### Composerインストール
+#### Composerダウンロード
+<pre>
+$ curl -sS https://getcomposer.org/installer | php
+All settings correct for using Composer
+Downloading...
+
+Composer (version 2.0.8) successfully installed to: /home/USERNAME/connect-cms/test01/composer.phar
+Use it: php composer.phar
+</pre>
+#### ComposerによりConnect-CMS依存ライブラリのインストール
+<pre>
+$ php composer.phar install --no-dev
+Loading composer repositories with package information
+Installing dependencies (including require-dev) from lock file
+Package operations: 86 installs, 0 updates, 0 removals
+  - Installing kylekatarnls/update-helper (1.2.0): Loading from cache
+  - Installing symfony/thanks (v1.2.4): Loading from cache
+  - Installing symfony/polyfill-ctype (v1.13.1): Loading from cache
+・・・
+</pre>
 
 ### Connect-CMS初期設定
 .URL、データベース設定
