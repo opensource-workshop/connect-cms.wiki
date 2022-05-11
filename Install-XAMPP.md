@@ -124,7 +124,7 @@ C:\sites\connect_cms_php_7427\php\php -r "eval('?>'.file_get_contents('https://g
 
 ### （コマンドプロンプト作業）composer installを実行 ※Connect-CMS動作に必要な周辺プログラムのダウンロード
 <pre>
-C:\sites\connect_cms_php_7427\php\php composer.phar install
+C:\sites\connect_cms_php_7427\php\php composer.phar install --no-dev
 </pre>
 
 ### （コマンドプロンプト作業）APP KEY生成
@@ -135,6 +135,13 @@ C:\sites\connect_cms_php_7427\php\php artisan key:generate
 ### （コマンドプロンプト作業）Connect-CMS用のテーブルと初期レコード生成
 <pre>
 C:\sites\connect_cms_php_7427\php\php artisan migrate:fresh --seed
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 </pre>
 
 ### XAMPPコントロールパネルからapacheを再起動 ※「Stop」->「Start」でOKです。
