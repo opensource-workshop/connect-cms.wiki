@@ -1,3 +1,5 @@
+# Manual creation, not browser test
+
 マニュアルの自動生成
   
 .env.dusk.local の追加記述
