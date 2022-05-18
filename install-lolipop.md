@@ -77,6 +77,13 @@ Use the `composer fund` command to find out more!
 <pre>
 $ cp .env.example .env
 $ /usr/local/php/7.3/bin/php artisan key:generate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 </pre>
    
 URL、データベース設定  
