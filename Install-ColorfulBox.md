@@ -171,6 +171,13 @@ DB_PASSWORD=**********【■変更箇所】
 <pre>
 [UserName@ｻｰﾊﾞｰ名 test01]$ php artisan key:generate
 
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
+
 （実行結果）
 Application key set successfully.
 </pre>
