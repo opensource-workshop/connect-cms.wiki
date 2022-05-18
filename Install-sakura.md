@@ -95,6 +95,14 @@ DB_PASSWORD=***********
 APP_KEYの生成
 <pre>
 % php artisan key:generate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
+
 Application key [base64:***************************************] set successfully.
 </pre>
 データベーステーブルの初期構築
