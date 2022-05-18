@@ -162,6 +162,13 @@ APP_ENV=local
 
 ```
 # php artisan key:generate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
 ```
 
 ### DB migration(DBマイグレーション)
