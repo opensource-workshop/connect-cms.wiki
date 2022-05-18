@@ -79,12 +79,20 @@ DB_PASSWORD=***********
 </pre>
 APP_KEYの生成
 <pre>
-% php artisan key:generate
+$ php artisan key:generate
+
+**************************************
+*     Application In Production!     *
+**************************************
+
+ Do you really wish to run this command? (yes/no) [no]:
+ > yes        ← yes を入力
+
 Application key [base64:***************************************] set successfully.
 </pre>
 データベーステーブルの初期構築
 <pre>
-% php artisan migrate
+$ php artisan migrate
 
 **************************************
 *     Application In Production!     *
@@ -96,7 +104,7 @@ Application key [base64:***************************************] set successfull
 </pre>
 データベーステーブルへ初期データ追加
 <pre>
-% php artisan db:seed
+$ php artisan db:seed
 
 **************************************
 *     Application In Production!     *
