@@ -21,9 +21,9 @@ NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\
     
 上記のように、.env に移行元のNC2 情報を設定する。  <br />
 
-MIGRATION_CONFIG のサンプル<br />
+migration config のサンプル<br />
 [/app/Traits/Migration/sample/migration_config/migration_config.sample.ini](https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/Migration/sample/migration_config/migration_config.sample.ini)<br />
-・MIGRATION_CONFIGは、移行コマンド（エクスポート・インポート）の設定ファイルです。<br />
+・migration config は、移行コマンド（エクスポート・インポート）の設定ファイルです。<br />
 ・基本は設定変更しなくても動きます。<br />
 
 ### エクスポート書式  
