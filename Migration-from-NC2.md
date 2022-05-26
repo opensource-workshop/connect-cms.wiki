@@ -79,13 +79,13 @@ $ php artisan command:ImportSite pages {redo}
 migration\@insert 下に追加する。  
 export した際にmigration\import 以下にデータが作成される。  
 追加データもmigration\import 以下と同じ構成でフォルダを作成し、移行データを配置する。  
-サンプルはapp/Traits/Migration/sample の下にあります。  
+サンプルは [app/Traits/Migration/sample](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample) の下にあります。  
   
 ### 変更設定  
 migration\@update 下に追加する。  
 export した際にmigration\import 以下にデータが作成される。  
 変更データもmigration\import 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
-サンプルはapp/Traits/Migration/sample の下にあります。  
+サンプルは [app/Traits/Migration/sample](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample) の下にあります。  
   
 ### 注意点  
   
