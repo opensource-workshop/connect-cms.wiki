@@ -22,9 +22,9 @@ NC2_EXPORT_UPLOADS_PATH=C:\nc2\htdocs\webapp\uploads\
 上記のように、.env に移行元のNC2 情報を設定する。  <br />
 
 migration config のサンプル<br />
-[/app/Traits/Migration/sample/migration_config/migration_config.sample.ini](https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/Migration/sample/migration_config/migration_config.sample.ini)<br />
-・migration config は、移行コマンド（エクスポート・インポート）の設定ファイルです。<br />
-・基本は設定変更しなくても動きます。<br />
+[app/Traits/Migration/sample/migration_config/migration_config.sample.ini](https://github.com/opensource-workshop/connect-cms/blob/master/app/Traits/Migration/sample/migration_config/migration_config.sample.ini)<br />
+migration config は、移行コマンド（エクスポート・インポート）の設定ファイルです。<br />
+基本は設定変更しなくても動きます。<br />
 
 ### エクスポート書式  
 
@@ -45,6 +45,8 @@ $ php -d memory_limit=512M artisan command:ExportNc2 plugins databases {redo}
 $ php -d memory_limit=512M artisan command:ExportNc2 plugins forms {redo}  
 $ php -d memory_limit=512M artisan command:ExportNc2 pages {redo}  
 ```
+
+export した際に `storage\app\migration\import` 以下にデータが作成される。  
 
 ### インポート書式  
   
@@ -76,15 +78,13 @@ $ php artisan command:ImportSite pages {redo}
 ページのインポートには、フレーム、固定記事を含みます。  
   
 ### 追加設定
-migration\@insert 下に追加する。  
-export した際にmigration\import 以下にデータが作成される。  
-追加データもmigration\import 以下と同じ構成でフォルダを作成し、移行データを配置する。  
+`storage\app\migration\@insert` 下に追加する。  
+追加データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、移行データを配置する。  
 サンプルは [app/Traits/Migration/sample](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample) の下にあります。  
   
 ### 変更設定  
-migration\@update 下に追加する。  
-export した際にmigration\import 以下にデータが作成される。  
-変更データもmigration\import 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
+`storage\app\migration\@update` 下に追加する。  
+変更データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
 サンプルは [app/Traits/Migration/sample](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample) の下にあります。  
   
 ### 注意点  
