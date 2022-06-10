@@ -35,15 +35,15 @@ $ php artisan command:ExportNc2 対象 [redo(やり直し)]
 ### NC2 からエクスポートの実行  
 
 ```
-$ php -d memory_limit=512M artisan command:ExportNc2 all {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 uploads {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 categories {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 users {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 plugins all {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 plugins blogs {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 plugins databases {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 plugins forms {redo}  
-$ php -d memory_limit=512M artisan command:ExportNc2 pages {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 all {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 uploads {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 categories {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 users {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 plugins all {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 plugins blogs {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 plugins databases {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 plugins forms {redo}  
+$ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 pages {redo}  
 ```
 
 export した際に `storage\app\migration\import` 以下にデータが作成される。  
