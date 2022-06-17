@@ -43,6 +43,10 @@ git pull
 ・カラフルボックスの場合
 cd /home/UserName/connect-cms/test01
 git pull 
+
+他のコマンド例)
+cd /var/www/html/connect-cms/
+sudo -u apache -- git pull
 ```
 
 ## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
@@ -72,9 +76,9 @@ php -d allow_url_fopen=1 composer.phar install --no-dev
 cd /home/UserName/connect-cms/test01
 php -d allow_url_fopen=1 composer.phar install --no-dev
 
-
 他のコマンド例)
 php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
+sudo -u apache -- php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
 ```
 
 ## Laravel
