@@ -50,7 +50,8 @@ git pull
 
 他のコマンド例)
 cd /var/www/html/connect-cms/
-sudo -u apache -- git pull
+git config --global --add safe.directory /var/www/html/connect-cms/
+git pull
 ```
 
 ## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
