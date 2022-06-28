@@ -30,7 +30,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 [https://fontawesome.com/icons/exclamation-circle?style=solid](https://fontawesome.com/icons/exclamation-circle?style=solid)  
 
 * Add（追加）  
-`<i class="fas fa-plus"></i> <span class="hidden-sm hidden-xs">選択肢追加</span>`  
+`<i class="fas fa-plus"></i> <span class="d-none d-sm-inline">選択肢追加</span>`  
 [https://fontawesome.com/icons/plus?style=solid](https://fontawesome.com/icons/plus?style=solid)  
 
 * List（一覧）  
