@@ -29,7 +29,15 @@ Settings are reflected in the lower hierarchy of this page.
 #### テーマ作成方法
 
 簡単なテーマの作成方法を記載します。<br>
-ここではDefaultAccessibilityを例に説明します。
+ここではDefaultAccessibilityを例に説明します。<br>
+
+---
+
+**※ [Connect-CMS は Bootstrap 4.3.1 ※2022/05/09現在](https://github.com/opensource-workshop/connect-cms/blob/master/public/css/app.css) です。**<br>
+**下記の方法で使っていた外部サービス [Bootstrap.Build](https://bootstrap.build/) は、Bootstrap5にアップデートされたため、使えなくなりました。**<br>
+**代わりに Sass を使ってテーマを作成できますので、[[Sass]]ページを参照してください。**<br>
+
+---
 
 1. PC上にテーマのディレクトリ "DefaultAccessibility" を作る
     1. そこに connect-cms//public/themes/Defaults/Default から下記ファイルをコピーする。
