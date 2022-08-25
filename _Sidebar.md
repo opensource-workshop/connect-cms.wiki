@@ -21,6 +21,7 @@
   * [[File Upload with confirm（確認画面付きファイルアップロード）]]
 * Design
   * [[Theme（テーマ）]]
+    * [[Sass]]
   * [[Font-Icon]]
   * [[Button（ボタン）]]
   * [[Display of input error]]（入力エラーの表示）
@@ -94,7 +95,6 @@
   * [[Develop-Windows]]（Windows開発環境）
   * [[Phpunit]]（ユニットテスト）
   * [[users_columns]]（ユーザ任意項目）
-  * [[Sass]]
 * Migration
   * [[Migration from NC2]]
   * [[CaptureFromNC3]]（NC3画面から）
