@@ -100,9 +100,9 @@ php artisan db:seed --env=dusk.local
 php artisan dusk tests\Browser\Manage\IndexManageTest.php
 ```
 ※ スクリーンショットの保存先<br>
-`tests\Browser\screenshots`
-
-※ duskの場合、`--env=dusk.local` を指定しなくても、`.env.dusk.local` があれば自動的に `.env` にその設定が反映されます。
+`tests\Browser\screenshots`<br />
+<br />
+※ duskの場合、`--env=dusk.local` を指定しなくても、`.env.dusk.local` があれば自動的に `.env` にその設定が反映されます。<br />
 ※ `.env.dusk.local` の local は、`.env` の `APP_ENV=local` の local です。`APP_ENV=production` の場合、 `.env.dusk.production` が自動的に `.env` に設定が反映されます。
 
 #### テストメソッド１つだけ指定してテスト実行
