@@ -150,7 +150,7 @@ https://初期ドメイン.jp/public
 ### ログイン
 初期ID、パスワードは以下の初期データを確認してください。  
 ログイン後はログインID、パスワードを変更してください。  
-https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php
+https://github.com/opensource-workshop/connect-cms/blob/master/database/seeders/DefaultUsersTableSeeder.php
 
 ### インストール完了
 以上で、ロリポップ（ハイスピード・プラン）へのConnect-CMSのインストールは完了です。  
