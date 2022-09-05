@@ -222,7 +222,7 @@ chmod -R u+wr vendor/tecnickcom/tcpdf/fonts
 
 ### Initial login ID(初期ログインID)
 
-https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php
+https://github.com/opensource-workshop/connect-cms/blob/master/database/seeders/DefaultUsersTableSeeder.php
 
 ---
 ## Directory install(ディレクトリにインストールする場合)
