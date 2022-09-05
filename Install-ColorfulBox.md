@@ -238,7 +238,7 @@ https://hoge.cfbx.jp/test01/ （※https://hoge.cfbx.jp➡初期無料サブド�
 ### ログイン
 初期ID、パスワードは以下の初期データを確認してください。  
 ログイン後はログインID、パスワードを変更してください。  
-https://github.com/opensource-workshop/connect-cms/blob/master/database/seeds/DefaultUsersTableSeeder.php
+https://github.com/opensource-workshop/connect-cms/blob/master/database/seeders/DefaultUsersTableSeeder.php
 
 ※ログインIDは「XXXXX」の部分　'userid' => 'XXXXX',   
 ※パスワードは「YYYYY」の部分  'password' => Hash::make('YYYYY'),  
