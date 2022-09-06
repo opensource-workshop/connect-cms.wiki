@@ -106,3 +106,8 @@ Windowsにある.wslconfigを修正します。
 memory=2GB
 swap=0
 ```
+
+## 参考URL
+
+* [WSL のインストール | Microsoft Docs](https://docs.microsoft.com/ja-jp/windows/wsl/install#change-the-default-linux-distribution-installed)
+
