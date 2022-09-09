@@ -116,6 +116,7 @@ swap=0
 
 ``` bash
 # appコンテナからログアウト後
+
 # コンテナ破棄
 docker compose down
 ```
@@ -131,6 +132,8 @@ docker compose down
 #FROM php:7-apache
 FROM php:8.1-apache
 ```
+* Dockerfile の`FROM`で記載する文字は、[Docker Hubのphp公式イメージ](https://hub.docker.com/_/php) 参照
+  * `php:<version>-apache`の場合の有効な`<version>`は、[Tagsページをapacheで絞り込み](https://hub.docker.com/_/php/tags?page=1&name=apache)で確認できます。
 
 ### コンテナ再作成
 
@@ -138,7 +141,20 @@ FROM php:8.1-apache
 docker compose up -d
 ```
 
-これでphpが切り替わります。
+### app コンテナに入ってphpのバージョン確認
+
+``` bash
+docker exec -it app bash
+
+# appコンテナにログイン
+
+# php -v
+PHP 8.1.10 (cli) (built: Sep  1 2022 21:16:25) (NTS)
+Copyright (c) The PHP Group
+Zend Engine v4.1.10, Copyright (c) Zend Technologies
+```
+
+これでphpが切り替わりました。
 
 # DB情報
 
@@ -148,3 +164,4 @@ docker compose up -d
 
 * [WSL のインストール | Microsoft Docs](https://docs.microsoft.com/ja-jp/windows/wsl/install#change-the-default-linux-distribution-installed)
 * [docker compose コマンド| Docker ドキュメント](https://matsuand.github.io/docs.docker.jp.onthefly/engine/reference/commandline/compose/)
+
