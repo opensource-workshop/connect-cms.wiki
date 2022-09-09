@@ -112,19 +112,6 @@ swap=0
 
 ## phpのバージョンを切り替える場合
 
-### コンテナを破棄
-
-``` bash
-# appコンテナからログアウト後
-
-# コンテナ破棄
-docker compose down
-```
-### docker の app イメージ（connect-cms_app）を削除
-
-* Docker-DesktopをPCで起動
-* Images＞connect-cms_app の「・・・（縦３点）」＞remove
-
 ### Connect-CMSのDockerfile修正
 
 [Connect-CMS/docker/app/Dockerfile](https://github.com/opensource-workshop/connect-cms/blob/master/docker/app/Dockerfile)
@@ -138,7 +125,10 @@ FROM php:8.1-apache
 ### コンテナ再作成
 
 ``` bash
-docker compose up -d
+# appコンテナからログアウト後
+
+docker-compose build
+docker-compose up -d
 ```
 
 ### app コンテナに入ってphpのバージョン確認
