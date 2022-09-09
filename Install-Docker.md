@@ -109,11 +109,42 @@ Windowsにある.wslconfigを修正します。
 memory=2GB
 swap=0
 ```
-## DB情報
+
+## phpのバージョンを切り替える場合
+
+### コンテナを破棄
+
+``` bash
+# appコンテナからログアウト後
+# コンテナ破棄
+docker compose down
+```
+### docker の app イメージ（connect-cms_app）を削除
+
+* Docker-DesktopをPCで起動
+* Images＞connect-cms_app の「・・・（縦３点）」＞remove
+
+### Connect-CMSのDockerfile修正
+
+[Connect-CMS/docker/app/Dockerfile](https://github.com/opensource-workshop/connect-cms/blob/master/docker/app/Dockerfile)
+```Dockerfile
+#FROM php:7-apache
+FROM php:8.1-apache
+```
+
+### コンテナ再作成
+
+``` bash
+docker compose up -d
+```
+
+これでphpが切り替わります。
+
+# DB情報
 
 * [docker-compose.yml](https://github.com/opensource-workshop/connect-cms/blob/master/docker-compose.yml) 参照
 
-## 参考URL
+# 参考URL
 
 * [WSL のインストール | Microsoft Docs](https://docs.microsoft.com/ja-jp/windows/wsl/install#change-the-default-linux-distribution-installed)
 * [docker compose コマンド| Docker ドキュメント](https://matsuand.github.io/docs.docker.jp.onthefly/engine/reference/commandline/compose/)
