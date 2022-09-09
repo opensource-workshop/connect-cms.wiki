@@ -109,6 +109,9 @@ Windowsにある.wslconfigを修正します。
 memory=2GB
 swap=0
 ```
+## DB情報
+
+* [docker-compose.yml](https://github.com/opensource-workshop/connect-cms/blob/master/docker-compose.yml) 参照
 
 ## 参考URL
 
