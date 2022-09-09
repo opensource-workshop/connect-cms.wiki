@@ -63,6 +63,9 @@ docker exec -it app bash
 # appコンテナにログイン
 
 bash /var/www/html/connect-cms/docker/app/setup.sh
+
+### ※ 開発環境の場合、下記コマンド実行
+COMPOSER=composer-dev.json composer install
 ```
 
 # 動作確認
