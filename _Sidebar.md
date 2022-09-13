@@ -75,6 +75,7 @@
   * [[Mail]]
   * [[SQL]]
   * [[Pull-Request（Web画面上）]]
+  * [[Pull-requests-check-list]]
   * [[Pull-requests-check-list---Migration]]
   * [[Post]]
   * [[Optimize]]
