@@ -199,17 +199,19 @@ APP_ENV=local
 
 ### Directory permissions(ディレクトリパーミッション)
 
-`storage`ディレクトリと`bootstrap/cache`ディレクトリ、`vendor/tecnickcom/tcpdf/fonts`ディレクトリをWebサーバから書き込み可能にします。
+`storage`ディレクトリと`bootstrap/cache`ディレクトリ、`vendor/tecnickcom/tcpdf/fonts`ディレクトリ、`public/themes/Users`ディレクトリをWebサーバから書き込み可能にします。
 ```
 cd /var/www/html/connect-cms/
 
 chown -R apache:apache storage
 chown -R apache:apache bootstrap/cache
 chown -R apache:apache vendor/tecnickcom/tcpdf/fonts
+chown -R apache:apache public/themes/Users
 
 chmod -R u+wr storage
 chmod -R u+wr bootstrap/cache
 chmod -R u+wr vendor/tecnickcom/tcpdf/fonts
+chmod -R u+wr public/themes/Users
 ```
 
 
