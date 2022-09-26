@@ -96,6 +96,7 @@
   * [[Develop-Windows]]（Windows開発環境）
   * [[Phpunit]]（ユニットテスト）
   * [[users_columns]]（ユーザ任意項目）
+  * [[container-page-beta]]（コンテナ方式（ページ）対応（ベータ版））
 * Migration
   * [[Migration from NC2]]
   * [[CaptureFromNC3]]（NC3画面から）
