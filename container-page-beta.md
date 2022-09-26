@@ -17,14 +17,22 @@
 USE_CONTAINER_BETA=true
 ```
 
-## DB
+## 画面
 
-* ページテーブルに、「ページをコンテナとして使う」フラグを持つ。<br />
-pages.container_flag ⇒ 画面から設定可能
+ページ編集で「ページをコンテナとして使う」をＯＮにする（pages.container_flag）
 
-* バケツの作成時、コンテナページで作成する場合、自動的にバケツにページID（buckets.container_page_id）を持つ。
-  * 既にバケツありなら、DBから直接 `container_page_id` を設定する。
-  * 新規ページ＆新規バケツなら `container_page_id` は自動設定されるため、DB直接変更不要。
+### ページ管理＞ページ登録・編集画面
+![image](https://user-images.githubusercontent.com/2756509/164133406-f3fafe9e-7709-4b7e-b746-3e21c82890f3.png)
+
+### （参考）ページ管理＞ページ一覧画面
+
+![image](https://user-images.githubusercontent.com/2756509/164133537-648f4f8d-eb07-444b-b356-56e87bcd028e.png)
+![image](https://user-images.githubusercontent.com/2756509/164133595-fefc97ba-433a-44ad-a2ce-22f284187e06.png)
+
+## DBを直接編集
+
+* 既にバケツありなら、DBから直接 `buckets.container_page_id` に対象ページIDを設定する。
+* 新規ページ（ページをコンテナとして使う＝ＯＮ）＆新規バケツなら `buckets.container_page_id` は自動設定されるため、DB直接変更不要。
 
 ## 備考
 
