@@ -135,7 +135,7 @@ LOG_CHANNEL=daily
 
 ## Check site display(サイト表示確認)
 
-http://localhost:8000
+http(https)://あなたのサイトURL/  
 
 // If an error occurs, delete all DB tables, and then re-execute "DB migration" and "Data import with seeder"<br>
 // エラーが出る場合、DBテーブルを全削除後、「DBマイグレーション」「seederでデータインポート」を再実行すると動作する
