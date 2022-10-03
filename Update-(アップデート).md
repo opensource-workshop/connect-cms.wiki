@@ -173,7 +173,7 @@ sudo -u apache -- php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
 
 ### メンテナンスモードON
 ```
-# php artisan down --message="サイトメンテナンス中です。しばらくお待ちください。"
+# php artisan down
 ```
 
 ### 解除
@@ -183,6 +183,6 @@ sudo -u apache -- php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
 
 ### 参考URL
 
-* [Laravel 6.x 設定 - メンテナンスモード](https://readouble.com/laravel/6.x/ja/configuration.html#maintenance-mode)
+* [Laravel 8.x 設定 - メンテナンスモード](https://readouble.com/laravel/8.x/ja/configuration.html#maintenance-mode)
 
 
