@@ -21,10 +21,16 @@
 $ cd ~/USERNAME.xsrv.jp
 </pre>
   
-### Connect-CMSコピー
+### Connect-CMS Clone
 <pre>
 $ git clone https://github.com/opensource-workshop/connect-cms.git
 </pre>
+
+### Connect-CMS バージョン指定インストール（最新）
+<pre>
+$ git checkout $(git describe --tags --abbrev=0)
+</pre>
+
 
 ### コマンドラインPHPのバージョン指定
 <pre>
