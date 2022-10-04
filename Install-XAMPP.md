@@ -74,6 +74,11 @@ C:\sites\connect_cms_php_7427\htdocs
 git clone https://github.com/opensource-workshop/connect-cms.git C:\sites\connect_cms_php_7427\htdocs
 </pre>
 
+### （コマンドプロンプト作業）バージョン指定（任意） 
+※「git clone」時点ではConnect-CMSは開発版（最新ソース）になります。  
+※バージョン指定を行う場合は後述ページ「（参考）Update」の「２．アップデートの実行」を参考にコマンドを実行してください。 
+* [（参考）Update](https://github.com/opensource-workshop/connect-cms/wiki/Update-(%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)#%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)
+
 ### ファイル「.env.sample」をコピーして「.env」にファイル名を変更
 <pre>
 C:\sites\connect_cms_php_7427\htdocs\.env.example
