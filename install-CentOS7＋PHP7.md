@@ -142,13 +142,13 @@ apachectl graceful
 
 1. コマンドでコマンドラインのphpバージョンを7に切り替える。<br />
 `source scl_source enable rh-php73`
-1. [インストール作業](https://github.com/opensource-workshop/connect-cms/wiki/Install-%28インストール%29#installationインストール作業) をする
+1. [インストール作業](https://github.com/opensource-workshop/connect-cms/wiki/Install#installation%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E4%BD%9C%E6%A5%AD) をする
 
 ### Connect-CMSアップデート
 
 1. コマンドでコマンドラインのphpバージョンを7に切り替える。<br />
 `source scl_source enable rh-php73`
-1. [アップデート作業](https://github.com/opensource-workshop/connect-cms/wiki/Update-%28アップデート%29) をする
+1. [アップデート作業](https://github.com/opensource-workshop/connect-cms/wiki/Update-%28%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88%29) をする
 
 ## エラー対応
 
