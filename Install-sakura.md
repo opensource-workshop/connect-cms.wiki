@@ -40,6 +40,11 @@ Receiving objects: 100% (21847/21847), 9.70 MiB | 5.94 MiB/s, done.
 Resolving deltas: 100% (16263/16263), done.
 </pre>
   
+### Connect-CMSの安定版（最新のバージョン）に切り替える
+```
+% git checkout $(git describe --tags --abbrev=0)
+```
+
 ### Composerをインストール
 ディレクトリ移動＆確認
 <pre>
