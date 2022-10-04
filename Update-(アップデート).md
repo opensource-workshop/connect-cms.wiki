@@ -1,7 +1,7 @@
 ### 目次
 
 * Update(アップデート)
-  * [git pull](#git-pull)
+  * [アップデート](#アップデート)
   * [Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)](#download-the-latest-library-using-composercomposerで利用ライブラリの最新をダウンロード)
   * Laravel
     * [コンフィグキャッシュのクリア](#コンフィグキャッシュのクリア)
@@ -21,37 +21,58 @@
 
 # Update(アップデート)
 
-## git pull
+## アップデート
 
 ```
+=========================
+１．カレントディレクトリの移動
+=========================
 ・Linux等へのインストールした場合：root権限ある場合
 cd /var/www/html/connect-cms/
-git pull
 
 ・Install-XAMPP（Windows＋XAMPP）の場合
 cd  C:\sites\connect_cms_php_7427\htdocs\ 
-git pull
 
 ・さくらレンタルサーバー（ディレクトリインストール）の場合
 cd /home/USERNAME/connect-cms/test01
-git pull
 
 ・Xserverの場合
 cd /home/USERNAME/USERNAME.xsrv.jp/connect-cms
-git pull
 
 ・ロリポップの場合
 cd /home/users/xx/アカウント/web/connect-cms
-git pull
 
 ・カラフルボックスの場合
 cd /home/UserName/connect-cms/test01
-git pull 
 
 他のコマンド例)
 cd /var/www/html/connect-cms/
 git config --global --add safe.directory /var/www/html/connect-cms/
+
+=========================
+２．アップデートの実行 ※アップデート方針に応じてコマンドが３パターンあります。
+=========================
+・（パターン１）安定版（最新のバージョン）をインストールする
+git fetch && git checkout $(git describe --tags --abbrev=0)
+
+・（パターン２）安定版（バージョンを指定して）をインストールする
+git fetch && git checkout v{version}
+例）指定するバージョンが1.0.0の場合
+git fetch && git checkout v1.0.0
+
+・（パターン３）開発版をインストールする
 git pull
+
+=========================
+補足
+=========================
+・安定版
+バージョンを定めて公開する、安定してご利用いただけるものが安定版です。
+基本的にはこちらをご利用ください。
+
+・開発版
+リリース前の機能を試したい場合は開発版をご利用ください。
+従来のインストール / アップデート方法（git pull）では、こちらが適用されます。
 ```
 
 ## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
