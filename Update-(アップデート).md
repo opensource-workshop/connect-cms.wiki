@@ -53,12 +53,12 @@ git config --global --add safe.directory /var/www/html/connect-cms/
 ２．アップデートの実行 ※アップデート方針に応じてコマンドが３パターンあります。
 =========================
 ・（パターン１）安定版（最新のバージョン）をインストールする
-git fetch && git checkout $(git describe --tags --abbrev=0)
+git pull && git checkout $(git describe --tags --abbrev=0)
 
 ・（パターン２）安定版（バージョンを指定して）をインストールする
-git fetch && git checkout v{version}
+git pull && git checkout v{version}
 例）指定するバージョンが1.0.0の場合
-git fetch && git checkout v1.0.0
+git pull && git checkout v1.0.0
 
 ・（パターン３）開発版をインストールする
 git pull
