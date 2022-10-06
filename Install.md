@@ -64,11 +64,13 @@ cd /var/www/html
 # GitHubからプログラムをダウンロード
 git clone https://github.com/opensource-workshop/connect-cms.git
 
+# 安定版（最新のバージョン）をインストールする
+git checkout $(git describe --tags --abbrev=0)
+
 # プログラム群がダウンロードされていることを確認
 ls /var/www/html
 
 # バージョン指定
-※「git clone」時点ではConnect-CMSは開発版（最新ソース）になります。
 ※バージョン指定を行う場合は後述ページ「（参考）Update」の「２．アップデートの実行」を参考にコマンドを実行してください。
 ```
 * [（参考）Update](https://github.com/opensource-workshop/connect-cms/wiki/Update-(%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)#%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)
