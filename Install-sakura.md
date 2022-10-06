@@ -45,6 +45,10 @@ Resolving deltas: 100% (16263/16263), done.
 % git checkout $(git describe --tags --abbrev=0)
 ```
 
+#### ※バージョン指定
+
+他のバージョン指定を行う場合は後述ページ「[（参考）Update](https://github.com/opensource-workshop/connect-cms/wiki/Update-(%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)#%E3%82%A2%E3%83%83%E3%83%97%E3%83%87%E3%83%BC%E3%83%88)」の「２．アップデートの実行」を参考にコマンドを実行してください。
+
 ### Composerをインストール
 ディレクトリ移動＆確認
 <pre>
