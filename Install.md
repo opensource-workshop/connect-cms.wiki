@@ -144,7 +144,7 @@ vi .env
 
 APP_NAME="Connect-CMS"
 APP_ENV=production     ← 開発環境は ※2参照
-APP_KEY=               ←Enter an appropriate string(適当な文字列を入力)
+APP_KEY=               ←Enter an appropriate string(適当な文字列を入力、※ダブルクオートで囲まない)
 APP_DEBUG=false
 APP_URL=http://localhost    ← http://localhost:8000
 
