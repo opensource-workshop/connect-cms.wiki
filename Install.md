@@ -1,6 +1,6 @@
 Linux等へのインストール、root権限ある場合
 
-### 目次
+# 目次
 
 * [Requirements(必要なツール等)](#requirements必要なツール等)
   * [Option](#option)
@@ -21,6 +21,8 @@ Linux等へのインストール、root権限ある場合
     * [Initial login ID(初期ログインID)](#initial-login-id初期ログインID)
   * [Directory install(ディレクトリにインストールする場合)](#directory-installディレクトリにインストールする場合)
   * [関連ページ](#関連ページ)
+* [日本語ファイルの日本語が消える/文字化けした場合](#日本語ファイルの日本語が消える文字化けした場合)
+  * [参考URL](#参考url)
 
 # Requirements(必要なツール等)
 
@@ -267,3 +269,24 @@ APP_NAME="Connect-CMS"
 ## 関連ページ
 
 [[Composer]]
+
+# 日本語ファイルの日本語が消える/文字化けした場合
+
+キャビネットでzipをアップロード＆解凍した時に、日本語フォルダ・ファイルが含まれた場合、日本語ファイルやフォルダの日本語が消えたり文字化けする場合があります。<br />
+サーバ環境の設定によって引き起こされるため、以下参考設定を記載します。<br />
+
+```
+### ApacheをRHEL/CentOSのパッケージで導入した場合
+vi /etc/sysconfig/httpd 
+
+# 末尾に追記
+HTTPD_LANG=ja_JP.utf8
+
+# apache再起動
+systemctl restart httpd
+```
+
+## 参考URL
+
+* [CentOSでApacheを日本語ロケール(ja_JP.utf8)で起動する](http://maeda.farend.ne.jp/blog/2010/01/05/apache-httpd-lang/)
+
