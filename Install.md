@@ -148,7 +148,7 @@ APP_NAME="Connect-CMS"
 APP_ENV=production     ← 開発環境は ※2参照
 APP_KEY=               ←Enter an appropriate string(適当な文字列を入力、※ダブルクオートで囲まない)
 APP_DEBUG=false
-APP_URL=http://localhost    ← http://localhost:8000
+APP_URL=http://localhost    ← （例：DNS設定済みの場合）http://xxx.com/（例：ローカル端末の場合）そのまま
 
 LOG_CHANNEL=daily
 
@@ -230,7 +230,7 @@ chmod -R u+wr public/themes/Users
 
 （例：DNS設定済みの場合）http://xxx.com 
 
-（例：ローカル端末の場合）http://localhost:8000
+（例：ローカル端末の場合）http://localhost
 
 ### Initial login ID(初期ログインID)
 
