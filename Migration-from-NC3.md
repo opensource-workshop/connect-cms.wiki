@@ -49,4 +49,4 @@ export した際に `storage\app\migration\import` 以下にデータが作成�
 
 ### インポート書式等
 
-エクスポート以外はNC2移行と同様です。 [[Migration-from-NC2]] ページを参照してください。
+エクスポート以外はNC2移行と同様です。 [[Migration from NC2]] ページを参照してください。
