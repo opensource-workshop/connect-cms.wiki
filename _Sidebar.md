@@ -99,6 +99,7 @@
   * [[container-page-beta]]（コンテナ方式（ページ）対応（ベータ版））
 * Migration
   * [[Migration from NC2]]
+  * [[Migration from NC3]]
   * [[CaptureFromNC3]]（NC3画面から）
   * [[Import HTML Page]]
   * [[Migration from other systems]]（ワンクリック移行）
