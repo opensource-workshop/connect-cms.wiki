@@ -9,10 +9,9 @@
     * [Data import with seeder(seederでデータインポート)](#data-import-with-seederseederでデータインポート)
     * [※ .env手修正(1度のみ)](#env手修正1度のみ)
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
-  * [アップデート注意点（履歴）](#アップデート注意点履歴)
-  * [エラー対応](#エラー対応)
-    * [git pull, composer install時のエラー](#git-pull-composer-install時のエラー)
-    * [git pull, composer install時のエラー対応](#git-pull-composer-install時のエラー対応)
+* [エラー対応](#エラー対応)
+  * [git pull, composer install時のエラー](#git-pull-composer-install時のエラー)
+  * [対応](#対応)
 * メンテナンスモード
   * [メンテナンスモードON](#メンテナンスモードon)
   * [解除](#解除)
@@ -170,15 +169,8 @@ http(https)://あなたのサイトURL/
 // If an error occurs, delete all DB tables, and then re-execute "DB migration" and "Data import with seeder"<br>
 // エラーが出る場合、DBテーブルを全削除後、「DBマイグレーション」「seederでデータインポート」を再実行すると動作する
 
-## アップデート注意点（履歴）
-  
-* 2021-11-19 以降のアップデートの際は、composer install も実行してください。
-* 2021-03-30 以降のアップデートの際は、composer install も実行してください。
-* 2021-02-18 以降のアップデートの際は、.env手修正 を１度実行してください。
-* 2020-11-06 以降のアップデートの際は、composer install も実行してください。
-
-## エラー対応
-### git pull, composer install時のエラー
+# エラー対応
+## git pull, composer install時のエラー
 
 ```
 $ git pull
@@ -188,14 +180,10 @@ To add an exception for this directory, call:
         git config --global --add safe.directory /var/www/html/connect-cms
 ```
 
-### git pull, composer install時のエラー対応
+## 対応
 
 ```
-（git pullの場合）
-sudo -u apache -- git pull
-
-（composer installの場合）
-sudo -u apache -- php -d allow_url_fopen=1 /usr/bin/composer install --no-dev
+git config --global --add safe.directory /var/www/html/connect-cms
 ```
 
 
