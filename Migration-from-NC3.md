@@ -30,7 +30,7 @@ migration config は、移行コマンド（エクスポート・インポート
 ### エクスポート書式  
 
 ```
-$ php artisan command:ExportNc2 対象 [redo(やり直し)]  
+$ php artisan command:ExportNc3 対象 [redo(やり直し)]  
 ```
   
 ### NC2 からエクスポートの実行  
