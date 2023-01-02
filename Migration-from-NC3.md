@@ -6,7 +6,7 @@ NetCommons3 からの移行について
 # migration option (Common)  
 MIGRATION_JOB_MONITOR=true  
 MIGRATION_JOB_LOG=true  
-MIGRATION_CONFIG_PATH=C:\connect-cms\_migration_config\migration_config.ini  
+MIGRATION_CONFIG_PATH=C:\connect-cms\_migration_config\migration_config_nc3.ini  
   
 # migration option (NetCommons3)
 NC3_DB_CONNECTION=mysql
