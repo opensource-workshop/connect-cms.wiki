@@ -183,6 +183,7 @@ To add an exception for this directory, call:
 ## 対応
 
 ```
+// 例）Connectのインストールディレクトリが/var/www/html/connect-cmsの場合
 git config --global --add safe.directory /var/www/html/connect-cms
 ```
 
