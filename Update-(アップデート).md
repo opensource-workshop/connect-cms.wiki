@@ -50,13 +50,19 @@ cd /var/www/html/connect-cms/
 git config --global --add safe.directory /var/www/html/connect-cms/
 
 =========================
-２．アップデートの実行 ※アップデート方針に応じてコマンドが３パターンあります。
+２．アップデートの実行 ※アップデート方針に応じて対応したコマンドがあります。
 =========================
 # masterブランチに切替からgit pullする
 git checkout master
 
 ・（パターン１）安定版（最新のバージョン）をインストールする
 git pull && git checkout $(git describe --tags --abbrev=0)
+
+・さくらレンタルサーバーの場合、最新バージョンを指定してインストールする
+git pull
+git describe --tags --abbrev=0
+　v1.0.0　　　　　　　　←最新バージョンが表示される。
+git checkout v1.0.0　　←最新バージョンを指定
 
 ・（パターン２）安定版（バージョンを指定して）をインストールする
 git pull && git checkout v{version}
