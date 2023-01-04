@@ -42,7 +42,10 @@ Resolving deltas: 100% (16263/16263), done.
   
 ### Connect-CMSの安定版（最新のバージョン）に切り替える
 ```
-% git checkout $(git describe --tags --abbrev=0)
+% git pull
+% git describe --tags --abbrev=0
+　  v1.0.0　　　　　　　　←最新バージョンが表示される。
+% git checkout v1.0.0　　←最新バージョンを指定
 ```
 
 #### ※バージョン指定
