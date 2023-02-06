@@ -70,7 +70,7 @@ COMPOSER=composer-dev.json composer install
 
 # 動作確認
 
-ブラウザからlocalhostを確認してください。
+ブラウザから[localhost](http://localhost/)を確認してください。
 Connect-CMSの画面が確認出来れば完了です。
 
 ソースコードを修正したい場合は、このままVSCのリモートウィンドウで進めると便利です。  
@@ -154,4 +154,5 @@ Zend Engine v4.1.10, Copyright (c) Zend Technologies
 
 * [WSL のインストール | Microsoft Docs](https://docs.microsoft.com/ja-jp/windows/wsl/install#change-the-default-linux-distribution-installed)
 * [docker compose コマンド| Docker ドキュメント](https://matsuand.github.io/docs.docker.jp.onthefly/engine/reference/commandline/compose/)
+* [Docker入門（第六回）〜Docker Compose〜 | さくらのナレッジ](https://knowledge.sakura.ad.jp/16862/)
 
