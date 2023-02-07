@@ -159,3 +159,21 @@ Zend Engine v4.1.10, Copyright (c) Zend Technologies
 * [docker compose コマンド| Docker ドキュメント](https://matsuand.github.io/docs.docker.jp.onthefly/engine/reference/commandline/compose/)
 * [Docker入門（第六回）〜Docker Compose〜 | さくらのナレッジ](https://knowledge.sakura.ad.jp/16862/)
 
+# 参考：docker-composeコマンド
+
+```
+// 起動
+docker-compose up -d
+
+// 起動状態 確認
+docker-compose ps
+
+// 停止
+docker-compose stop
+
+// コンテナ削除
+docker-compose rm
+
+// イメージも合わせて削除
+docker-compose down --rmi all
+```
