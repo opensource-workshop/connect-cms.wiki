@@ -53,6 +53,8 @@ Docker Composeを利用して、WEB、DB、メールサーバーを立ち上げ�
 docker-compose up -d
 ```
 
+※ docker-composeが無い場合、Docker Desktopを起動すれば使えるようになる。
+
 # Connect-CMSをセットアップする
 
 セットアップのシェルを用意しています。コンテナに入り、シェルを実行します。
@@ -63,6 +65,7 @@ docker exec -it app bash
 # appコンテナにログイン
 
 bash /var/www/html/connect-cms/docker/app/setup.sh
+cd /var/www/html/connect-cms/
 
 ### ※ 開発環境の場合、下記コマンドも追加実行
 COMPOSER=composer-dev.json composer install
