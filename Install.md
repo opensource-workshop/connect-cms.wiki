@@ -207,6 +207,20 @@ APP_ENV=local
  > yes        ← yes を入力
 ```
 
+#### seederで"class not found"エラーが出た場合
+
+`composer dump-autoload`を実行後、seederを再実行します。
+
+```
+（Linuxの場合）
+# php composer.phar dump-autoload
+（他のコマンド例)
+# php /usr/bin/composer dump-autoload
+# composer dump-autoload
+
+# php artisan db:seed
+```
+
 ### Directory permissions(ディレクトリパーミッション)
 
 `storage`ディレクトリと`bootstrap/cache`ディレクトリ、`vendor/tecnickcom/tcpdf/fonts`ディレクトリ、`public/themes/Users`ディレクトリをWebサーバから書き込み可能にします。
