@@ -151,6 +151,11 @@ constraint | composer | npm | same
 
 https://github.com/composer/semver/issues/14 より引用
 
+## 参考：バージョン指定してライブラリ追加
+```
+composer require phpoffice/phpspreadsheet:"~1.25.2"
+```
+
 ## 参考URL
 
 * https://getcomposer.org/doc/03-cli.md#install-i
