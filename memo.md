@@ -1,6 +1,6 @@
 永原のメモ。  
   
-  
+Windowsでcomposer requre aws/aws-sdk-php でメモリオーバーが解消しないので、以下で対応  
 php -d memory_limit=-1 composer.phar require aws/aws-sdk-php  
 
 ### middleware から controller へ値を渡す。
