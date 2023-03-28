@@ -94,17 +94,17 @@ php -d allow_url_fopen=1 composer.phar install --no-dev
 
 ### ※1 開発ライブラリ（phpunit等）を入れるバージョン
 ```
-・Linuxの場合
+（Linuxの場合）
 COMPOSER=composer-dev.json php -d allow_url_fopen=1 composer.phar install
 
-他のコマンド例)
+（他のコマンド例1)
 COMPOSER=composer-dev.json php -d allow_url_fopen=1 /usr/bin/composer install
 
-・Windows（コマンドプロンプト）の場合
+（Windows（コマンドプロンプト）の場合）
 set COMPOSER=composer-dev.json
 php -d allow_url_fopen=1 composer.phar install
 
-他のコマンド例)
+（他のコマンド例2)
 set COMPOSER=composer-dev.json
 composer install
 ```
