@@ -190,3 +190,11 @@ docker-compose down --rmi all
     1. コンテナに入る
         * `docker exec -it app bash`
 1. [localhost](http://localhost/)でConnect-CMSが見れる
+
+# 参考：WSLでファイル修正したらpermission denied
+
+git pull等でファイルの書きこみpermission が無くなった場合、書きこみができずにエラーになります。<br />
+その場合はコンテナ内で下記コマンド例を参考に、パーミッション変更やファイルオーナーを修正するとエラーが解消します。<br />
+```
+chmod o+w -R /var/www/html/connect-cms/
+```
