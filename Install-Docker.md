@@ -198,3 +198,5 @@ git pull等でファイルの書きこみpermission が無くなった場合、�
 ```
 chmod o+w -R /var/www/html/connect-cms/
 ```
+## permission deniedエラー
+![permission denied](https://github.com/opensource-workshop/connect-cms/wiki/images/docker/wsl/error/permission-denied.jpg)
