@@ -178,3 +178,13 @@ docker-compose rm
 // イメージも合わせて削除
 docker-compose down --rmi all
 ```
+
+# 参考：１度作った環境で開発を再開する
+
+1. Docker Desktopを起動
+1. [VS CodeでWSLのターミナルを開く](#vs-codeでwslのターミナルを開く)
+    1. `cd connect-cms`
+    1. [DockerでConnect-CMSを立ち上げる](#dockerでconnect-cmsを立ち上げる)
+    1. コンテナに入る
+        * `docker exec -it app bash`
+1. [動作確認](#動作確認)
