@@ -183,10 +183,10 @@ docker-compose down --rmi all
 
 1. Docker Desktopを起動
 1. [VS CodeでWSLのターミナルを開く](#vs-codeでwslのターミナルを開く)
+1. WSLのターミナルで操作
     1. `cd connect-cms`
     1. DockerでConnect-CMSを立ち上げる
         * `docker-compose up -d`
     1. コンテナに入る
         * `docker exec -it app bash`
-1. 動作確認
-    * [localhost](http://localhost/)を開いて確認
+1. [localhost](http://localhost/)でConnect-CMSが見れる
