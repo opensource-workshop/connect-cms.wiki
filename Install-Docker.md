@@ -43,6 +43,7 @@ Connec-CMSのソースコードをダウンロードします。
 mkdir src # お好きなディレクトリにgit clone してください。
 cd src
 git clone https://github.com/opensource-workshop/connect-cms.git
+cd connect-cms
 ```
 
 # DockerでConnect-CMSを立ち上げる
