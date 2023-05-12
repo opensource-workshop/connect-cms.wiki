@@ -11,7 +11,9 @@
   * [Check site display(サイト表示確認)](#check-site-displayサイト表示確認)
 * [エラー対応](#エラー対応)
   * [git pull, composer install時のエラー](#git-pull-composer-install時のエラー)
-  * [対応](#対応)
+    * [対応](#対応)
+  * [masterブランチでgit pull時にAborting](#masterブランチでgit-pull時にaborting)
+    * [対応](#対応-1)
 * メンテナンスモード
   * [メンテナンスモードON](#メンテナンスモードon)
   * [解除](#解除)
@@ -179,13 +181,35 @@ To add an exception for this directory, call:
         git config --global --add safe.directory /var/www/html/connect-cms
 ```
 
-## 対応
+### 対応
 
 ```
 // 例）Connectのインストールディレクトリが/var/www/html/connect-cmsの場合
 git config --global --add safe.directory /var/www/html/connect-cms
 ```
 
+## masterブランチでgit pull時にAborting
+
+```
+$ git checkout master
+$ git pull
+Updating 3897a58b..9abdff20
+error: Your local changes to the following files would be overwritten by merge:
+        app/Http/Controllers/Auth/LoginController.php
+        app/Traits/Migration/MigrationNc3ExportTrait.php
+Please commit your changes or stash them before you merge.
+Aborting
+```
+
+### 対応
+
+```
+// 修正ファイルをstashで一時退避してからgit pull。その後stash popで元に戻す
+git stash
+git pull
+
+git stash pop
+```
 
 # メンテナンスモード
 
