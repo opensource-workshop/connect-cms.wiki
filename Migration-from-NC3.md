@@ -38,7 +38,7 @@ migration config は、移行コマンド（エクスポート・インポート
 $ php artisan command:ExportNc3 対象 [redo(やり直し)]  
 ```
   
-## NC2 からエクスポートの実行  
+## NC3 からエクスポートの実行  
 
 ```
 $ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc3 all {redo}  
