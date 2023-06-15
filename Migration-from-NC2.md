@@ -87,7 +87,7 @@ $ php artisan command:ImportSite pages {redo}
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
 
 ## 追加インポート設定
-インポート時に追加登録できます。全プラグイン対応。  
+インポート時に追加登録できます。インポートできる全プラグイン対応。  
 `storage\app\migration\@insert` 下に追加する。  
 追加データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、移行データを配置する。  
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
