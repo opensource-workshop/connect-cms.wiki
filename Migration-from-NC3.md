@@ -31,13 +31,14 @@ migration config のサンプル<br />
 migration config は、移行コマンド（エクスポート・インポート）の設定ファイルです。<br />
 基本は設定変更しなくても動きます。<br />
 
-# エクスポート書式  
+# エクスポート
+## エクスポート書式  
 
 ```
 $ php artisan command:ExportNc3 対象 [redo(やり直し)]  
 ```
   
-# NC2 からエクスポートの実行  
+## NC2 からエクスポートの実行  
 
 ```
 $ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc3 all {redo}  
@@ -55,7 +56,7 @@ export した際に `storage\app\migration\import` 以下にデータが作成�
 
 エクスポート以外はNC2移行と同様です。 [[Migration from NC2]] ページを参照してください。
 
-## 参考情報
+# 参考情報
 
 <details>
 <summary>前提のNetCommons3.2.0以上の補足情報</summary>
@@ -64,7 +65,7 @@ export した際に `storage\app\migration\import` 以下にデータが作成�
 NetCommons3.2.0で追加されたDB項目「rooms.sort_key」「pages.sort_key」がないと、Connectの移行コマンド command:ExportNc3 でエラー(※)が出ます。<br />
 NetCommons3.2.0以上にアップデートしてください。
 
-### (※) command:ExportNc3 のエラー内容
+## (※) command:ExportNc3 のエラー内容
 ```php
 C:\projects\connect-cms\htdocs\connect-cms>php -d memory_limit=512M artisan command:ExportNc3 all redo
 frame_id,,category,message
@@ -144,7 +145,7 @@ clause'")
       Doctrine\DBAL\Driver\PDO\Exception::new(Object(PDOException))
 ```
 
-### 参考URL
+## 参考URL
 
 * https://github.com/NetCommons3/Pages/commit/77840e492352a21f7300ab1fa877f47f94f0bd1c
     * Pages 3.2.0で sort_key 追加
