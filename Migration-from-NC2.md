@@ -85,10 +85,11 @@ $ php artisan command:ImportSite pages {redo}
 追加データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、移行データを配置する。  
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
   
-## 変更設定  
+## インポートファイルの変更設定  
 `storage\app\migration\@update` 下に追加する。  
 変更データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
+変更設定は`frame_9999.ini`形式のみ対応  
 
 ## エクスポートファイルの上書き設定  
 `storage\app\migration\@nc2_override` 下に追加する。  
