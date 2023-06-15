@@ -1,6 +1,6 @@
 NetCommons2 からの移行について  
   
-### .env
+# .env
 
 ```.env
 # migration option (Common)  
@@ -26,13 +26,14 @@ migration config のサンプル<br />
 migration config は、移行コマンド（エクスポート・インポート）の設定ファイルです。<br />
 基本は設定変更しなくても動きます。<br />
 
-### エクスポート書式  
+# エクスポート
+## エクスポート書式  
 
 ```
 $ php artisan command:ExportNc2 対象 [redo(やり直し)]  
 ```
   
-### NC2 からエクスポートの実行  
+## NC2 からエクスポートの実行  
 
 ```
 $ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 all {redo}  
@@ -48,13 +49,14 @@ $ php -d memory_limit=512M -d allow_url_fopen=1 artisan command:ExportNc2 pages 
 
 export した際に `storage\app\migration\import` 以下にデータが作成される。  
 
-### インポート書式  
+# インポート
+## インポート書式  
   
 ```
 $ php artisan command:ImportSite 対象 [redo(やり直し)]  
 ```
   
-### インポートの実行  
+## インポートの実行  
 
 ```
 $ php artisan command:ImportSite all {redo}  
@@ -68,7 +70,7 @@ $ php artisan command:ImportSite plugins forms {redo}
 $ php artisan command:ImportSite pages {redo}  
 ```
   
-### 説明
+# 説明
 エクスポートは ExportNc2 all が基本。NC2 をエクスポートします。  
 細かな指定は、デバッグ用です。  
 
@@ -77,25 +79,26 @@ $ php artisan command:ImportSite pages {redo}
 ページだけやり直したい。という場合は、ImportSite pages redo です。  
 ページのインポートには、フレーム、固定記事を含みます。  
   
-### 追加設定
+# オプション
+## 追加設定
 `storage\app\migration\@insert` 下に追加する。  
 追加データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、移行データを配置する。  
 サンプルは [app/Traits/Migration/sample](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample) の下にあります。  
   
-### 変更設定  
+## 変更設定  
 `storage\app\migration\@update` 下に追加する。  
 変更データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
 サンプルは [app/Traits/Migration/sample](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample) の下にあります。  
   
-### 注意点  
+# 注意点  
   
-#### アップロードファイル  
+## アップロードファイル  
 Connect-CMS では、ファイルはページに紐づきます。  
 NC2 のグループルームに紐づいていたファイルは、グループルームの最初のページに紐づけられるように移行します。  
 NC2 の標準の公開エリアに紐づいていたものは、Connect-CMS では、紐づきページなし＝公開ファイルとして移行されます。  
 
-### エラー対応
-#### インポート時のエラー
+# エラー対応
+## インポート時のエラー
 
 ```
    ErrorException  : parse_ini_file(C:\projects\connect-cms\htdocs\connect-cms\storage/app/migration/@insert/pages/0001/page.ini): failed to open stream: No such file or directory
@@ -122,7 +125,7 @@ NC2 の標準の公開エリアに紐づいていたものは、Connect-CMS で�
   Please use the argument -v to see more details.
 ```
 
-#### インポート時のエラー対応
+## インポート時のエラー対応
 
 ```
 （Linuxの場合）
@@ -132,7 +135,7 @@ cp storage/app/migration/import/pages/0001/page.ini storage/app/migration/@inser
 copy storage\app\migration\import\pages\0001\page.ini storage\app\migration\@insert\pages\0001\page.ini
 ```
 
-### 参考
+# 参考
 
 * NC2移行プログラム参考
   * [NC2キャビネット移行プログラム対応](https://github.com/opensource-workshop/connect-cms/pull/929/files)
