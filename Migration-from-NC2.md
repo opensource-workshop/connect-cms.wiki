@@ -81,7 +81,7 @@ $ php artisan command:ImportSite pages {redo}
   
 # オプション
 ## エクスポートファイルの上書き設定
-エクスポート時に出力した移行ファイルを上書きします。`blocks`のみ対応。  
+エクスポート時に出力した移行ファイルを部分的に上書きします。`blocks`のみ対応。  
 `storage\app\migration\@nc2_override` 下に追加する。  
 上書き設定も export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
@@ -93,7 +93,7 @@ $ php artisan command:ImportSite pages {redo}
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
   
 ## インポートファイルの上書き設定
-インポート時に移行ファイルを上書きします。`frame`のみ対応。  
+インポート時に移行ファイルを部分的に上書きします。`frame`のみ対応。  
 `storage\app\migration\@update` 下に追加する。  
 上書き設定も export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
