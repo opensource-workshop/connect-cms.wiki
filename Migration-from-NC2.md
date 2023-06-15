@@ -80,10 +80,11 @@ $ php artisan command:ImportSite pages {redo}
 ページのインポートには、フレーム、固定記事を含みます。  
   
 # オプション
-## 追加設定
+## 追加インポート設定
 `storage\app\migration\@insert` 下に追加する。  
 追加データも export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、移行データを配置する。  
 サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
+追加できるインポート設定は、全プラグインに対応  
   
 ## インポートファイルの変更設定  
 `storage\app\migration\@update` 下に追加する。  
