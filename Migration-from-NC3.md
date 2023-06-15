@@ -69,7 +69,7 @@ NC2移行と同様です。 [[Migration from NC2#変更設定]] を参照して�
 ## エクスポートファイルの上書き設定  
 `storage\app\migration\@nc3_override` 下に追加する。  
 上書き設定も export した際に作成される `storage\app\migration\import` 以下と同じ構成でフォルダを作成し、変更内容を配置する。  
-サンプルは [app/Traits/Migration/sample](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample) の下にあります。  
+サンプルは [app/Traits/Migration/sample/migration](https://github.com/opensource-workshop/connect-cms/tree/master/app/Traits/Migration/sample/migration) の下にあります。  
 上書き設定は`frames`のみ対応  
 
 # 参考情報
