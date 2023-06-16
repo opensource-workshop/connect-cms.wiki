@@ -4,5 +4,5 @@
 * contents
 * faqs
 
-[承認機能のオンラインマニュアル](https://connect-cms.jp/manual/common/approval)
+[承認機能のオンラインマニュアル](https://manual.connect-cms.jp/blueprint/role/editBucketsRoles/index.html)
 
