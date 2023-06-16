@@ -40,6 +40,7 @@
   * [[Whatsnew]]（新着）
   * [[Search]]（サイト内検索）
   * [[Approval]]（承認機能）
+  * [[Holidays]]（祝日管理）
 * [[OriginalPlugin]]（オリジナル・プラグイン開発）
   * [[OriginalPluginFiles]]（ファイル一覧）
   * [[Sample.php]]
