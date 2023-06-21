@@ -2,7 +2,8 @@
 
 Windows11で**開発環境**をDockerで構築する手順です。
 
-# WSL2にディストリビューションをインストールする
+# セットアップ
+## WSL2にディストリビューションをインストールする
 
 コマンドプロンプト、もしくはPowerShellを管理者権限で起動し、インストールしてください。
 
@@ -18,16 +19,16 @@ wsl --install -d {distribution}
 wsl -l -o
 ```
 
-# Docker Desktopをインストールする
+## Docker Desktopをインストールする
 
 Docker公式サイトからダウンロード、インストールをしてください。  
 [Docker Desktop for Mac and Windows | Docker](https://www.docker.com/products/docker-desktop)
 
-# Connect-CMSをダウンロードする
+## Connect-CMSをダウンロードする
 
 WSLのターミナルにて、Connect-CMSをgit cloneして、ソースコードをダウンロードします。
 
-## VS CodeでWSLのターミナルを開く
+### VS CodeでWSLのターミナルを開く
 
 以下の手順でターミナルを開きます。
 
@@ -35,7 +36,7 @@ WSLのターミナルにて、Connect-CMSをgit cloneして、ソースコード
 2. VSCの左下「><」をクリック、「New WSL Window」を選択しWSLに入る
 3. ターミナル(T) -> 新しいターミナル でWSLのターミナルを開く
 
-## git clone
+### git clone
 
 Connec-CMSのソースコードをダウンロードします。
 
@@ -46,7 +47,7 @@ git clone https://github.com/opensource-workshop/connect-cms.git
 cd connect-cms
 ```
 
-# DockerでConnect-CMSを立ち上げる
+## DockerでConnect-CMSを立ち上げる
 
 Docker Composeを利用して、WEB、DB、メールサーバーを立ち上げます。
 
@@ -56,7 +57,7 @@ docker-compose up -d
 
 ※ docker-composeが無い場合（The command 'docker-compose' could not be found）、Docker Desktopを起動すれば使えるようになります。
 
-# Connect-CMSをセットアップする
+## Connect-CMSをセットアップする
 
 セットアップのシェルを用意しています。コンテナに入り、シェルを実行します。
 
@@ -79,6 +80,18 @@ Connect-CMSの画面が確認出来れば完了です。
 
 ソースコードを修正したい場合は、このままVSCのリモートウィンドウで進めると便利です。  
 もちろん、githubへpushできます。
+
+# 参考：１度作った環境で開発を再開する
+
+1. Docker Desktopを起動
+1. [VS CodeでWSLのターミナルを開く](#vs-codeでwslのターミナルを開く)
+1. WSLのターミナルで操作
+    1. `cd connect-cms`
+    1. DockerでConnect-CMSを立ち上げる
+        * `docker-compose up -d`
+    1. コンテナに入る
+        * `docker exec -it app bash`
+1. [localhost](http://localhost/)でConnect-CMSが見れる
 
 # 他、やっておいたほうがよいこと
 
@@ -178,18 +191,6 @@ docker-compose rm
 // イメージも合わせて削除
 docker-compose down --rmi all
 ```
-
-# 参考：１度作った環境で開発を再開する
-
-1. Docker Desktopを起動
-1. [VS CodeでWSLのターミナルを開く](#vs-codeでwslのターミナルを開く)
-1. WSLのターミナルで操作
-    1. `cd connect-cms`
-    1. DockerでConnect-CMSを立ち上げる
-        * `docker-compose up -d`
-    1. コンテナに入る
-        * `docker exec -it app bash`
-1. [localhost](http://localhost/)でConnect-CMSが見れる
 
 # 参考：WSLでファイル修正したらpermission denied
 
