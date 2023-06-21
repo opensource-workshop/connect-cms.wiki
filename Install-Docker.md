@@ -189,9 +189,6 @@ docker-compose ps
 // コンテナID 確認
 docker ps
 
-// apache,php等のログ確認
-docker-compose logs -f app
-
 // 停止
 docker-compose stop
 
@@ -201,6 +198,18 @@ docker-compose rm
 // イメージも合わせて削除
 docker-compose down --rmi all
 ```
+
+# 参考：apache,php等のログ確認
+
+## docker-composeコマンドで確認
+
+```
+docker-compose logs -f app
+```
+
+## Docker Desktopで確認
+
+* (左側) Containers＞app （行）縦･･･押下＞View details押下
 
 # 参考：WSLでファイル修正したらpermission denied
 
