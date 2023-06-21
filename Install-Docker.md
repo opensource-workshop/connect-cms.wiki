@@ -186,6 +186,9 @@ docker-compose up -d
 // 起動状態 確認
 docker-compose ps
 
+// コンテナID 確認
+docker ps
+
 // 停止
 docker-compose stop
 
