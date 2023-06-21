@@ -189,6 +189,9 @@ docker-compose ps
 // コンテナID 確認
 docker ps
 
+// apache,php等のログ確認
+docker-compose logs -f app
+
 // 停止
 docker-compose stop
 
