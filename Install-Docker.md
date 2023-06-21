@@ -84,7 +84,11 @@ Connect-CMSの画面が確認出来れば完了です。
 # 参考：１度作った環境で開発を再開する
 
 1. Docker Desktopを起動
-1. [VS CodeでWSLのターミナルを開く](#vs-codeでwslのターミナルを開く)
+1. VS CodeでWSLのターミナルを開く
+    1. VS Code起動
+    1. 「Remote Explore」＞（Remote Explore上部）のセレクトボックス「WSL Tergets」選択
+    1. Connect環境を選んで開く
+        1. VS Code「DockerのConnect環境」でCtrl＋@ でWSLのターミナル起動
 1. WSLのターミナルで操作
     1. `cd connect-cms`
     1. DockerでConnect-CMSを立ち上げる
