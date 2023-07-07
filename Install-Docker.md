@@ -90,7 +90,6 @@ Connect-CMSの画面が確認出来れば完了です。
     1. Connect環境を選んで開くとVS Code「WSLのConnect環境」が開く
         1. その環境で `Ctrl＋@` でWSLのターミナル起動
 1. WSLのターミナルで操作
-    1. `cd connect-cms`
     1. DockerでConnect-CMSを立ち上げる
         * `docker-compose up -d`
     1. コンテナに入る
