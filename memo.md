@@ -3,6 +3,8 @@
 Windowsでcomposer requre aws/aws-sdk-php でメモリオーバーが解消しないので、以下で対応  
 php -d memory_limit=-1 composer.phar require aws/aws-sdk-php  
 
+COMPOSER=composer-option.json php -d allow_url_fopen=1 -d memory_limit=-1 composer.phar install --no-dev
+
 ### middleware から controller へ値を渡す。
 request 経由  
 Middleware/ConnectInit でConfig など取得。この方式を試してイケそうなら、共通的に使用するデータはこの方法へ修正していきたい。  
