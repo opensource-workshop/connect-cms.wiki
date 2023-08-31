@@ -132,14 +132,17 @@ $ php -d memory_limit=-1 composer.phar update
 2.0.5|2.0.5
 2.0.*|2.0.0以上、2.1.0未満
 2.*|2.0.0以上、3.0.0未満
-^2.0|2.0.0以上、2.1.0未満
-^2.0.5|2.0.5以上、2.1.0未満
+^2.0|2.0.0以上、3.0.0未満
+^2.0.5|2.0.5以上、3.0.0未満
+^0.2|0.2.0以上、0.3.0未満
+^0.0.5|0.0.5以上、0.0.6未満
 ~2.0|2.0.0以上、3.0.0未満
 ~2.0.5|2.0.5以上、3.0.0未満
 2.*@dev(開発バージョンも対象にする)|2.0.0-dev(例)
 dev-master|1.0.0未満(開発中のバージョン)
 
-[composerにおけるバージョン番号指定](https://qiita.com/ritukiii/items/7bb73fd8e383fb350a1d#composer%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E7%95%AA%E5%8F%B7%E6%8C%87%E5%AE%9A) より引用
+* [composerにおけるバージョン番号指定](https://qiita.com/ritukiii/items/7bb73fd8e383fb350a1d#composer%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E7%95%AA%E5%8F%B7%E6%8C%87%E5%AE%9A) より引用
+* https://getcomposer.org/doc/articles/versions.md#caret-version-range-
 
 ## 参考：composerとnpmのバージョニング
 
