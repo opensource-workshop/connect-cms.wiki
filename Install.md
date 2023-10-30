@@ -46,10 +46,10 @@ $ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php
 
   * PHP
     * GD (wysiwygの画像リサイズ、画像の傾き自動修正)
-    * php_ldap (LDAP認証)
+    * php_ldap ([LDAP認証](https://manual.connect-cms.jp/manage/auth/ldap/index.html))
     * php_zip (キャビネットのまとめてダウンロード)
   * Apache
-    * mod_shib (Shibboleth認証)
+    * [mod_shib](https://shibboleth.atlassian.net/wiki/spaces/SP3/pages/2065335547/LinuxInstall) ([Shibboleth認証](https://manual.connect-cms.jp/manage/auth/shibboleth/index.html))
 
 # Installation(インストール作業)
 
