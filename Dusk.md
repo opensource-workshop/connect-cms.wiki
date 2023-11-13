@@ -51,6 +51,8 @@ COMPOSER=composer-dev.json php -d allow_url_fopen=1 composer install
 php artisan dusk:chrome-driver
 ```
 
+クロームもインストールする。
+
 ## .env.dusk.local作成
 
 既にConnect-CMSがインストール済みで、`.env` がある事を前提に説明します。<br>
