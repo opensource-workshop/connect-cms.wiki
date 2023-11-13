@@ -51,6 +51,11 @@ COMPOSER=composer-dev.json php -d allow_url_fopen=1 composer install
 php artisan dusk:chrome-driver
 ```
 
+* ※ 2023/11/13現在, Laravel8では最新クロームのドライバーが上記コマンドが取得できないため、ローカルなら手動で入れ替える。
+* クロームドライバーダウンロード
+  * https://googlechromelabs.github.io/chrome-for-testing/#stable
+* windowsの場合：/vendor/laravel/dusk/bin/chromedriver-win.exe に上書きする
+
 クロームもインストールする。
 
 ## .env.dusk.local作成
