@@ -1,5 +1,12 @@
 # npmコマンド
 
+
+## npmインストール（Windowsの場合）
+
+https://nodejs.org/en
+
+node.jsをインストールすると、npmもインストールされる。
+
 ## 開発のJSライブラリインストール
 
 ```
