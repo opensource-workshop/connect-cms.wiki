@@ -36,7 +36,6 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"axios": "^1.6.1",   | △ ※1.6.1にupdate         | Ajax通信          |                 | [axios の導入と簡単な使い方 - Qiita](https://qiita.com/ksh-fthr/items/2daaaf3a15c4c11956e9)<br>[CVE-2020-28168](https://github.com/advisories/GHSA-4w2v-q235-vp99)<br>[CVE-2023-45857](https://github.com/advisories/GHSA-wf5p-g6vw-rhxx)
 |"bootstrap": "^4.0.0",  | △ ※v4にupdate           | CSSフレームワーク               |  | [Introduction#JS · Bootstrap](https://getbootstrap.com/docs/4.0/getting-started/introduction/#js)
 |"cross-env": "^7.0",  | ○          | OSごとの環境変数設定の違いを吸収 |  | [環境変数設定は基本cross-envだけどたまにenv-cmdも使う - Qiita](https://qiita.com/noonworks/items/179c71deaf3280fa5a1e)
-|"is-svg": ">=4.2.2", | ×                      |  脆弱性対応により追加    |                 | [CVE-2021-28092](https://github.com/advisories/GHSA-7r28-3m3f-r2pr)
 |"jquery": "^3.2",       | ○                        | JSフレームワーク | bootstrap v4
 |"laravel-mix": "^5.0.1",  | ○                      | ビルドツール     |                 | [Laravel Mixとは？webpackをより便利に、簡単に。Laravel以外でも使えるよ。 - Qiita](https://qiita.com/minato-naka/items/bfc3bbd9a388084e6f17)
 |"lodash": "^4.17.19",    | ○                        | JSの便利な関数ライブラリ |         | [・Lodash Documentation](https://lodash.com/docs/4.17.15)<br> [・【JavaScript】lodashの使い方 - Qiita](https://qiita.com/sitilma/items/a08e28def541c28458a0) 
