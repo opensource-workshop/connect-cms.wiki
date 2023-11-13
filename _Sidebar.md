@@ -82,7 +82,7 @@
   * [[Optimize]]
   * [[Composer]]
   * [[npm]]
-  * [[package.json]]
+    * [[package.json]]
   * [[コントローラー側の$this--can()-の調査]]
   * [[API]] (外部サービスAPI)
     * [[Translate API]]
