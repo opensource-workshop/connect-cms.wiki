@@ -21,6 +21,11 @@ npm install では `package-lock.json`を再現してくれるとは限らない
 | `npm audit` | 脆弱性のあるライブラリチェック
 | `npm audit fix` | 自動修正
 
+### 脆弱性ライブラリ更新手順
+
+下記参照
+* https://github.com/opensource-workshop/connect-cms/pull/1863
+
 ## 開発のJSライブラリ追加
 
 --save-devオプションを付けると、package.jsonのdevDependenciesに自動登録される。
