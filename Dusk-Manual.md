@@ -4,7 +4,7 @@
 
 * マニュアル作成.batをマニュアル作成オプションONで実行
 * 実行後、できたHTMLを https://github.com/opensource-workshop/connect-cms-manual にプッシュ
-  * マニュアル動画も作り直してる（ローカルにFFMPEG必要）。動画もリポジトリにプッシュ
+  * マニュアル動画も作り直してる（ローカルにFFMPEG必要、AWSのライブラリ＆APIキーも必要そう）。動画もリポジトリにプッシュ
 * マニュアルサイトのサーバでgit pullして公開
 
 ## マニュアルの自動生成
