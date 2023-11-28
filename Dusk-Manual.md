@@ -14,3 +14,8 @@ MANUAL_PUT_BASE=C:\SitesLaravel\connect-cms-manual\
 * 実行後、できたHTMLを https://github.com/opensource-workshop/connect-cms-manual にプッシュ
   * マニュアル動画も作り直してる（ローカルにFFMPEG必要）。動画もリポジトリにプッシュ
 * マニュアルサイトのサーバでgit pullして公開
+
+## 関連ページ
+
+* [[Dusk]]
+* https://manual.connect-cms.jp/
