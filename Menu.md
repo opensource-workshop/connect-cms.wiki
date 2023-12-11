@@ -31,6 +31,7 @@
   * mouseover_dropdown_no_rootlink_for_icon
   * tab
   * tab_flat
+  * opencurrenttree_for_design (ディレクトリ展開式デザイン用)
 * 参考
   * [【管理機能－ページ管理】ページ毎に設定できるデザイン用の「クラス名」の用途がわかりづらい · Issue #734](https://github.com/opensource-workshop/connect-cms/issues/734)
 
