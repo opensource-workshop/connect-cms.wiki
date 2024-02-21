@@ -7,7 +7,7 @@ phpunitは、テストツールです。<br>
 ### phpunit実行
 ```php
 // プロジェクトルートへ移動
-cd /path/to/laravel
+cd /path/to/connect-cms
 
 // phpunit実行
 ./vendor/bin/phpunit
@@ -16,7 +16,7 @@ cd /path/to/laravel
 ### composerコマンドでphpunit実行（上記と同等）
 ```php
 // プロジェクトルートへ移動
-cd /path/to/laravel
+cd /path/to/connect-cms
 
 // composerコマンドでphpunit実行
 composer phpunit
@@ -30,7 +30,7 @@ composer phpunit -- -v tests\Unit\Migration\MigrationTraitTest.php
 ### artisanコマンドでphpunit実行
 ```php
 // プロジェクトルートへ移動
-cd /path/to/laravel
+cd /path/to/connect-cms
 
 // artisanコマンドでphpunit実行
 php artisan test
