@@ -5,7 +5,7 @@ phpunitは、テストツールです。<br>
 1. [開発ライブラリ（phpunit等）を入れる](https://github.com/opensource-workshop/connect-cms/wiki/Install#1-%E9%96%8B%E7%99%BA%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AAphpunit%E7%AD%89%E3%82%92%E5%85%A5%E3%82%8C%E3%82%8B%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
 
 ### phpunit実行
-```
+```php
 // プロジェクトルートへ移動
 cd /path/to/laravel
 
