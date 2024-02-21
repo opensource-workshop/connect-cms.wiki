@@ -1,14 +1,8 @@
 phpunitは、テストツールです。<br>
 
 ### 前作業
-[Connect-CMSの最新版にアップデートする](https://github.com/opensource-workshop/connect-cms/wiki/Update-%28アップデート%29)
-
-> Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
-```
-php -d allow_url_fopen=1 composer.phar install
-// or 
-composer install
-```
+1. [Connect-CMSの最新版にアップデートする](https://github.com/opensource-workshop/connect-cms/wiki/Update-%28アップデート%29)
+1. [開発ライブラリ（phpunit等）を入れる](https://github.com/opensource-workshop/connect-cms/wiki/Install#1-%E9%96%8B%E7%99%BA%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AAphpunit%E7%AD%89%E3%82%92%E5%85%A5%E3%82%8C%E3%82%8B%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
 
 ### phpunit実行
 ```
@@ -25,6 +19,12 @@ php composer.phar phpunit
 
 // composerコマンドで任意のファイルでphpunit実行（下記パス指定は例です。任意に変更してください）
 composer phpunit -- -v tests\Unit\Migration\MigrationTraitTest.php
+
+// artisanコマンドでphpunit実行
+php artisan test
+
+// artisanコマンドで任意のファイルのphpunit実行
+php artisan test tests\Unit\Migration\MigrationTraitTest.php
 ```
 
 ### テストケースディレクトリ
