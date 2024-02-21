@@ -11,20 +11,35 @@ cd /path/to/laravel
 
 // phpunit実行
 ./vendor/bin/phpunit
+```
 
-// composerコマンドでphpunit実行（上記と同等）
+### composerコマンドでphpunit実行（上記と同等）
+```php
+// プロジェクトルートへ移動
+cd /path/to/laravel
+
+// composerコマンドでphpunit実行
 composer phpunit
 // or
 php composer.phar phpunit
 
 // composerコマンドで任意のファイルでphpunit実行（下記パス指定は例です。任意に変更してください）
 composer phpunit -- -v tests\Unit\Migration\MigrationTraitTest.php
+```
+
+### artisanコマンドでphpunit実行
+```php
+// プロジェクトルートへ移動
+cd /path/to/laravel
 
 // artisanコマンドでphpunit実行
 php artisan test
 
-// artisanコマンドで任意のファイルのphpunit実行
+// artisanコマンドで任意のファイルのphpunit実行（下記パス指定は例です。任意に変更してください）
 php artisan test tests\Unit\Migration\MigrationTraitTest.php
+
+// artisanコマンドで任意のディレクトリをまとめてphpunit実行（下記パス指定は例です。任意に変更してください）
+php artisan test tests\Unit\Migration\
 ```
 
 ### テストケースディレクトリ
