@@ -31,6 +31,7 @@ Linux等へのインストール、root権限ある場合
     * Connect-CMSは「Laravel ver8.X」を採用（2022年9月時点）しており、必要なPHP拡張モジュールはLaravelの要求に依存します。
         * https://laravel.com/docs/8.x#server-requirements
         * https://github.com/laravel/laravel/blob/8.x/composer.json
+        * GD (wysiwygの画像リサイズ、画像の傾き自動修正、フォームの画像認証)
 ```
 （インストールコマンド例）
 $ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php-bcmath php73-php-ctype php73-php-json php73-php-mbstring php73-php-openssl php73-php-PDO php73-php-tokenizer php73-php-xml gcc
@@ -45,7 +46,6 @@ $ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php
 ## Option
 
   * PHP
-    * GD (wysiwygの画像リサイズ、画像の傾き自動修正)
     * php_ldap ([LDAP認証](https://manual.connect-cms.jp/manage/auth/ldap/index.html))
     * php_zip (キャビネットのまとめてダウンロード)
   * Apache
