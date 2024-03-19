@@ -219,3 +219,30 @@ chmod o+w -R /var/www/html/connect-cms/
 ```
 ## permission deniedエラー
 ![permission denied](https://github.com/opensource-workshop/connect-cms/wiki/images/docker/wsl/error/permission-denied.jpg)
+
+# 参考：`docker-compose up -d` で `ERROR [app internal] load metadata for docker.io/library/php:7-apache`
+
+## 対応
+
+docker composeする前に、先に各イメージをpullしておく
+```
+docker pull php:7-apache
+```
+
+## エラーログ
+```
+akagane99@vaiof14:~/connect-cms-docker$ docker-compose up -d
+[+] Building 10.7s (2/2) FINISHED                                                                                                                                                              docker:default
+ => [app internal] load build definition from Dockerfile                                                                                                                                                 0.0s
+ => => transferring dockerfile: 1.48kB                                                                                                                                                                   0.0s
+ => ERROR [app internal] load metadata for docker.io/library/php:7-apache                                                                                                                               10.7s
+------
+ > [app internal] load metadata for docker.io/library/php:7-apache:
+------
+failed to solve: php:7-apache: failed to authorize: failed to fetch anonymous token: Get "https://auth.docker.io/token?scope=repository%3Alibrary%2Fphp%3Apull&service=registry.docker.io": dial tcp: lookup auth.docker.io on 172.19.64.1:53: read udp 172.19.73.60:52132->172.19.64.1:53: i/o timeout
+```
+
+## 参考リンク
+
+* [徳丸本の実習環境をDocker Desktop for windowsを使用し構築してみた](https://zenn.dev/akky1115/articles/fd262303f32c30)
+
