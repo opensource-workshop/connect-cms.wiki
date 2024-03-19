@@ -147,6 +147,7 @@ FROM php:8.1-apache
 ``` bash
 # appコンテナからログアウト後
 
+docker pull php:8.1-apache
 docker-compose build
 docker-compose up -d
 ```
