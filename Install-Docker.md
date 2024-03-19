@@ -52,10 +52,11 @@ cd connect-cms
 Docker Composeを利用して、WEB、DB、メールサーバーを立ち上げます。
 
 ``` bash
+docker pull php:7-apache
 docker-compose up -d
 ```
 
-※ docker-composeが無い場合（The command 'docker-compose' could not be found）、Docker Desktopを起動すれば使えるようになります。
+※ docker-composeが無い場合（`The command 'docker-compose' could not be found`エラー）、Docker Desktopを起動すれば使えるようになります。
 
 ## Connect-CMSをセットアップする
 
