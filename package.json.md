@@ -105,7 +105,8 @@ npm install --production
 ```
 ## 関連ページ
 
-[[npm]]
+* [[npm]]
+* [[package‐lock.json]]
 
 ## 参考
 
