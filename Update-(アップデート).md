@@ -2,6 +2,7 @@
 
 * Update(アップデート)
   * [アップデート](#アップデート)
+    * [※ git checkout時に表示されるメッセージ](#-git-checkout時に表示されるメッセージ)
   * [Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)](#download-the-latest-library-using-composercomposerで利用ライブラリの最新をダウンロード)
   * Laravel
     * [コンフィグキャッシュのクリア](#コンフィグキャッシュのクリア)
@@ -83,6 +84,49 @@ git pull
 ・開発版
 リリース前の機能を試したい場合は開発版をご利用ください。
 従来のインストール / アップデート方法（git pull）では、こちらが適用されます。
+```
+
+### ※ git checkout時に表示されるメッセージ
+
+注意メッセージですのでスルーで大丈夫です。<br>
+ざっくりとした内容：gitのブランチ作らずに切り替わってるよ状態（detached HEAD：切り離されたHEAD）だから注意メッセージ表示したよ
+
+#### 注意メッセージ
+```
+You are in 'detached HEAD' state. You can look around, make experimental
+
+changes and commit them, and you can discard any commits you make in this
+
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+（機械翻訳）
+あなたは「切り離されたHEAD」の状態にある。あなたは「切り離されたHEAD」状態です。
+この状態で行ったコミットは、ブランチに影響を与えることなく破棄できます。
+ブランチに戻ることで、どのブランチにも影響を与えずにコミットを破棄できます。
+
+作成したコミットを保持するために新しいブランチを作成したい場合は、次のようにします。
+
+switch コマンドで -c を指定します。例
+
+  git switch -c
+
+あるいは、この操作を元に戻すには
+
+  git switch -
+
+このアドバイスを無効にするには、設定変数 advice.detachedHead を false にします。
 ```
 
 ## Download the latest library using composer(composerで利用ライブラリの最新をダウンロード)
