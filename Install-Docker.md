@@ -47,6 +47,8 @@ git clone https://github.com/opensource-workshop/connect-cms.git
 cd connect-cms
 ```
 
+※ 「注意」connect-cmsをwindows側のフォルダに配置して、シンボリックリンクで共有はしない方がよいです。DockerはLinuxのため、windowsとのファイルのやり取りは都度変換が走って遅いです。また db のファイル永続化がうまくいかず、db コンテナが再起動を繰り返す挙動になりました。
+
 ## DockerでConnect-CMSを立ち上げる
 
 Docker Composeを利用して、WEB、DB、メールサーバーを立ち上げます。
