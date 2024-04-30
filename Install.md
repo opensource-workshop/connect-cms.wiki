@@ -159,6 +159,16 @@ DB_PORT=3306
 DB_DATABASE=homestead     ← Change to created DB, user, password(作成したDB、ユーザ、パスワードに変更)
 DB_USERNAME=homestead     ← Same as above(同上)
 DB_PASSWORD=secret        ← Same as above(同上)
+
+# (メール送信を使う場合は以下の値も適切に変更する)
+MAIL_DRIVER=smtp
+MAIL_HOST=smtp.mailtrap.io
+MAIL_PORT=2525
+MAIL_USERNAME=null
+MAIL_PASSWORD=null
+MAIL_ENCRYPTION=null
+MAIL_FROM_ADDRESS=null
+MAIL_FROM_NAME="${APP_NAME}"
 ```
 
 #### ※2 開発環境の .envファイル
