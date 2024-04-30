@@ -164,12 +164,15 @@ DB_PASSWORD=secret        ← Same as above(同上)
 MAIL_DRIVER=smtp
 MAIL_HOST=smtp.mailtrap.io
 MAIL_PORT=2525
-MAIL_USERNAME=null
-MAIL_PASSWORD=null
+MAIL_USERNAME=null                         # メールユーザー名
+MAIL_PASSWORD=null                         # メールユーザーのパスワード
 MAIL_ENCRYPTION=null
-MAIL_FROM_ADDRESS=null
-MAIL_FROM_NAME="${APP_NAME}"
+MAIL_FROM_ADDRESS=abcde@example.com        # 送信元として使うメールアドレス
+MAIL_FROM_NAME="${APP_NAME}"               # 送信者として表示する名前
 ```
+
+※ [.envのMAIL_XXXX 設定例（さくらのレンタルサーバ）](https://github.com/opensource-workshop/connect-cms/wiki/Install-sakura#connect-cms%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)<br>
+※ .envのMAIL_XXXX 設定はインストール後、[管理画面＞システム管理＞メール設定](https://manual.connect-cms.jp/manage/system/mail/index.html) から変更することもできます。<br>
 
 #### ※2 開発環境の .envファイル
 
