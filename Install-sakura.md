@@ -102,6 +102,16 @@ DB_PORT=3306
 DB_DATABASE=USERNAME_test01
 DB_USERNAME=USERNAME
 DB_PASSWORD=***********
+
+# (メール送信を使う場合は以下の値も適切に変更する)
+MAIL_DRIVER=smtp
+MAIL_HOST=初期ドメイン.sakura.ne.jp
+MAIL_PORT=587
+MAIL_USERNAME=abcde@example.com            # メールユーザー名@ドメイン名。要はさくらで作ったメールアドレス
+MAIL_PASSWORD=mail-password                # メールユーザーのパスワード。コメントアウトになるため、「#」は使えない
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=abcde@example.com        # 送信元として使うメールアドレス
+MAIL_FROM_NAME="${APP_NAME}"               # 送信者として表示する名前
 </pre>
 ![sakura_db](https://user-images.githubusercontent.com/13323806/127740803-1af16593-01d8-4a00-9a8c-2e69a7352bc4.png)
 APP_KEYの生成
