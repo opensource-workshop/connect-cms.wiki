@@ -10,7 +10,9 @@ Connect-CMS is a content management system for easily creating websites.
 
 Connect-CMS には、標準パッケージに含まれない、オプションの機能があります。<br>
 公開しているものは、以下のGithub リポジトリからダウンロードができます。<br>
-https://github.com/opensource-workshop/connect-cms_option
+
+* [connect-cms_option](https://github.com/opensource-workshop/connect-cms_option)
+* [connect-study](https://github.com/opensource-workshop/connect-study)
 
 ## Twitter
 
