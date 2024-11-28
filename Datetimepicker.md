@@ -1,11 +1,7 @@
-## Connect-cms lib path
+# lib
+Tempus Dominus Bootstrap4 v5.39.0 (https://tempusdominus.github.io/bootstrap-4/)
 
-[public/js/tempusdominus-bootstrap-4/tempusdominus-bootstrap-4.min.js](https://github.com/opensource-workshop/connect-cms/blob/master/public/js/tempusdominus-bootstrap-4/tempusdominus-bootstrap-4.min.js)
-
-## lib
-Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
-
-## Usage
+# Usage
 
 ```html
 <style>
@@ -22,9 +18,7 @@ Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
 
 <script>
     $(function () {
-        /**
-         * カレンダーボタン押下
-         */
+        // カレンダーボタン押下
         $('#date{{$frame_id}}').datetimepicker({
             format: 'YYYY-MM-DD',
             timepicker:false,
@@ -41,7 +35,7 @@ Tempus Dominus Bootstrap4 v5.1.2 (https://tempusdominus.github.io/bootstrap-4/)
 </div>
 ```
 
-## Screen
+# Screen
 
 ![image](https://user-images.githubusercontent.com/2756509/75019012-7cfcdb00-54d3-11ea-986c-50d5770d5037.png)
 
