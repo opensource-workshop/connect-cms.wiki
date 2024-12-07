@@ -32,7 +32,7 @@
     * [エラー3](#エラー3)
     * [対応3](#対応3)
 * [参考URL](#参考url)
-* [chromedriver-win.exeの別起動](#chromedriver-win.exeの別起動)
+* [chromedriver-win.exeの別起動](#chromedriver-winexeの別起動)
 
 # 準備
 ## 開発ライブラリ インストール
