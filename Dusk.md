@@ -343,4 +343,17 @@ Facebook\WebDriver\Exception\SessionNotCreatedException: session not created: Ch
 * [3. コマンドラインのテストランナー — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/textui.html)
 * [1. アサーション — PHPUnit latest Manual](https://phpunit.readthedocs.io/ja/latest/assertions.html)
 * [PHPUnitのテストクラスのメソッドの動く順番を調べてみた - なおのつぼやき](https://nao-tuboyaki.hatenablog.jp/entry/2020/05/03/000000)
+  
+# chromedriver-win.exe の別起動
 
+## chrome131でエラー
+  
+chrome131でduskを使用した実行を行ったところ、以下のエラーが発生。
+<pre>
+failed to connect to localhost port 9515: connection refused
+</pre>
+いろいろ試してみて、chromedriver-win.exe にポート指定して、別に起動しておくことで実行できた。
+* 新しくコマンドプロンプトを起動
+* 以下のコマンドでchromedriver-win.exe を起動し、待ち状態になる。
+* C:\Connect-CMS\htdocs\vendor\laravel\dusk\bin>chromedriver-win.exe --port=9515
+* この状態で、別のコマンドプロンプトでduskを含むバッチの起動
