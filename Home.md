@@ -14,7 +14,7 @@ Connect-CMS には、標準パッケージに含まれない、オプション�
 * [connect-cms_option](https://github.com/opensource-workshop/connect-cms_option)
 * [connect-study](https://github.com/opensource-workshop/connect-study)
 
-## Twitter
+## X（旧Twitter）
 
 [@connect_cms](https://twitter.com/connect_cms)
 
