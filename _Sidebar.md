@@ -3,14 +3,15 @@
   * [[Okinawa rail means logo（ヤンバルクイナ）]]
 * Install
   * [[Install]] (インストール)（Linux等へのインストール：root権限ある場合）
-  * [[Install-XAMPP]]（Windows＋XAMPP）
   * [[Install-sakura]]（さくらのレンタルサーバ）
     * [[Install-sakura-root]]（ドキュメントルート版）  
   * [[Install-Xserver]]（XServer）
   * [[Install-lolipop]]（ロリポップ-ハイスピードプラン）
   * [[Install-ColorfulBox]]（カラフルボックス）
   * [[install-CentOS7＋PHP7]]
+  * [[Install-XAMPP]]（Windows＋XAMPP）
   * [[install-Docker]]
+* Update
   * [[Update (アップデート)]]
 * Plans
   * [[Road map(ロードマップ)]]  
