@@ -74,6 +74,17 @@ git pull && git checkout v1.0.0
 ・（パターン３）開発版をインストールする
 git pull
 
+・（パターン４）Connect-CMS v2 安定版（最新のバージョン）をインストールする
+git checkout master
+git pull
+git checkout 2
+git checkout $(git describe --tags --abbrev=0)
+
+・（パターン５）Connect-CMS v2 開発版をインストールする
+git checkout master
+git pull
+git checkout 2
+
 =========================
 補足
 =========================
