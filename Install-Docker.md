@@ -9,7 +9,9 @@ Windows10・11で**開発環境**をDockerで構築する手順です。
 - その他
   - [phpのバージョンを切り替える場合](#phpのバージョンを切り替える場合) 
   - [DB情報](#DB情報) 
-  - [参考：apache,php等のログ確認](#参考apachephp等のログ確認) 
+  - [apache, php等のログ確認](#参考apachephp等のログ確認) 
+  - [docker-composeの停止コマンド等](#参考docker-composeコマンド) 
+
 
 # セットアップ
 ## WSL2にディストリビューションをインストールする
