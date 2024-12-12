@@ -76,10 +76,10 @@ docker-compose up -d
 セットアップのシェルを用意しています。コンテナに入り、シェルを実行します。
 
 ``` bash
+# appコンテナにログイン
 docker exec -it app bash
 
-# appコンテナにログイン
-
+# appコンテナ内
 bash /var/www/html/connect-cms/docker/app/setup.sh
 cd /var/www/html/connect-cms/
 
@@ -169,14 +169,18 @@ docker-compose up -d
 ### app コンテナに入ってphpのバージョン確認
 
 ``` bash
+# appコンテナにログイン
 docker exec -it app bash
 
-# appコンテナにログイン
+# appコンテナ内
+php -v
 
-# php -v
 PHP 8.1.10 (cli) (built: Sep  1 2022 21:16:25) (NTS)
 Copyright (c) The PHP Group
 Zend Engine v4.1.10, Copyright (c) Zend Technologies
+
+# 初期セットアップ
+bash /var/www/html/connect-cms/docker/app/setup.sh
 ```
 
 これでphpが切り替わりました。
