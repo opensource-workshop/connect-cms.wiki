@@ -189,13 +189,14 @@ bash /var/www/html/connect-cms/docker/app/setup.sh
 
 * [docker-compose.yml](https://github.com/opensource-workshop/connect-cms/blob/master/docker-compose.yml) 参照
 
-# 参考URL
+# 参考
+## 参考URL
 
 * [WSL のインストール | Microsoft Docs](https://docs.microsoft.com/ja-jp/windows/wsl/install#change-the-default-linux-distribution-installed)
 * [docker compose コマンド| Docker ドキュメント](https://matsuand.github.io/docs.docker.jp.onthefly/engine/reference/commandline/compose/)
 * [Docker入門（第六回）〜Docker Compose〜 | さくらのナレッジ](https://knowledge.sakura.ad.jp/16862/)
 
-# 参考：docker-composeコマンド
+## 参考：docker-composeコマンド
 
 ```
 // 起動
@@ -217,38 +218,38 @@ docker-compose rm
 docker-compose down --rmi all
 ```
 
-# 参考：apache,php等のログ確認
-
-## docker-composeコマンドで確認
+## 参考：apache,php等のログ確認
+### 方法１：docker-composeコマンドで確認
 
 ```
 docker-compose logs -f app
 ```
 
-## Docker Desktopで確認
+### 方法２：Docker Desktopで確認
 
 * (左側) Containers＞app （行）縦･･･押下＞View details押下
 
-# 参考：WSLでファイル修正したらpermission denied
+# エラー対応
+## WSLでファイル修正したらpermission denied
 
 git pull等でファイルの書きこみpermission が無くなった場合、書きこみができずにエラーになります。<br />
 その場合はコンテナ内で下記コマンド例を参考に、パーミッション変更やファイルオーナーを修正するとエラーが解消します。<br />
 ```
 chmod o+w -R /var/www/html/connect-cms/
 ```
-## permission deniedエラー
+### permission deniedエラー
 ![permission denied](https://github.com/opensource-workshop/connect-cms/wiki/images/docker/wsl/error/permission-denied.jpg)
 
-# 参考：`docker-compose up -d` で `ERROR [app internal] load metadata for docker.io/library/php:7-apache`
+## 参考：`docker-compose up -d` で `ERROR [app internal] load metadata for docker.io/library/php:7-apache`
 
-## 対応
+### 対応
 
 docker composeする前に、先に各イメージをpullしておく
 ```
 docker pull php:7-apache
 ```
 
-## エラーログ
+### エラーログ
 ```
 akagane99@vaiof14:~/connect-cms-docker$ docker-compose up -d
 [+] Building 10.7s (2/2) FINISHED                                                                                                                                                              docker:default
@@ -261,7 +262,16 @@ akagane99@vaiof14:~/connect-cms-docker$ docker-compose up -d
 failed to solve: php:7-apache: failed to authorize: failed to fetch anonymous token: Get "https://auth.docker.io/token?scope=repository%3Alibrary%2Fphp%3Apull&service=registry.docker.io": dial tcp: lookup auth.docker.io on 172.19.64.1:53: read udp 172.19.73.60:52132->172.19.64.1:53: i/o timeout
 ```
 
-## 参考リンク
+## DB dumpをインポート時に`Cannot add foreign key constraint`エラー
 
-* [徳丸本の実習環境をDocker Desktop for windowsを使用し構築してみた](https://zenn.dev/akky1115/articles/fd262303f32c30)
+- 初期セットアップで、DBテーブルを作成後、他環境のDB dumpファイルをインポート時に発生
+
+### 原因
+
+- 初期セットアップの空テーブルの外部キー制約にひっかかり、DBインポート時に外部キー制約が発生していた
+
+### 対応
+
+- 一旦DBテーブルを全削除後、再度インポートで解消
+
 
