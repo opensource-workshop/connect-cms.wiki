@@ -230,17 +230,17 @@ docker-compose logs -f app
 * (左側) Containers＞app （行）縦･･･押下＞View details押下
 
 # エラー対応
-## WSLでファイル修正したらpermission denied
+## エラー対応：WSLでファイル修正したらpermission denied
 
 git pull等でファイルの書きこみpermission が無くなった場合、書きこみができずにエラーになります。<br />
 その場合はコンテナ内で下記コマンド例を参考に、パーミッション変更やファイルオーナーを修正するとエラーが解消します。<br />
 ```
 chmod o+w -R /var/www/html/connect-cms/
 ```
-### permission deniedエラー
+### 画像：permission deniedエラー
 ![permission denied](https://github.com/opensource-workshop/connect-cms/wiki/images/docker/wsl/error/permission-denied.jpg)
 
-## 参考：`docker-compose up -d` で `ERROR [app internal] load metadata for docker.io/library/php:7-apache`
+## エラー対応：`docker-compose up -d` で `ERROR [app internal] load metadata for docker.io/library/php:7-apache`
 
 ### 対応
 
@@ -261,8 +261,11 @@ akagane99@vaiof14:~/connect-cms-docker$ docker-compose up -d
 ------
 failed to solve: php:7-apache: failed to authorize: failed to fetch anonymous token: Get "https://auth.docker.io/token?scope=repository%3Alibrary%2Fphp%3Apull&service=registry.docker.io": dial tcp: lookup auth.docker.io on 172.19.64.1:53: read udp 172.19.73.60:52132->172.19.64.1:53: i/o timeout
 ```
+### 情報源
 
-## DB dumpをインポート時に`Cannot add foreign key constraint`エラー
+- [徳丸本の実習環境をDocker Desktop for windowsを使用し構築してみた](https://zenn.dev/akky1115/articles/fd262303f32c30)
+
+## エラー対応：DB dumpをインポート時に`Cannot add foreign key constraint`エラー
 
 - 初期セットアップで、DBテーブルを作成後、他環境のDB dumpファイルをインポート時に発生
 
