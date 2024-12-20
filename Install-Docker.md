@@ -275,6 +275,18 @@ failed to solve: php:7-apache: failed to authorize: failed to fetch anonymous to
 
 ### 対応
 
-- 一旦DBテーブルを全削除後、再度インポートで解消
+- (方法1) 一旦DBテーブルを全削除後、再度インポートで解消
+- (方法2) インポート時にforeign key制約を外すオプションがあれば、それを指定する。
 
+## エラー対応：Dockerのdb起動時に Error response from daemon: Ports are not available: exposing port TCP 0.0.0.0:3306
 
+- エラー内容
+  - Error response from daemon: Ports are not available: exposing port TCP 0.0.0.0:3306 -> 0.0.0.0:0: listen tcp 0.0.0.0:3306: bind: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+
+### 原因
+
+- 3306 ポートが既に別サービスで使われている。
+
+### 対応
+
+- ポートを使っている別サービスを止めて、Dockerのdbを再度起動する。
