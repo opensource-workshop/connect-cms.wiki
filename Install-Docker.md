@@ -290,3 +290,19 @@ failed to solve: php:7-apache: failed to authorize: failed to fetch anonymous to
 ### 対応
 
 - ポートを使っている別サービスを止めて、Dockerのdbを再度起動する。
+
+## エラー対応：buildのときに apt-get でエラーになる
+
+- エラー内容
+  - #6 2.696 E: Release file for http://deb.debian.org/debian-security/dists/bullseye-security/InRelease is not valid yet (invalid for another 4h 46min 16s). Updates for this repository will not be applied.
+  - #6 2.696 E: Release file for http://deb.debian.org/debian/dists/bullseye-updates/InRelease is not valid yet (invalid for another 2h 22min 27s). Updates for this repository will not be applied.
+
+### 原因
+
+PC と WSL で時刻がずれている
+
+### 対応
+
+WSL でコマンドを実行して時刻を合わせる
+
+`sudo hwclock --hctosys`
