@@ -305,4 +305,6 @@ PC と WSL で時刻がずれている
 
 WSL でコマンドを実行して時刻を合わせる
 
-`sudo hwclock --hctosys`
+``` bash
+sudo hwclock --hctosys`
+```
