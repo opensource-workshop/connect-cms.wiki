@@ -42,8 +42,11 @@
 set COMPOSER=composer-dev.json
 composer install
 
-・Linuxの場合
+・Linuxの場合1
 COMPOSER=composer-dev.json php -d allow_url_fopen=1 composer install
+
+・Linuxの場合2
+COMPOSER=composer-dev.json composer install
 ```
 
 ## クロームドライバーをインストール
