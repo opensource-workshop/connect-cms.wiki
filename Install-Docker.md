@@ -11,6 +11,7 @@ Windows10・11で**開発環境**をDockerで構築する手順です。
   - [DB情報](#DB情報) 
   - [apache, php等のログ確認](#参考apachephp等のログ確認) 
   - [docker-composeの停止コマンド等](#参考docker-composeコマンド) 
+  - [エラー対応：WSLでファイル修正したらpermission denied](#エラー対応wslでファイル修正したらpermission-denied)
 
 
 # セットアップ
