@@ -1,5 +1,10 @@
 # How to test
 
+## 本番環境にDuskをインストールしてはいけません
+
+[Laravel 6.x Laravel Dusk](https://readouble.com/laravel/6.x/ja/dusk.html)
+> Note: 本番環境にDuskをインストールしてはいけません。インストールすると、アプリケーションに対する未認証でのアクセスを許すようになります。
+
 # 目次
 
 * [準備](#準備)
@@ -17,7 +22,6 @@
     * [batでまとめてテスト実行](#batでまとめてテスト実行)
 * [tips](#tips)
     * [【重要】.env.duck.localが.envに反映される仕組み](#重要envducklocalがenvに反映される仕組み)
-    * [本番環境にDuskをインストールしてはいけません](#本番環境にduskをインストールしてはいけません)
     * [手動でテストDB初期化](#手動でテストdb初期化)
     * [テスト後データを画面で確認](#テスト後データを画面で確認)
     * [テストケース実行時のデバック](#テストケース実行時のデバック)
@@ -173,11 +177,6 @@ php artisan dusk:fails
 > 1. ブラウザテスト終了。
 > 1. `.env`の内容が`.env.backup`に置き換わり、元に戻る。
 > 1. `.env.backup`が削除される。
-
-## 本番環境にDuskをインストールしてはいけません
-
-[Laravel 6.x Laravel Dusk](https://readouble.com/laravel/6.x/ja/dusk.html)
-> Note: 本番環境にDuskをインストールしてはいけません。インストールすると、アプリケーションに対する未認証でのアクセスを許すようになります。
 
 ## 手動でテストDB初期化
 
