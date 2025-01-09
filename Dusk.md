@@ -108,7 +108,11 @@ php artisan db:seed --env=dusk.local
 ## クラス指定して１つだけテスト実行
 
 ```
+・Windows（コマンドプロンプト）の場合
 php artisan dusk tests\Browser\Manage\IndexManageTest.php
+
+・Linuxの場合
+php artisan dusk tests/Browser/Manage/IndexManageTest.php
 ```
 ※ スクリーンショットの保存先<br>
 `tests\Browser\screenshots`<br />
