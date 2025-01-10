@@ -34,7 +34,7 @@ https://github.com/opensource-workshop/connect-cms_option
 サンプル・プラグインのファイル一覧をその説明は以下にあります。  
 [[OriginalPluginFiles]]（ファイル一覧）  
   
-### DB 定義の作成（DB 定義の生成）
+### DB 定義の作成（Migrationファイルの作成）
   
 --- Migration でDB 定義の生成（オプションプラグイン用）
   
