@@ -309,3 +309,16 @@ WSL でコマンドを実行して時刻を合わせる
 ``` bash
 sudo hwclock --hctosys`
 ```
+
+## エラー対応：`Allowed memory size of xxx bytes exhausted (tried to allocate xxx bytes)`エラー
+
+### 対応
+
+- コンテナ内でphp.iniの以下を変更
+```
+vi /usr/local/etc/php/php.ini
+
+memory_limit = 512M
+```
+
+- コンテナ再起動
