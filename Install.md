@@ -41,7 +41,7 @@ $ yum install -y php74 php74-php php74-php-mysql php74-php-php-mysqlnd php74-php
     * mod_rewrite
   * git
   * composer
-  * MySQL 5.7 or later(MySQL5.7以上) or Maria DB(MySQL5.7以上相当)
+  * MySQL 8.0 or later(MySQL8.0以上) or Maria DB(MySQL8.0以上相当)
 
 ## Option
 
