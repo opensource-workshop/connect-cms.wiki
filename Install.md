@@ -26,7 +26,7 @@ Linux等へのインストール、root権限ある場合
 
 # Requirements(必要なツール等)
 
-  * PHP7.4 or later(PHP7.4以上) ※ 2024-02時点で、PHP8.1 は動作します。  
+  * PHP7.4以上、PHP8.1以下  
     * PHP本体以外にPHP拡張モジュールのインストールも必要です。
     * Connect-CMSは「Laravel ver8.X」を採用（2022年9月時点）しており、必要なPHP拡張モジュールはLaravelの要求に依存します。
         * https://laravel.com/docs/8.x#server-requirements
