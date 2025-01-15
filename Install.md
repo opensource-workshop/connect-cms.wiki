@@ -26,7 +26,7 @@ Linux等へのインストール、root権限ある場合
 
 # Requirements(必要なツール等)
 
-  * PHP7.3 or later(PHP7.3以上) ※ 2024-02時点で、PHP8.1 は動作します。  
+  * PHP7.4 or later(PHP7.4以上) ※ 2024-02時点で、PHP8.1 は動作します。  
     * PHP本体以外にPHP拡張モジュールのインストールも必要です。
     * Connect-CMSは「Laravel ver8.X」を採用（2022年9月時点）しており、必要なPHP拡張モジュールはLaravelの要求に依存します。
         * https://laravel.com/docs/8.x#server-requirements
@@ -34,7 +34,7 @@ Linux等へのインストール、root権限ある場合
         * GD (wysiwygの画像リサイズ、画像の傾き自動修正、[フォームの画像認証](https://github.com/mewebstudio/captcha/blob/master/composer.json))
 ```
 （インストールコマンド例）
-$ yum install -y php73 php73-php php73-php-mysql php73-php-php-mysqlnd php73-php-bcmath php73-php-ctype php73-php-json php73-php-mbstring php73-php-openssl php73-php-PDO php73-php-tokenizer php73-php-xml gcc
+$ yum install -y php74 php74-php php74-php-mysql php74-php-php-mysqlnd php74-php-bcmath php74-php-ctype php74-php-json php74-php-mbstring php74-php-openssl php74-php-PDO php74-php-tokenizer php74-php-xml gcc
 ```
 
   * Apache ※後述の設定例はApache2.4を前提
