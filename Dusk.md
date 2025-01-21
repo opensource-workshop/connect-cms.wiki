@@ -1,4 +1,4 @@
-# How to test
+# How to browser test
 
 ## 本番環境にDuskをインストールしてはいけません
 
