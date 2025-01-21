@@ -117,6 +117,9 @@ php artisan dusk tests\Browser\Manage\IndexManageTest.php
 
 ・Linuxの場合
 php artisan dusk tests/Browser/Manage/IndexManageTest.php
+
+・Linux＋Dockerの場合
+APP_ENV=local php artisan dusk tests/Browser/Manage/IndexManageTest.php
 ```
 ※ スクリーンショットの保存先<br>
 `tests\Browser\screenshots`<br />
