@@ -190,11 +190,32 @@ bash /var/www/html/connect-cms/docker/app/setup.sh
 
 下記作業が必要です。
 
+1. Duskの準備
 1. docker-compose.yml の修正、ビルド
 1. .env と .env.dusk.local の修正
 1. tests/DuskTestCase.php の修正
-1. テストDB作成
 1. Dusk実行
+
+### Duskの準備
+
+[Duskの準備](https://github.com/opensource-workshop/connect-cms/wiki/Dusk#準備) を参照して準備を行う。<br>
+マイグレーション等の実行は、コンテナ内から行う。<br>
+<br>
+参考：(コンテナ外から) appコンテナに入る<br>
+
+```shell
+docker exec -it app bash
+```
+
+参考：(コンテナ内) マイグレーション等を実行する例
+
+```shell
+### (connect-cmsディレクトリに移動してから)
+cd /var/www/html/connect-cms
+
+### (php artisanコマンドを実行する)
+php artisan migrate --env=dusk.local
+```
 
 ### docker-compose.yml の修正、ビルド
 
@@ -275,7 +296,7 @@ DB_PORT=3306
 # DB_DATABASE=$DB_DATABASE     # ←コメントアウト
 # DB_USERNAME=$DB_USERNAME     # ←コメントアウト
 # DB_PASSWORD=$DB_PASSWORD     # ←コメントアウト
-DB_DATABASE=cms_test           # ←追記（任意のテストDB名）
+DB_DATABASE=test               # ←追記（任意のテストDB名）
 DB_USERNAME=root               # ←追記
 DB_PASSWORD=hogehoge           # ←追記
 ```
@@ -306,10 +327,8 @@ DB_PASSWORD=hogehoge           # ←追記
 ```
 </details>
 
-### テストDB作成
 
-* テストDB `cms_test` を作成
-* コンテナ内でマイグレーション等を実行
+### Dusk実行
 
 (コンテナ外から) appコンテナに入る
 
@@ -317,26 +336,18 @@ DB_PASSWORD=hogehoge           # ←追記
 docker exec -it app bash
 ```
 
-(コンテナ内) マイグレーション等を実行
-
-```shell
-cd /var/www/html/connect-cms
-
-php artisan optimize:clear
-php artisan migrate --env=dusk.local
-php artisan db:seed --env=dusk.local
-php artisan db:seed --env=dusk.local --class=DefaultReservationsTableSeeder
-```
-
-### Dusk実行
-
 (コンテナ内) Dusk実行
 
 ```shell
 cd /var/www/html/connect-cms
 
+### Linux+Dockerの場合
 APP_ENV=local php artisan dusk tests/Browser/Manage/IndexManageTest.php
 ```
+
+#### 参考リンク
+
+* [Laravel Dusk+Dockerでブラウザテスト環境を作る](https://qiita.com/ryo3110/items/9a67267871d291d0e2a7)
 
 # DB情報
 
