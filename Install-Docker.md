@@ -201,19 +201,19 @@ bash /var/www/html/connect-cms/docker/app/setup.sh
 [Duskの準備](https://github.com/opensource-workshop/connect-cms/wiki/Dusk#準備) を参照して準備を行う。<br>
 マイグレーション等の実行は、コンテナ内から行う。<br>
 <br>
-参考：(コンテナ外から) appコンテナに入る<br>
+※ 参考：(コンテナ外から) appコンテナに入る<br>
 
 ```shell
 docker exec -it app bash
 ```
 
-参考：(コンテナ内) マイグレーション等を実行する例
+※ 参考：(コンテナ内) マイグレーション等を実行する例
 
 ```shell
-### (connect-cmsディレクトリに移動してから)
+### (connect-cmsディレクトリに移動すると)
 cd /var/www/html/connect-cms
 
-### (php artisanコマンドを実行する)
+### (php artisanコマンドを実行できる)
 php artisan migrate --env=dusk.local
 ```
 
