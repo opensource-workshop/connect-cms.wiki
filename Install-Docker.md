@@ -186,6 +186,158 @@ bash /var/www/html/connect-cms/docker/app/setup.sh
 
 これでphpが切り替わりました。
 
+## DuskテストをDockerで行う場合
+
+下記作業が必要です。
+
+1. docker-compose.yml の修正、ビルド
+1. .env と .env.dusk.local の修正
+1. tests/DuskTestCase.php の修正
+1. テストDB作成
+1. Dusk実行
+
+### docker-compose.yml の修正、ビルド
+
+<details>
+<summary>docker-compose.yml 修正内容</summary>
+
+```yml
+services:
+    app:
+        container_name: app
+        build: ./docker/app
+        volumes:
+            - .:/var/www/html/connect-cms
+        ports:
+            - 80:80
+        environment:
+            # DB_USERNAME: JohnDoe   # ←コメントアウト。Dusk実行＞.env自動切り替わり時の値を反映させるため
+            # DB_PASSWORD: foobar    # ←コメントアウト。同上
+            # DB_DATABASE: connect   # ←コメントアウト。同上
+            TZ: 'Asia/Tokyo'
+#
+# (省略)
+#
+# （↓最下部に追記）
+    selenium:
+        container_name: selenium
+        image: selenium/standalone-chrome-debug
+        ports:
+          - 4444:4444
+        depends_on:
+          - app
+        privileged: true
+```
+</details>
+
+#### コンテナのビルド
+
+コンテナ外で操作
+
+```shell
+### ビルド
+docker-compose build
+
+### 起動
+docker-compose up -d
+```
+
+## .env と .env.dusk.local の修正
+
+<details>
+<summary>.env 修正内容</summary>
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=db
+DB_PORT=3306
+# DB_DATABASE=$DB_DATABASE     # ←コメントアウト
+# DB_USERNAME=$DB_USERNAME     # ←コメントアウト
+# DB_PASSWORD=$DB_PASSWORD     # ←コメントアウト
+DB_DATABASE=connect            # ←追記
+DB_USERNAME=JohnDoe            # ←追記
+DB_PASSWORD=foobar             # ←追記
+```
+</details>
+
+<details>
+<summary>.env.dusk.local 修正内容</summary>
+
+```env
+# APP_URL=http://localhost     # ←コメントアウト
+APP_URL=http://app             # ←追記 (appはコンテナ内から見えるコンテナ名)
+#
+# (省略)
+#
+DB_CONNECTION=mysql
+DB_HOST=db
+DB_PORT=3306
+# DB_DATABASE=$DB_DATABASE     # ←コメントアウト
+# DB_USERNAME=$DB_USERNAME     # ←コメントアウト
+# DB_PASSWORD=$DB_PASSWORD     # ←コメントアウト
+DB_DATABASE=cms_test           # ←追記（任意のテストDB名）
+DB_USERNAME=root               # ←追記
+DB_PASSWORD=hogehoge           # ←追記
+```
+</details>
+
+### tests/DuskTestCase.php の修正
+
+<details>
+<summary>tests/DuskTestCase.php 修正内容</summary>
+
+```php
+    protected function driver()
+    {
+        $options = (new ChromeOptions)->addArguments([
+            '--disable-gpu',
+            '--headless',
+            '--window-size=1920,1080',
+        ]);
+
+        return RemoteWebDriver::create(
+            // $_ENV['DUSK_DRIVER_URL'] ?? 'http://localhost:9515',  // ← コメントアウト
+            'http://selenium:4444/wd/hub',                           // ← 追記
+            DesiredCapabilities::chrome()->setCapability(
+                ChromeOptions::CAPABILITY, $options
+            )
+        );
+    }
+```
+</details>
+
+### テストDB作成
+
+* テストDB `cms_test` を作成
+* コンテナ内でマイグレーション等を実行
+
+(コンテナ外から) appコンテナに入る
+
+```shell
+docker exec -it app bash
+```
+
+(コンテナ内) マイグレーション等を実行
+
+```shell
+cd /var/www/html/connect-cms
+
+php artisan optimize:clear
+php artisan migrate --env=dusk.local
+php artisan db:seed --env=dusk.local
+php artisan db:seed --env=dusk.local --class=DefaultReservationsTableSeeder
+```
+
+### Dusk実行
+
+(コンテナ内) Dusk実行
+
+```shell
+cd /var/www/html/connect-cms
+
+APP_ENV=local php artisan dusk tests/Browser/Manage/IndexManageTest.php
+```
+
 # DB情報
 
 * [docker-compose.yml](https://github.com/opensource-workshop/connect-cms/blob/master/docker-compose.yml) 参照
