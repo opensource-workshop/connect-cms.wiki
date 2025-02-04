@@ -325,7 +325,7 @@ public function save($request, $page_id, $frame_id, $post_id = null)
             'content' => $request->content,
         ],
     );
-    // 登録後はリダイレクトして編集ページを開く。
+    // 登録後はリダイレクトして一覧ページを開く。
     return new Collection(['redirect_path' => url('/') . "/plugin/samples/index/" . $page_id . "/" . $frame_id . "/" . $post->id . "#frame-" . $frame_id]);
 }
 ```
