@@ -1,5 +1,5 @@
 ### 記事登録画面テンプレート
-```
+```blade
 {{--
  * 記事登録画面テンプレート
  *
@@ -11,18 +11,18 @@
 ```
 * core.cms_frame_base を継承することで、表の画面の共通部分が表示されます。
 
-```
+```blade
 @section("plugin_contents_$frame->id")
 ```
 * メイン部分をsection で囲む。これで、継承している共通部分に埋め込まれる。
 
-```
+```blade
 {{-- 共通エラーメッセージ 呼び出し --}}
 @include('plugins.common.errors_form_line')
 ```
 * エラーメッセージの表示は上記の共通部品を使用します。
 
-```
+```blade
 {{-- 投稿用フォーム --}}
 @if (empty($post->id))
     <form action="{{url('/')}}/redirect/plugin/samples/save/{{$page->id}}/{{$frame_id}}#frame-{{$frame->id}}" method="POST" class="" name="form_post{{$frame_id}}">
@@ -36,7 +36,7 @@
 * HTML の form 定義は登録時と変更時で分けます。変更時は記事のID（post->id）まで指定します。
 * CSRF対策は{{ csrf_field() }}でトークンが挿入されます。
 
-```
+```blade
     <div class="form-group row">
         <label class="col-md-2 control-label text-md-right">タイトル <label class="badge badge-danger">必須</label></label>
         <div class="col-md-10">
@@ -47,7 +47,7 @@
 ```
 * タイトルの入力エリア。
 
-```
+```blade
     <div class="form-group row">
         <label class="col-md-2 control-label text-md-right">説明</label>
         <div class="col-md-10">
@@ -58,7 +58,7 @@
 ```
 * 記事の入力エリア
 
-```
+```blade
     <div class="form-group">
         <div class="row">
             @if (empty($post->id))
@@ -96,7 +96,7 @@
 ```
 * 各ボタンの配置
 
-```
+```blade
 <div id="collapse{{$frame_id}}" class="collapse">
     <div class="card border-danger">
         <div class="card-body">
@@ -117,7 +117,7 @@
 ```
 * 確認用削除ボタン
 
-```
+```blade
 @endsection
 ```
 * section の終わり。
