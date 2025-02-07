@@ -1,5 +1,5 @@
 ### Sample.php（プラグイン・バケツ モデル）
-```
+```php
 <?php
 
 namespace App\ModelsOption\User\Samples;
