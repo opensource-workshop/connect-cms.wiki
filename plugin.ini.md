@@ -1,5 +1,5 @@
 ### plugin.ini（プラグイン定義ファイル）
-```
+```ini
 [plugin_base]
 plugin_name_full = "サンプル"
 ```
