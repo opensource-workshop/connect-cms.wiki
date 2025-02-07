@@ -148,7 +148,6 @@ default ディレクトリの作成
   
 * bucket.blade.php
 * edit.blade.php
-* empty_bucket.blade.php
 * index.blade.php
 * list_buckets.blade.php
 * show.blade.php
