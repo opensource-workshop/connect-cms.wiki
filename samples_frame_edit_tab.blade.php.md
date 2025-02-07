@@ -36,6 +36,6 @@
 @endif
 ```
 * 編集画面のタブを定義します。
-* ※ 最新版はオプションリポジトリを参照してください。
+* 最新版はオプションリポジトリを参照してください。
   * https://github.com/opensource-workshop/connect-cms_option/blob/master/resources/views/plugins_option/user/samples/samples_frame_edit_tab.blade.php
 
