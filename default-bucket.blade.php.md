@@ -1,5 +1,5 @@
 ### バケツ編集画面テンプレート
-```
+```blade
 {{--
  * バケツ編集画面テンプレート
  *
@@ -11,7 +11,7 @@
 ```
 * core.cms_frame_base_setting を継承することで、設定画面の共通部分が表示されます。
 
-```
+```blade
 @section("core.cms_frame_edit_tab_$frame->id")
     {{-- プラグイン側のフレームメニュー --}}
     @include('plugins_option.user.samples.samples_frame_edit_tab')
@@ -19,18 +19,18 @@
 ```
 * 編集画面のタブメニュー
 
-```
+```blade
 @section("plugin_setting_$frame->id")
 ```
 * メイン部分をsection で囲む。これで、継承している共通部分に埋め込まれる。
 
-```
+```blade
 {{-- 共通エラーメッセージ 呼び出し --}}
 @include('plugins.common.errors_form_line')
 ```
 * エラーメッセージの表示は上記の共通部品を使用します。
 
-```
+```blade
 @if (empty($sample->id) && $action != 'createBuckets')
     <div class="alert alert-warning">
         <i class="fas fa-exclamation-circle"></i> {{ __('messages.empty_bucket_setting', ['plugin_name' => 'サンプル']) }}
@@ -38,7 +38,7 @@
 ```
 * プラグイン・バケツが登録されていない場合は、上記でバケツの登録を促して、以下は表示しません。
 
-```
+```blade
 @else
     <div class="alert alert-info">
         <i class="fas fa-exclamation-circle"></i>
@@ -51,7 +51,7 @@
 ```
 * 画面は登録・変更と共通で使用するので、メッセージは条件判定して表示します。
 
-```
+```blade
     @if (empty($sample->id))
     <form action="{{url('/')}}/redirect/plugin/samples/saveBuckets/{{$page->id}}/{{$frame_id}}#frame-{{$frame->id}}" method="POST">
         <input type="hidden" name="redirect_path" value="{{url('/')}}/plugin/samples/createBuckets/{{$page->id}}/{{$frame_id}}#frame-{{$frame_id}}">
@@ -62,12 +62,12 @@
 ```
 * HTML の form 定義は登録時と変更時で分けます。変更時は記事のID（post_id）まで指定します。
 
-```
+```blade
         {{ csrf_field() }}
 ```
 * CSRF対策
 
-```
+```blade
         <div class="form-group row">
             <label class="{{$frame->getSettingLabelClass()}}">バケツ名 <label class="badge badge-danger">必須</label></label>
             <div class="{{$frame->getSettingInputClass()}}">
@@ -81,7 +81,7 @@
 * old 関数はLaravel のものです。
 * 項目のエラー表示は共通処理の plugins.common.errors_inline をinclude して使います。
 
-```
+```blade
         {{-- Submitボタン --}}
         <div class="form-group text-center">
             <div class="row">
@@ -103,7 +103,7 @@
 ```
 * キャンセル、登録 or 変更ボタンの表示
 
-```
+```blade
                 {{-- 既存サンプルの場合は削除処理のボタンも表示 --}}
                 @if (!empty($sample->id))
                 <div class="col-3 text-right">
@@ -118,7 +118,7 @@
 ```
 * 削除ボタン
 
-```
+```blade
     <div id="collapse{{$frame->id}}" class="collapse">
         <div class="card border-danger">
             <div class="card-body">
