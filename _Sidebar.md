@@ -56,7 +56,6 @@
   * [[card/template.ini]]
   * [[default/bucket.blade.php]]
   * [[default/edit.blade.php]]
-  * [[default/empty_bucket.blade.php]]
   * [[default/index.blade.php]]
   * [[default/list_buckets.blade.php]]
   * [[default/show.blade.php]]
