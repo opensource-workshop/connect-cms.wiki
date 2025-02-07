@@ -53,16 +53,16 @@ Created Migration: YYYY_MM_DD_HHiiss_create_sample_posts_table
 ### DB 定義の作成（Migration ファイルの修正）   
 #### samples テーブル  
 * 必要なカラムの追加    
-```
+```php
 $table->integer('bucket_id');  
 $table->string('bucket_name', 255)->comment('バケツ名');  
 ```  
 * 標準のtimestamps()を削除  
-```
+```php
 //$table->timestamps();  
 ```  
 * Connect-CMSのテーブルサフィックスを追加    
-```
+```php
 $table->integer('created_id')->nullable();  
 $table->string('created_name', 255)->nullable();  
 $table->timestamp('created_at')->nullable();  
@@ -75,17 +75,17 @@ $table->timestamp('deleted_at')->nullable();
 ```
 #### sample_posts テーブル  
 * 必要なカラムの追加    
-```
+```php
 $table->integer('sample_id');
 $table->string('title', 255)->comment('タイトル');
 $table->text('content')->nullable()->comment('内容');  
 ```  
 * 標準のtimestamps()を削除  
-```
+```php
 //$table->timestamps();  
 ```  
 * Connect-CMSのテーブルサフィックスを追加    
-```
+```php
 $table->integer('created_id')->nullable();  
 $table->string('created_name', 255)->nullable();  
 $table->timestamp('created_at')->nullable();  
