@@ -106,3 +106,7 @@
 </tr>
 </tbody>
 </table>
+
+* 各ファイルの最新版はオプションリポジトリを参照してください。
+  * https://github.com/opensource-workshop/connect-cms_option/
+
