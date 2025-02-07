@@ -140,7 +140,7 @@
 ```
 * 削除の再確認用ボタン
 
-```
+```blade
 @endsection
 ```
 * section の終わり。
