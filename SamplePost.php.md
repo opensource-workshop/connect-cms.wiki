@@ -1,5 +1,5 @@
 ### SamplePost.php（記事 モデル）
-```
+```php
 <?php
 
 namespace App\ModelsOption\User\Samples;
