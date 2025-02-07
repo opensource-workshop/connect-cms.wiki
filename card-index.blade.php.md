@@ -54,5 +54,7 @@
     @endif
 @endsection
 ```
+* 同一のプラグインが複数の見た目（つまり「テンプレート」）を持つことができます。
+  * ここでは card テンプレートを定義しています。
 * default 以外のテンプレートは、default を上書きするもののみ、作成することで使用できます。
 * plugins.common.user_paginate の include でページネータが表示されます。
