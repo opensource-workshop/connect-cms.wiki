@@ -1,5 +1,5 @@
 ### サンプル記事・テーブル
-```
+```php
 <?php
 
 use Illuminate\Database\Migrations\Migration;
