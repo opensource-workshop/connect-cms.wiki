@@ -86,11 +86,6 @@
 </tr>
 <tr>
   <td align="left">　</td>
-  <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-empty_bucket.blade.php">empty_bucket.blade.php</a></td>
-  <td align="left">バケツなし画面テンプレート</td>
-</tr>
-<tr>
-  <td align="left">　</td>
   <td align="left"><a href="https://github.com/opensource-workshop/connect-cms/wiki/default-index.blade.php">index.blade.php</a></td>
   <td align="left">デフォルト・テンプレート</td>
 </tr>
