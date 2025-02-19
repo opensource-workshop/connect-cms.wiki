@@ -485,3 +485,116 @@ memory_limit = 512M
 ```
 
 - コンテナ再起動
+
+## エラー対応：npm run prod実行時のPermission denied対応
+
+### 対応
+
+#### npm コマンドの有効化
+
+[Connect-CMS/docker/app/Dockerfile](https://github.com/opensource-workshop/connect-cms/blob/master/docker/app/Dockerfile)
+```Dockerfile
+RUN apt-get update \
+&& apt-get install -y \
+git \
+zip \
+unzip \
+vim \    # ←末尾\追加
+nodejs \ # ←追記
+npm      # ←追記
+```
+
+#### コンテナ再作成
+
+``` bash
+# appコンテナからログアウト後
+
+docker-compose down
+docker-compose build
+docker-compose up -d
+
+# appコンテナにログイン
+docker exec -it app bash
+```
+
+#### コンテナ内でコマンド実行
+
+```shell
+# キャッシュフォルダを指定する
+npm config set cache /tmp --global
+
+# node_modules をフォルダごと削除
+cd /var/www/html/connect-cms/
+rm -rd ./node_modules
+
+# 依存パッケージを再インストール 
+npm install
+
+npm run prod
+```
+
+### エラー1 [Error: EACCES: permission denied, scandir '/root/.npm/_logs']
+
+```shell
+root@2fa0658c3496:/var/www/html/connect-cms# npm run prod
+
+> prod
+> npm run production
+
+glob error [Error: EACCES: permission denied, scandir '/root/.npm/_logs'] {
+  errno: -13,
+  code: 'EACCES',
+  syscall: 'scandir',
+  path: '/root/.npm/_logs'
+}
+
+> production
+> mix --production
+
+sh: 1: mix: Permission denied
+npm ERR! code 126
+npm ERR! path /var/www/html/connect-cms
+npm ERR! command failed
+npm ERR! command sh -c mix --production
+npm ERR! code 126
+npm ERR! path /var/www/html/connect-cms
+npm ERR! command failed
+npm ERR! command sh -c npm run production
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /root/.npm/_logs/2025-02-19T06_37_11_680Z-debug.log
+```
+
+### エラー2 sh: 1: mix: Permission denied
+
+```shell
+root@2fa0658c3496:/var/www/html/connect-cms# npm run prod
+
+> prod
+> npm run production
+
+
+> production
+> mix --production
+
+sh: 1: mix: Permission denied
+npm ERR! code 126
+npm ERR! path /var/www/html/connect-cms
+npm ERR! command failed
+npm ERR! command sh -c mix --production
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /tmp/_logs/2025-02-19T06_43_25_281Z-debug.log
+npm ERR! code 126
+npm ERR! path /var/www/html/connect-cms
+npm ERR! command failed
+npm ERR! command sh -c npm run production
+
+npm ERR! A complete log of this run can be found in:
+npm ERR!     /tmp/_logs/2025-02-19T06_43_25_299Z-debug.log
+```
+
+#### 情報源
+
+* [【解決】Typescript(Node.js)でビルドエラー "Permission denied ubuntu"](https://inno-tech-life.com/dev/js/ts-error-permission-denied/)
+    * > 原因としては、npm install したときのユーザー と ビルドしたユーザーが異なる場合に起きます。
