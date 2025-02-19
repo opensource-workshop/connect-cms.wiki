@@ -502,6 +502,14 @@ unzip \
 vim \    # ←末尾\追加
 nodejs \ # ←追記
 npm      # ←追記
+
+# （以下追記）
+# npm アップデート
+RUN npm install -g n && n stable
+RUN npm install -g npm@latest
+
+# npm run prod Permission denied対策
+RUN npm config set cache /tmp --global
 ```
 
 #### コンテナ再作成
@@ -520,10 +528,7 @@ docker exec -it app bash
 #### コンテナ内でコマンド実行
 
 ```shell
-# キャッシュフォルダを指定する
-npm config set cache /tmp --global
-
-# node_modules をフォルダごと削除
+# （※ 既にあれば一度 node_modules をフォルダごと削除）
 cd /var/www/html/connect-cms/
 rm -rd ./node_modules
 
