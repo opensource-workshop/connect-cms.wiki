@@ -45,8 +45,8 @@ npm install popper.js@1.15.0 --save-dev
 ## 関連ページ
 
 * [[package.json]]
+  * [[package.json#参考composerとnpmのバージョニング]]
 * [[package‐lock.json]]
-* [[Composer#参考composerとnpmのバージョニング]]
 
 ## 情報源
 
