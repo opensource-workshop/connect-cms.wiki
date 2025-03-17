@@ -30,37 +30,54 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * https://fontawesome.com/icons/save?f=classic&s=regular
 
 ## Delete confirm（削除確認）  
-* `<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
+
+* fontawesome6.x
+  * `<button type="button" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i> 削除</button>`  
+* fontawesome5.x
+  * `<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
 [https://fontawesome.com/icons/trash-alt?style=solid](https://fontawesome.com/icons/trash-alt?style=solid)  
 
 ## Edit（編集）  
 
-* `<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
-https://fontawesome.com/icons/save?f=classic&s=regular
+* fontawesome5.x
+  * `<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
+* https://fontawesome.com/icons/save?f=classic&s=regular
 
 ## Send（登録）  
-* `<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
-[https://fontawesome.com/icons/facebook-messenger?style=brands](https://fontawesome.com/icons/facebook-messenger?style=brands)
+
+* fontawesome5.x
+  * `<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
+* [https://fontawesome.com/icons/facebook-messenger?style=brands](https://fontawesome.com/icons/facebook-messenger?style=brands)
 
 ## Information（通知）  
-* `<div class="alert alert-info"><i class="fas fa-exclamation-circle"></i>ブログ設定を変更します。</div>`  
-[https://fontawesome.com/icons/exclamation-circle?style=solid](https://fontawesome.com/icons/exclamation-circle?style=solid)  
+
+* fontawesome5.x
+  * `<div class="alert alert-info"><i class="fas fa-exclamation-circle"></i>ブログ設定を変更します。</div>`  
+* [https://fontawesome.com/icons/exclamation-circle?style=solid](https://fontawesome.com/icons/exclamation-circle?style=solid)  
 
 ## Add（追加）  
-* `<i class="fas fa-plus"></i> <span class="d-none d-sm-inline">選択肢追加</span>`  
-[https://fontawesome.com/icons/plus?style=solid](https://fontawesome.com/icons/plus?style=solid)  
+
+* fontawesome5.x
+  * `<i class="fas fa-plus"></i> <span class="d-none d-sm-inline">選択肢追加</span>`  
+* [https://fontawesome.com/icons/plus?style=solid](https://fontawesome.com/icons/plus?style=solid)  
 
 ## List（一覧）  
-* `<i class="fas fa-list"></i> 一覧へ戻る`  
-[https://fontawesome.com/icons/list?style=solid](https://fontawesome.com/icons/list?style=solid)  
+
+* fontawesome5.x
+  * `<i class="fas fa-list"></i> 一覧へ戻る`  
+* [https://fontawesome.com/icons/list?style=solid](https://fontawesome.com/icons/list?style=solid)  
   
-## Download（ダウンロード）  
-* `<i class="fas fa-file-download"></i>`  
-[https://fontawesome.com/icons/file-download?style=solid](https://fontawesome.com/icons/file-download?style=solid)  
+## Download（ダウンロード） 
+
+* fontawesome5.x
+  * `<i class="fas fa-file-download"></i>`  
+* [https://fontawesome.com/icons/file-download?style=solid](https://fontawesome.com/icons/file-download?style=solid)  
   
 ## Error（エラー）  
-* `<i class="fas fa-exclamation-triangle"></i>`  
-[https://fontawesome.com/icons/exclamation-triangle?style=solid](https://fontawesome.com/icons/exclamation-triangle?style=solid)  
+
+* fontawesome5.x
+  * `<i class="fas fa-exclamation-triangle"></i>`  
+* [https://fontawesome.com/icons/exclamation-triangle?style=solid](https://fontawesome.com/icons/exclamation-triangle?style=solid)  
   
 # All Icons
 
