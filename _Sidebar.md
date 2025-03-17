@@ -23,7 +23,7 @@
 * Design
   * [[Theme（テーマ）]]
     * [[Sass]]
-  * [[Font-Icon]]
+  * [[Font-Icon]]（アイコン）
   * [[Button（ボタン）]]
   * [[Display of input error]]（入力エラーの表示）
 * Multi Language
