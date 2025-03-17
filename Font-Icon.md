@@ -14,20 +14,28 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 ## Cancel（キャンセル）
 
-* `<button type="button" class="btn btn-secondary"><i class="fa-solid fa-xmark"></i> キャンセル</button>`  
-[https://fontawesome.com/icons/times?style=solid](https://fontawesome.com/icons/times?style=solid)  
+* fontawesome6.x
+  * `<button type="button" class="btn btn-secondary"><i class="fa-solid fa-xmark"></i> キャンセル</button>`  
+* fontawesome5.x
+  * `<button type="button" class="btn btn-secondary"><i class="fas fa-times"></i> キャンセル</button>`
+* [https://fontawesome.com/icons/times?style=solid](https://fontawesome.com/icons/times?style=solid)  
 
 ## Temporary save（一時保存）  
-* `<button type="button" class="btn btn-info"><i class="far fa-save"></i> 一時保存</button>`  
-[https://fontawesome.com/icons/save?style=regular](https://fontawesome.com/icons/save?style=regular)  
+
+* fontawesome6.x
+  * `<button type="button" class="btn btn-info"><i class="fa-regular fa-floppy-disk"></i> 一時保存</button>`  
+* fontawesome5.x
+  * `<button type="button" class="btn btn-info"><i class="far fa-save"></i> 一時保存</button>`  
+* https://fontawesome.com/icons/save?f=classic&s=regular
 
 ## Delete confirm（削除確認）  
 * `<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
 [https://fontawesome.com/icons/trash-alt?style=solid](https://fontawesome.com/icons/trash-alt?style=solid)  
 
 ## Edit（編集）  
+
 * `<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
-[https://fontawesome.com/icons/edit?style=regular](https://fontawesome.com/icons/edit?style=regular)  
+https://fontawesome.com/icons/save?f=classic&s=regular
 
 ## Send（登録）  
 * `<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
