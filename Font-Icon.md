@@ -56,12 +56,16 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 ## Information（通知）  
 
+* fontawesome6.x
+  * `<div class="alert alert-info"><i class="fa-solid fa-circle-exclamation"></i>ブログ設定を変更します。</div>`  
 * fontawesome5.x
   * `<div class="alert alert-info"><i class="fas fa-exclamation-circle"></i>ブログ設定を変更します。</div>`  
 * https://fontawesome.com/icons/exclamation-circle?s=solid
 
 ## Add（追加）  
 
+* fontawesome6.x
+  * `<i class="fa-solid fa-plus"></i> <span class="d-none d-sm-inline">選択肢追加</span>`  
 * fontawesome5.x
   * `<i class="fas fa-plus"></i> <span class="d-none d-sm-inline">選択肢追加</span>`  
 * https://fontawesome.com/icons/plus?s=solid
