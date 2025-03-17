@@ -50,7 +50,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * fontawesome6.x
   * なし
 * fontawesome5.x
-  * `<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
+  * `<button class="btn btn-primary" type="button"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
 * https://fontawesome.com/icons/facebook-messenger?s=brands
 * [Connect-CMSの使用箇所「facebook-messenger」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms%20facebook-messenger&type=code)
 
