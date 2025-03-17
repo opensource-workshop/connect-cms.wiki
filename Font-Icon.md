@@ -84,6 +84,8 @@
 ### Download（ダウンロード） 
 
 * ボタン表示
+* fontawesome6.x
+  * `<i class="fa-solid fa-file-arrow-down"></i> ダウンロード`  
 * fontawesome5.x
   * `<i class="fas fa-file-download"></i> ダウンロード`  
 * https://fontawesome.com/icons/file-download?s=solid
@@ -102,6 +104,8 @@
 ### Error（エラー）  
 
 * メッセージ表示
+* fontawesome6.x
+  * `<i class="fa-solid fa-triangle-exclamation"></i> 500 internal server error. （システムでエラーが発生しました）`  
 * fontawesome5.x
   * `<i class="fas fa-exclamation-triangle"></i> 500 internal server error. （システムでエラーが発生しました）`  
 * https://fontawesome.com/icons/exclamation-triangle?s=solid
