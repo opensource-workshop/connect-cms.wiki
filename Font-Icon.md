@@ -51,7 +51,7 @@
   * `<i class="far fa-edit"></i> 編集`  
 * https://fontawesome.com/icons/edit?f=classic&s=regular
 
-### Send（登録）  
+### Send（確認画面へ）  
 
 * ボタン表示
 * fontawesome6.x
@@ -61,10 +61,9 @@
 * https://fontawesome.com/icons/facebook-messenger?s=brands
 * [Connect-CMSの使用箇所「facebook-messenger」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms%20facebook-messenger&type=code)
 
-### Add（追加）  
+### Add options（選択肢追加）  
 
 * ボタン表示
-  * ex. Add（選択肢追加の際に使用）
 * fontawesome6.x
   * `<i class="fa-solid fa-plus"></i> <span class="d-none d-sm-inline">追加</span>`  
 * fontawesome5.x
@@ -86,7 +85,7 @@
 
 * ボタン表示
 * fontawesome5.x
-  * `<i class="fas fa-file-download"></i>`  
+  * `<i class="fas fa-file-download"></i> ダウンロード`  
 * https://fontawesome.com/icons/file-download?s=solid
 
 ## メッセージ表示
@@ -104,9 +103,10 @@
 
 * メッセージ表示
 * fontawesome5.x
-  * `<i class="fas fa-exclamation-triangle"></i>`  
+  * `<i class="fas fa-exclamation-triangle"></i> 500 internal server error. （システムでエラーが発生しました）`  
 * https://fontawesome.com/icons/exclamation-triangle?s=solid
-  
+* [Connect-CMSの使用箇所「fa-exclamation-triangle」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms+fa-exclamation-triangle&type=code)
+
 # All Icons
 
 * https://fontawesome.com/search
