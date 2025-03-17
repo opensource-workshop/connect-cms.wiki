@@ -1,4 +1,4 @@
-### Font icon used（使用するフォントアイコン）  
+# Font icon used（使用するフォントアイコン）  
 
 * Commit changes（変更の確定）  
 `<button type="submit" class="btn btn-primary"><i class="fas fa-check"></i> 変更確定</button>`  
@@ -48,10 +48,10 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * unicode）  
 [https://fontawesome.com/cheatsheet?from=io](https://fontawesome.com/cheatsheet?from=io)  
 
-## Connect-cms lib path
+# Connect-cms lib path
 
-[public/fontawesome](https://github.com/opensource-workshop/connect-cms/tree/master/public/fontawesome)
+* [public/css/app.css](https://github.com/opensource-workshop/connect-cms/tree/master/public/css/app.css)
 
-## lib
+# 参考リンク
 
-Font Awesome Free 5.12.0 by @fontawesome - https://fontawesome.com
+* https://fontawesome.com
