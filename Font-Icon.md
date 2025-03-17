@@ -75,9 +75,12 @@ ex. Add（選択肢追加の際に使用）
 
 ## List（一覧）  
 
+* fontawesome6.x
+  * `<i class="fa-solid fa-list"></i> 一覧へ`  
 * fontawesome5.x
-  * `<i class="fas fa-list"></i> 一覧へ戻る`  
+  * `<i class="fas fa-list"></i> 一覧へ`  
 * https://fontawesome.com/icons/list?s=solid
+* [Connect-CMSの使用箇所「fa-list」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms%20fa-list&type=code)
   
 ## Download（ダウンロード） 
 
