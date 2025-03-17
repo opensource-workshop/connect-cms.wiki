@@ -6,7 +6,7 @@
 ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 * Cancel（キャンセル）  
-`<button type="button" class="btn btn-secondary"><i class="fas fa-times"></i> キャンセル</button>`  
+`<button type="button" class="btn btn-secondary"><i class="fa-solid fa-xmark"></i> キャンセル</button>`  
 [https://fontawesome.com/icons/times?style=solid](https://fontawesome.com/icons/times?style=solid)  
 
 * Temporary save（一時保存）  
