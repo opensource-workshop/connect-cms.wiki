@@ -69,7 +69,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
   * `<i class="fa-solid fa-plus"></i> <span class="d-none d-sm-inline">追加</span>`  
 * fontawesome5.x
   * `<i class="fas fa-plus"></i> <span class="d-none d-sm-inline">追加</span>`  
-* https://fontawesome.com/icons/plus?s=solid
+* https://fontawesome.com/icons/plus?s=solid<br />
 ex. Add（選択肢追加の際に使用）
 * [Connect-CMSの使用箇所「-plus」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms+-plus&type=code)
 
