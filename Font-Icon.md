@@ -55,3 +55,5 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 # 参考リンク
 
 * https://fontawesome.com
+* [Icons Renamed In Version 6 < What's Changed | Font Awesome Docs](https://docs.fontawesome.com/web/setup/upgrade/whats-changed#icons-renamed-in-version-6)
+
