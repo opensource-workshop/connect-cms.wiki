@@ -10,7 +10,7 @@
   * `<button type="submit" class="btn btn-primary"><i class="fa-solid fa-check"></i> 変更確定</button>`
 * fontawesome5.x
   * `<button type="submit" class="btn btn-primary"><i class="fas fa-check"></i> 変更確定</button>`
-* [https://fontawesome.com/icons/check?style=solid](https://fontawesome.com/icons/check?style=solid)<br />
+* https://fontawesome.com/icons/check?s=solid<br />
 ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 ## Cancel（キャンセル）
@@ -19,7 +19,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
   * `<button type="button" class="btn btn-secondary"><i class="fa-solid fa-xmark"></i> キャンセル</button>`  
 * fontawesome5.x
   * `<button type="button" class="btn btn-secondary"><i class="fas fa-times"></i> キャンセル</button>`
-* [https://fontawesome.com/icons/times?style=solid](https://fontawesome.com/icons/times?style=solid)  
+* https://fontawesome.com/icons/times?s=solid
 
 ## Temporary save（一時保存）  
 
@@ -35,13 +35,15 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
   * `<button type="button" class="btn btn-danger"><i class="fa-solid fa-trash-can"></i> 削除</button>`  
 * fontawesome5.x
   * `<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
-[https://fontawesome.com/icons/trash-alt?style=solid](https://fontawesome.com/icons/trash-alt?style=solid)  
+* https://fontawesome.com/icons/trash-alt?s=solid
 
 ## Edit（編集）  
 
+* fontawesome6.x
+  * `<button class="btn btn-primary btn-sm" type="button"><i class="fa-regular fa-pen-to-square"></i> ブログ設定変更</button>`  
 * fontawesome5.x
   * `<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
-* https://fontawesome.com/icons/save?f=classic&s=regular
+* https://fontawesome.com/icons/edit?f=classic&s=regular
 
 ## Send（登録）  
 
