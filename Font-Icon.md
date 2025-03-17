@@ -1,52 +1,61 @@
 # Font icon used（使用するフォントアイコン）  
 
-* Commit changes（変更の確定）  
-`<button type="submit" class="btn btn-primary"><i class="fas fa-check"></i> 変更確定</button>`  
-[https://fontawesome.com/icons/check?style=solid](https://fontawesome.com/icons/check?style=solid)  
+* fontawesome6.x (> Connect-CMS v1.26.1)
+* fontawesome5.x (<= Connect-CMS v1.26.0)
+
+## Commit changes（変更の確定）  
+
+* fontawesome6.x
+  * `<button type="submit" class="btn btn-primary"><i class="fa-solid fa-check"></i> 変更確定</button>`
+* fontawesome5.x
+  * `<button type="submit" class="btn btn-primary"><i class="fas fa-check"></i> 変更確定</button>`
+* [https://fontawesome.com/icons/check?style=solid](https://fontawesome.com/icons/check?style=solid)<br />
 ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
-* Cancel（キャンセル）  
-`<button type="button" class="btn btn-secondary"><i class="fa-solid fa-xmark"></i> キャンセル</button>`  
+## Cancel（キャンセル）
+
+* `<button type="button" class="btn btn-secondary"><i class="fa-solid fa-xmark"></i> キャンセル</button>`  
 [https://fontawesome.com/icons/times?style=solid](https://fontawesome.com/icons/times?style=solid)  
 
-* Temporary save（一時保存）  
-`<button type="button" class="btn btn-info"><i class="far fa-save"></i> 一時保存</button>`  
+## Temporary save（一時保存）  
+* `<button type="button" class="btn btn-info"><i class="far fa-save"></i> 一時保存</button>`  
 [https://fontawesome.com/icons/save?style=regular](https://fontawesome.com/icons/save?style=regular)  
 
-* Delete confirm（削除確認）  
-`<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
+## Delete confirm（削除確認）  
+* `<button type="button" class="btn btn-danger"><i class="fas fa-trash-alt"></i> 削除</button>`  
 [https://fontawesome.com/icons/trash-alt?style=solid](https://fontawesome.com/icons/trash-alt?style=solid)  
 
-* Edit（編集）  
-`<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
+## Edit（編集）  
+* `<button class="btn btn-primary btn-sm" type="button"><i class="far fa-edit"></i> ブログ設定変更</button>`  
 [https://fontawesome.com/icons/edit?style=regular](https://fontawesome.com/icons/edit?style=regular)  
 
-* Send（登録）  
-`<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
+## Send（登録）  
+* `<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
 [https://fontawesome.com/icons/facebook-messenger?style=brands](https://fontawesome.com/icons/facebook-messenger?style=brands)
 
-* Information（通知）  
-`<div class="alert alert-info"><i class="fas fa-exclamation-circle"></i>ブログ設定を変更します。</div>`  
+## Information（通知）  
+* `<div class="alert alert-info"><i class="fas fa-exclamation-circle"></i>ブログ設定を変更します。</div>`  
 [https://fontawesome.com/icons/exclamation-circle?style=solid](https://fontawesome.com/icons/exclamation-circle?style=solid)  
 
-* Add（追加）  
-`<i class="fas fa-plus"></i> <span class="d-none d-sm-inline">選択肢追加</span>`  
+## Add（追加）  
+* `<i class="fas fa-plus"></i> <span class="d-none d-sm-inline">選択肢追加</span>`  
 [https://fontawesome.com/icons/plus?style=solid](https://fontawesome.com/icons/plus?style=solid)  
 
-* List（一覧）  
-`<i class="fas fa-list"></i> 一覧へ戻る`  
+## List（一覧）  
+* `<i class="fas fa-list"></i> 一覧へ戻る`  
 [https://fontawesome.com/icons/list?style=solid](https://fontawesome.com/icons/list?style=solid)  
   
-* Download（ダウンロード）  
-`<i class="fas fa-file-download"></i>`  
+## Download（ダウンロード）  
+* `<i class="fas fa-file-download"></i>`  
 [https://fontawesome.com/icons/file-download?style=solid](https://fontawesome.com/icons/file-download?style=solid)  
   
-* Error（エラー）  
-`<i class="fas fa-exclamation-triangle"></i>`  
+## Error（エラー）  
+* `<i class="fas fa-exclamation-triangle"></i>`  
 [https://fontawesome.com/icons/exclamation-triangle?style=solid](https://fontawesome.com/icons/exclamation-triangle?style=solid)  
   
-* unicode）  
-[https://fontawesome.com/cheatsheet?from=io](https://fontawesome.com/cheatsheet?from=io)  
+# All Icons
+
+* https://fontawesome.com/search
 
 # Connect-cms lib path
 
@@ -54,6 +63,5 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 # 参考リンク
 
-* https://fontawesome.com
 * [Icons Renamed In Version 6 < What's Changed | Font Awesome Docs](https://docs.fontawesome.com/web/setup/upgrade/whats-changed#icons-renamed-in-version-6)
 
