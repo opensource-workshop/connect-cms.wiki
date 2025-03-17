@@ -47,6 +47,8 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 ## Send（登録）  
 
+* fontawesome6.x
+  * なし
 * fontawesome5.x
   * `<button class="btn btn-primary"><i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
 * https://fontawesome.com/icons/facebook-messenger?s=brands
@@ -91,7 +93,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 
 # 参考リンク
 
-* [Icons Renamed In Version 6 < What's Changed | Font Awesome Docs](https://docs.fontawesome.com/web/setup/upgrade/whats-changed#icons-renamed-in-version-6)
+* [Full Style Names < What's Changed | Font Awesome Docs](https://docs.fontawesome.com/web/setup/upgrade/whats-changed#full-style-names)
   * （機械翻訳）変更点＞下位互換性<br />
 https://docs.fontawesome.com/web/setup/upgrade/whats-changed#backward-compatibility
     * > v4/v5 アイコン名のエイリアスを追加 | バージョン 6 で名前が変更されたアイコンは、古い名前で参照されると、期待どおりに機能し、レンダリングされます
