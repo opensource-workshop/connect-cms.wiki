@@ -33,7 +33,7 @@
   * `<i class="far fa-save"></i> 一時保存`  
 * https://fontawesome.com/icons/save?f=classic&s=regular
 
-### Delete confirm（削除確認）  
+### Delete（削除）  
 
 * ボタン表示
 * fontawesome6.x
@@ -46,9 +46,9 @@
 
 * ボタン表示
 * fontawesome6.x
-  * `<i class="fa-regular fa-pen-to-square"></i> ブログ設定変更`  
+  * `<i class="fa-regular fa-pen-to-square"></i> 編集`  
 * fontawesome5.x
-  * `<i class="far fa-edit"></i> ブログ設定変更`  
+  * `<i class="far fa-edit"></i> 編集`  
 * https://fontawesome.com/icons/edit?f=classic&s=regular
 
 ### Send（登録）  
