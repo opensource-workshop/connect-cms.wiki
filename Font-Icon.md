@@ -61,6 +61,7 @@ ex. Save, Delete（登録、変更、削除を確定する際に使用）
 * fontawesome5.x
   * `<div class="alert alert-info"><i class="fas fa-exclamation-circle"></i>ブログ設定を変更します。</div>`  
 * https://fontawesome.com/icons/exclamation-circle?s=solid
+* [Connect-CMSの使用箇所「exclamation-circle」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms%20exclamation-circle&type=code)
 
 ## Add（追加）  
 
