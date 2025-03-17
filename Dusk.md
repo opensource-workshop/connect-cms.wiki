@@ -368,7 +368,12 @@ chrome131でduskを使用した実行を行ったところ、以下のエラー�
 failed to connect to localhost port 9515: connection refused
 </pre>
 いろいろ試してみて、chromedriver-win.exe にポート指定して、別に起動しておくことで実行できた。
-* 新しくコマンドプロンプトを起動
-* 以下のコマンドでchromedriver-win.exe を起動し、待ち状態になる。
-* C:\Connect-CMS\htdocs\vendor\laravel\dusk\bin>chromedriver-win.exe --port=9515
-* この状態で、別のコマンドプロンプトでduskを含むバッチの起動
+* chromedriver起動
+  * 新しくコマンドプロンプトを起動
+  * 以下のコマンドでchromedriver-win.exe を起動し、待ち状態になる。
+  * `C:\Connect-CMS\htdocs\vendor\laravel\dusk\bin>chromedriver-win.exe --port=9515`
+* chromeを開いておく
+* duskコマンド実行
+  * この状態で、別のコマンドプロンプトでduskを含むバッチの起動
+  * duskコマンド例
+    * [クラス指定して１つだけテスト実行](#クラス指定して１つだけテスト実行)
