@@ -1,6 +1,7 @@
 # Font icon used（使用するフォントアイコン）  
 
 * fontawesome6.x (> Connect-CMS v1.26.1)
+  * v6には、v5 アイコン名のエイリアスが含まれているため、v5のコードでも v6 アイコンを表示できます。
 * fontawesome5.x (<= Connect-CMS v1.26.0)
 
 ## Commit changes（変更の確定）  
@@ -72,4 +73,9 @@ https://fontawesome.com/icons/save?f=classic&s=regular
 # 参考リンク
 
 * [Icons Renamed In Version 6 < What's Changed | Font Awesome Docs](https://docs.fontawesome.com/web/setup/upgrade/whats-changed#icons-renamed-in-version-6)
+  * （機械翻訳）変更点＞下位互換性<br />
+https://docs.fontawesome.com/web/setup/upgrade/whats-changed#backward-compatibility
+    * > v4/v5 アイコン名のエイリアスを追加 | バージョン 6 で名前が変更されたアイコンは、古い名前で参照されると、期待どおりに機能し、レンダリングされます
+* [[アイコン] fortawesome5→6へアップグレード OW-2522 #2137](https://github.com/opensource-workshop/connect-cms/pull/2137)
+
 
