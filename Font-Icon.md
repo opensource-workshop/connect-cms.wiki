@@ -117,7 +117,10 @@
 
 # Connect-cms lib path
 
-* [public/css/app.css](https://github.com/opensource-workshop/connect-cms/tree/master/public/css/app.css)
+* fontawesome6.x (> Connect-CMS v1.26.1)
+  * [public/css/app.css](https://github.com/opensource-workshop/connect-cms/tree/master/public/css/app.css)
+* fontawesome5.x (<= Connect-CMS v1.26.0)
+  * public/fontawesome/css/all.min.css
 
 # 参考リンク
 
