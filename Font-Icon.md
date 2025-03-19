@@ -54,12 +54,14 @@
 ### Send（確認画面へ）  
 
 * ボタン表示
+  * fontawesome6.xにfacebook-messengerの対応するアイコンは無かったため、似たようなアイコンfa-commentに変更
 * fontawesome6.x
-  * なし
+  * `<i class="fa-solid fa-comment"></i> 確認画面へ`  
 * fontawesome5.x
   * `<i class="fab fa-facebook-messenger"></i> 確認画面へ`  
+* https://fontawesome.com/icons/comment?f=classic&s=solid
 * https://fontawesome.com/icons/facebook-messenger?s=brands
-* [Connect-CMSの使用箇所「facebook-messenger」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms%20facebook-messenger&type=code)
+* [Connect-CMSの使用箇所「fa-comment」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms%20fa-comment&type=code)
 
 ### Add options（選択肢追加）  
 
