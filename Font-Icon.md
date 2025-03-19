@@ -57,7 +57,7 @@
 * fontawesome6.x
   * なし
 * fontawesome5.x
-  * `<i class="fab fa-facebook-messenger"></i> 確認画面へ</button>`  
+  * `<i class="fab fa-facebook-messenger"></i> 確認画面へ`  
 * https://fontawesome.com/icons/facebook-messenger?s=brands
 * [Connect-CMSの使用箇所「facebook-messenger」](https://github.com/search?q=repo%3Aopensource-workshop%2Fconnect-cms%20facebook-messenger&type=code)
 
