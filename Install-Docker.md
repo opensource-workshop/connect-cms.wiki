@@ -82,9 +82,14 @@ docker exec -it app bash
 
 # appコンテナ内
 bash /var/www/html/connect-cms/docker/app/setup.sh
-cd /var/www/html/connect-cms/
+#########################
+### ※ windows以外は上記setup.sh内の下記部分でエラーが出ます。都度変更してください。
+### # WSLから編集可能にする
+### chown 1000:1000 .env
+#########################
 
 ### ※ 開発環境の場合、下記コマンドも追加実行
+cd /var/www/html/connect-cms/
 COMPOSER=composer-dev.json composer install
 ```
 
