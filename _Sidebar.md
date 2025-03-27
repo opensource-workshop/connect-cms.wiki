@@ -72,7 +72,7 @@
   * [[Laravel reference pages]]
   * [[PHP]]
   * [[phpcs]]
-  * [[Datetimepicker]]
+  * [[Datetimepicker]]（日付入力）
   * [[Hook（処理のフック）]]
   * [[Mail]]
   * [[SQL]]
