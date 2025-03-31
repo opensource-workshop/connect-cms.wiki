@@ -8,7 +8,7 @@ Tempus Dominus v6.x (https://getdatepicker.com/)
 <div class="input-group" id="date{{$frame_id}}" data-target-input="nearest">
     <input class="form-control datetimepicker-input" type="text" name="date" value="{{$date}}" data-target="#date{{$frame_id}}">
     <div class="input-group-append" data-target="#date{{$frame_id}}" data-toggle="datetimepicker">
-        <div class="input-group-text"><i class="fa fa-calendar"></i></div>
+        <div class="input-group-text"><i class="fa-regular fa-clock"></i></div>
     </div>
 </div>
 {{-- DateTimePicker 呼び出し --}}
