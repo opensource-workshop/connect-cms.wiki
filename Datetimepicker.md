@@ -49,6 +49,10 @@ Tempus Dominus v6.x (https://getdatepicker.com/)
 </script>
 ```
 
+# 参考
+
+* [Options - Tempus Dominus](https://getdatepicker.com/6/options/)
+
 # 履歴
 <details>
 <summary>Tempus Dominus Bootstrap4 (<= Connect-CMS v1.26.1)</summary>
