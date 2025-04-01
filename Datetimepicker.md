@@ -42,7 +42,7 @@
 
 ```blade
 {{-- DateTimePicker 呼び出し --}}
-@include('plugins.common.datetimepicker', ['element_id' => "date{$frame_id}", 'format' => 'yyyyMM', 'clock_icon' => false, 'view_mode' => 'months'])
+@include('plugins.common.datetimepicker', ['element_id' => "date{$frame_id}", 'format' => 'yyyyMM', 'clock_icon' => false, 'view_mode' => 'months', 'date' => false])
 ```
 
 ## 変更イベント
