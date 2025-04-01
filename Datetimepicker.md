@@ -36,6 +36,13 @@ Tempus Dominus v6.x (https://getdatepicker.com/)
 @include('plugins.common.datetimepicker', ['element_id' => "date{$frame_id}", 'side_by_side' => true, 'format' => 'yyyy-MM-dd HH:mm:ss', 'seconds' => true])
 ```
 
+## yyyyMM
+
+```blade
+{{-- DateTimePicker 呼び出し --}}
+@include('plugins.common.datetimepicker', ['element_id' => "date{$frame_id}", 'format' => 'yyyyMM', 'clock_icon' => false, 'view_mode' => 'months'])
+```
+
 ## 変更イベント
 
 ```blade
