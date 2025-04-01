@@ -36,6 +36,19 @@ Tempus Dominus v6.x (https://getdatepicker.com/)
 @include('plugins.common.datetimepicker', ['element_id' => "date{$frame_id}", 'side_by_side' => true, 'format' => 'yyyy-MM-dd HH:mm:ss', 'seconds' => true])
 ```
 
+## 変更イベント
+
+```blade
+{{-- DateTimePicker 呼び出し --}}
+@include('plugins.common.datetimepicker', ['element_id' => "date{$frame_id}", 'format' => 'yyyy-MM-dd', 'clock_icon' => false])
+<script type="text/javascript">
+    // datetimepicker内のjs変数 picker_date{{$frame_id}} を使用して、値が変更されたときに実行
+    picker_date{{$frame_id}}.subscribe('change.td', (event) => {
+        // 処理
+    });
+</script>
+```
+
 # 履歴
 <details>
 <summary>Tempus Dominus Bootstrap4 (<= Connect-CMS v1.26.1)</summary>
