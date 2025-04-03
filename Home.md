@@ -6,6 +6,9 @@ Welcome to the Connect-CMS wiki!
 Connect-CMS is a content management system for easily creating websites.  
 （Connect-CMS はWeb サイトを簡単に作成するためのコンテンツ管理システムです）  
   
+* [[Install]]
+* [[Update (アップデート)]]
+
 ## connect-cms_option
 
 Connect-CMS には、標準パッケージに含まれない、オプションの機能があります。<br>
