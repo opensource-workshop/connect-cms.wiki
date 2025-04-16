@@ -54,7 +54,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"@eonasdan/tempus-dominus": "^6.10.2", | x        | DateTimePicker |     | https://getdatepicker.com/6/
 |"@popperjs/core": "^2.11.8", | x                  | ポップアップ表示（popper.js v2） | tempus-dominus v6
 |"@fortawesome/fontawesome-free": "^6.7.2", | x                  | アイコンフォント | tempus-dominus v6でも使用 | https://fontawesome.com/
-|"sortablejs": "^1.15.2", | x                  | ドラック＆ドロップでソート順変更
+|"sortablejs": "^1.15.2", | x                  | ドラック＆ドロップでソート順変更 |   |  https://sortablejs.github.io/Sortable/ <br> [SortableJSでかんたんリスト並び替え](https://zenn.dev/sdkfz181tiger/articles/e5979cde0238c1)
 
 
 npmに公開するモジュールを開発するときに必要なものを定義する。
