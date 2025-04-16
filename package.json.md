@@ -46,14 +46,14 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"vue": "^2.5.7"                    | × ※laravel6.xになって標準から外れた  | JSフレームワーク
 |"vue-loader": "^17.3.0",           | ×                                   | Vue コンポーネントをプレーンな JavaScript モジュールに変換する webpack の loader | vue, laravel-mix
 |"vue-template-compiler": "^2.7.14" | ×                                   | vue-loaderと一緒に使用するvueのテンプレートコンパイラ | vue, vue-loader, laravel-mix
-|"codemirror": "^6.0.1", | x                      | コード入力時の色強調等
+|"codemirror": "^6.0.1", | x                      | コード入力のシンタックスハイライト(コードの単語の色変え)等 |    |  https://codemirror.net/
 |"@codemirror/lang-css": "^6.3.1",        | x            | codemirrorのcss色強調 | codemirror
 |"@codemirror/lang-java": "^6.0.1",      | x            | codemirrorのjava色強調 | codemirror
 |"@codemirror/lang-javascript": "^6.2.3", | x            | codemirrorのjavascript色強調 | codemirror
 |"@codemirror/lang-php": "^6.0.1",        | x            | codemirrorのphp色強調 | codemirror
-|"@eonasdan/tempus-dominus": "^6.10.2", | x        | DateTimePicker
+|"@eonasdan/tempus-dominus": "^6.10.2", | x        | DateTimePicker |     | https://getdatepicker.com/6/
 |"@popperjs/core": "^2.11.8", | x                  | ポップアップ表示（popper.js v2） | tempus-dominus v6
-|"@fortawesome/fontawesome-free": "^6.7.2", | x                  | アイコンフォント | tempus-dominus v6でも使用
+|"@fortawesome/fontawesome-free": "^6.7.2", | x                  | アイコンフォント | tempus-dominus v6でも使用 | https://fontawesome.com/
 |"sortablejs": "^1.15.2", | x                  | ドラック＆ドロップでソート順変更
 
 
