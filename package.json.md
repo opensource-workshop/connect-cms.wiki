@@ -37,20 +37,25 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"bootstrap": "^4.0.0",  | △ ※v4にupdate           | CSSフレームワーク               |  | [Introduction#JS · Bootstrap](https://getbootstrap.com/docs/4.0/getting-started/introduction/#js)
 |"cross-env": "^7.0",  | ○          | OSごとの環境変数設定の違いを吸収 |  | [環境変数設定は基本cross-envだけどたまにenv-cmdも使う - Qiita](https://qiita.com/noonworks/items/179c71deaf3280fa5a1e)
 |"jquery": "^3.2",       | ○                        | JSフレームワーク | bootstrap v4
-|"laravel-mix": "^5.0.1",  | ○                      | ビルドツール     |                 | [Laravel Mixとは？webpackをより便利に、簡単に。Laravel以外でも使えるよ。 - Qiita](https://qiita.com/minato-naka/items/bfc3bbd9a388084e6f17)
+|"laravel-mix": "^6.0.49",  | ○                      | ビルドツール     |                 | [Laravel Mixとは？webpackをより便利に、簡単に。Laravel以外でも使えるよ。 - Qiita](https://qiita.com/minato-naka/items/bfc3bbd9a388084e6f17)
 |"lodash": "^4.17.19",    | ○                        | JSの便利な関数ライブラリ |         | [・Lodash Documentation](https://lodash.com/docs/4.17.15)<br> [・【JavaScript】lodashの使い方 - Qiita](https://qiita.com/sitilma/items/a08e28def541c28458a0) 
-|"popper.js": "^1.15.0", | ×                        | ツールチップ表示 | bootstrap v4
-|"resolve-url-loader": "^3.1.0", | ○                      |      |                 | 
-|"sass": "^1.15.2",       | ○                      |      |                 | 
-|"sass-loader": "^8.0.0", | ○                      |      |                 | 
-|"vue": "^2.5.7"         | × ※laravel6.xになって標準から外れた  | JSフレームワーク
+|"popper.js": "^1.15.0", | ×                        | ツールチップ表示（popper.js v1） | bootstrap v4
+|"resolve-url-loader": "^3.1.0", | ○                | webpackのloader<br>Sass の url() の相対パス対応 | laravel-mix
+|"sass": "^1.15.2",       | ○                      | css拡張のメタ言語
+|"sass-loader": "^8.0.0", | ○                      | webpackのloader      | laravel-mix
+|"vue": "^2.5.7"                    | × ※laravel6.xになって標準から外れた  | JSフレームワーク
+|"vue-loader": "^17.3.0",           | ×                                   | Vue コンポーネントをプレーンな JavaScript モジュールに変換する webpack の loader | vue, laravel-mix
+|"vue-template-compiler": "^2.7.14" | ×                                   | vue-loaderと一緒に使用するvueのテンプレートコンパイラ | vue, vue-loader, laravel-mix
 |"codemirror": "^6.0.1", | x                      | コード入力時の色強調等
-|"@codemirror/lang-css": "^6.3.1",        | x            | css色強調 | codemirror
-|"@codemirror/lang-java": "^6.0.1",      | x            | java色強調 | codemirror
-|"@codemirror/lang-javascript": "^6.2.3", | x            | javascript色強調 | codemirror
-|"@codemirror/lang-php": "^6.0.1",        | x            | php色強調 | codemirror
+|"@codemirror/lang-css": "^6.3.1",        | x            | codemirrorのcss色強調 | codemirror
+|"@codemirror/lang-java": "^6.0.1",      | x            | codemirrorのjava色強調 | codemirror
+|"@codemirror/lang-javascript": "^6.2.3", | x            | codemirrorのjavascript色強調 | codemirror
+|"@codemirror/lang-php": "^6.0.1",        | x            | codemirrorのphp色強調 | codemirror
 |"@eonasdan/tempus-dominus": "^6.10.2", | x        | DateTimePicker
-|"@popperjs/core": "^2.11.8", | x                  | popper.js v2 | tempus-dominus v6
+|"@popperjs/core": "^2.11.8", | x                  | ポップアップ表示（popper.js v2） | tempus-dominus v6
+|"@fortawesome/fontawesome-free": "^6.7.2", | x                  | アイコンフォント | tempus-dominus v6でも使用
+|"sortablejs": "^1.15.2", | x                  | ドラック＆ドロップでソート順変更
+
 
 npmに公開するモジュールを開発するときに必要なものを定義する。
 
