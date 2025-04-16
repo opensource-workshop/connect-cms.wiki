@@ -51,9 +51,9 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"@codemirror/lang-java": "^6.0.1",      | x            | codemirrorのjava色強調 | codemirror
 |"@codemirror/lang-javascript": "^6.2.3", | x            | codemirrorのjavascript色強調 | codemirror
 |"@codemirror/lang-php": "^6.0.1",        | x            | codemirrorのphp色強調 | codemirror
-|"@eonasdan/tempus-dominus": "^6.10.2", | x        | DateTimePicker |     | https://getdatepicker.com/6/
+|"@eonasdan/tempus-dominus": "^6.10.2", | x        | DateTimePicker |     | [[Datetimepicker]]
 |"@popperjs/core": "^2.11.8", | x                  | ポップアップ表示（popper.js v2） | tempus-dominus v6
-|"@fortawesome/fontawesome-free": "^6.7.2", | x                  | アイコンフォント | tempus-dominus v6でも使用 | https://fontawesome.com/
+|"@fortawesome/fontawesome-free": "^6.7.2", | x                  | アイコンフォント | tempus-dominus v6でも使用 | [[Font-Icon]]
 |"sortablejs": "^1.15.2", | x                  | ドラック＆ドロップでソート順変更 |   |  https://sortablejs.github.io/Sortable/ <br> [SortableJSでかんたんリスト並び替え](https://zenn.dev/sdkfz181tiger/articles/e5979cde0238c1)
 
 
