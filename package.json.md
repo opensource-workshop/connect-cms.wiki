@@ -33,7 +33,7 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 
 | npmライブラリ          | laravel6.x標準○×           | 機能     | 依存関係 | 参考URL
 | ---------------------- | ------------------------- | -------- | -------- | -----
-|"axios": "^1.6.1",   | △ ※1.6.1にupdate         | Ajax通信          |                 | [axios の導入と簡単な使い方 - Qiita](https://qiita.com/ksh-fthr/items/2daaaf3a15c4c11956e9)<br>[CVE-2020-28168](https://github.com/advisories/GHSA-4w2v-q235-vp99)<br>[CVE-2023-45857](https://github.com/advisories/GHSA-wf5p-g6vw-rhxx)
+|"axios": "^1.6.1",   | △ ※1.6.1にupdate         | Ajax通信          |                 | [axios の導入と簡単な使い方 - Qiita](https://qiita.com/ksh-fthr/items/2daaaf3a15c4c11956e9)
 |"bootstrap": "^4.0.0",  | △ ※v4にupdate           | CSSフレームワーク               |  | [Introduction#JS · Bootstrap](https://getbootstrap.com/docs/4.0/getting-started/introduction/#js)
 |"cross-env": "^7.0",  | ○          | OSごとの環境変数設定の違いを吸収 |  | [環境変数設定は基本cross-envだけどたまにenv-cmdも使う - Qiita](https://qiita.com/noonworks/items/179c71deaf3280fa5a1e)
 |"jquery": "^3.2",       | ○                        | JSフレームワーク | bootstrap v4
@@ -44,6 +44,13 @@ https://github.com/opensource-workshop/connect-cms/blob/master/webpack.mix.js
 |"sass": "^1.15.2",       | ○                      |      |                 | 
 |"sass-loader": "^8.0.0", | ○                      |      |                 | 
 |"vue": "^2.5.7"         | × ※laravel6.xになって標準から外れた  | JSフレームワーク
+|"codemirror": "^6.0.1", | x                      | コード入力時の色強調等
+|"@codemirror/lang-css": "^6.3.1",        | x            | css色強調 | codemirror
+|"@codemirror/lang-java": "^6.0.1",      | x            | java色強調 | codemirror
+|"@codemirror/lang-javascript": "^6.2.3", | x            | javascript色強調 | codemirror
+|"@codemirror/lang-php": "^6.0.1",        | x            | php色強調 | codemirror
+|"@eonasdan/tempus-dominus": "^6.10.2", | x        | DateTimePicker
+|"@popperjs/core": "^2.11.8", | x                  | popper.js v2 | tempus-dominus v6
 
 npmに公開するモジュールを開発するときに必要なものを定義する。
 
