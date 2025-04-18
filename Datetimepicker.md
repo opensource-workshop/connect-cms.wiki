@@ -58,6 +58,10 @@
 </script>
 ```
 
+# 参考リンク
+
+* [[日付入力] 日付入力ライブラリを tempusdominus-bootstrap-4 → @eonasdan/tempus-dominus v6に切替 OW-2520 #2152](https://github.com/opensource-workshop/connect-cms/pull/2152)
+
 # 履歴
 <details>
 <summary>Tempus Dominus Bootstrap4 (<= Connect-CMS v1.26.1)</summary>
