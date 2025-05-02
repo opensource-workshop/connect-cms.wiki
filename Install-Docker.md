@@ -608,3 +608,48 @@ npm ERR!     /tmp/_logs/2025-02-19T06_43_25_299Z-debug.log
 
 * [【解決】Typescript(Node.js)でビルドエラー "Permission denied ubuntu"](https://inno-tech-life.com/dev/js/ts-error-permission-denied/)
     * > 原因としては、npm install したときのユーザー と ビルドしたユーザーが異なる場合に起きます。
+
+## エラー対応：画像アップロードで500エラー対応（Reading Exif data is not supported by this PHP installation.）
+
+### 対応
+
+#### phpのexif有効化
+
+[Connect-CMS/docker/app/Dockerfile](https://github.com/opensource-workshop/connect-cms/blob/master/docker/app/Dockerfile)
+```Dockerfile
+RUN apt-get update \
+（略）
+    && docker-php-ext-install -j$(nproc) gd pcntl exif      # ←末尾exif追加
+```
+
+#### コンテナ再作成
+
+``` bash
+# appコンテナからログアウト後
+
+docker-compose down
+docker-compose build
+docker-compose up -d
+
+# appコンテナにログイン
+docker exec -it app bash
+```
+
+### エラー詳細
+
+```log
+[2025-05-02 09:23:38] production.ERROR: Reading Exif data is not supported by this PHP installation. {"userId":1,"exception":"[object] (Intervention\\Image\\Exception\\NotSupportedException(code: 0): Reading Exif data is not supported by this PHP installation. at /var/www/html/connect-cms/vendor/intervention/image/src/Intervention/Image/Commands/ExifCommand.php:22)
+[stacktrace]
+#0 /var/www/html/connect-cms/vendor/intervention/image/src/Intervention/Image/AbstractDriver.php(94): Intervention\\Image\\Commands\\ExifCommand->execute(Object(Intervention\\Image\\Image))
+#1 /var/www/html/connect-cms/vendor/intervention/image/src/Intervention/Image/Image.php(108): Intervention\\Image\\AbstractDriver->executeCommand(Object(Intervention\\Image\\Image), 'exif', Array)
+#2 /var/www/html/connect-cms/vendor/intervention/image/src/Intervention/Image/Commands/OrientateCommand.php(15): Intervention\\Image\\Image->__call('exif', Array)
+#3 /var/www/html/connect-cms/vendor/intervention/image/src/Intervention/Image/AbstractDriver.php(94): Intervention\\Image\\Commands\\OrientateCommand->execute(Object(Intervention\\Image\\Image))
+#4 /var/www/html/connect-cms/vendor/intervention/image/src/Intervention/Image/Image.php(108): Intervention\\Image\\AbstractDriver->executeCommand(Object(Intervention\\Image\\Image), 'orientate', Array)
+#5 /var/www/html/connect-cms/app/Http/Controllers/Core/UploadController.php(795): Intervention\\Image\\Image->__call('orientate', Array)
+#6 /var/www/html/connect-cms/app/Http/Controllers/Core/UploadController.php(613): App\\Http\\Controllers\\Core\\UploadController->postFile(Object(Illuminate\\Http\\Request))
+(略)
+```
+
+#### 情報源
+
+* [docker上のPHPでEXIFを使えるようにする - ソフラボの技術ブログ](https://shinsuke789.hatenablog.jp/entry/2020/06/15/100000)
