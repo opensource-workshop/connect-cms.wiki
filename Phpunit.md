@@ -36,10 +36,16 @@ cd /path/to/connect-cms
 php artisan test
 
 // artisanコマンドで任意のファイルのphpunit実行（下記パス指定は例です。任意に変更してください）
+// (windowsの場合)
 php artisan test tests\Unit\Migration\MigrationTraitTest.php
+// (linuxの場合)
+php artisan test tests/Unit/Migration/MigrationTraitTest.php
 
 // artisanコマンドで任意のディレクトリをまとめてphpunit実行（下記パス指定は例です。任意に変更してください）
+// (windowsの場合)
 php artisan test tests\Unit\Migration\
+// (linuxの場合)
+php artisan test tests/Unit/Migration/
 ```
 
 ### テストケースディレクトリ
