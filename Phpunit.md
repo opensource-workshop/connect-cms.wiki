@@ -24,7 +24,10 @@ composer phpunit
 php composer.phar phpunit
 
 // composerコマンドで任意のファイルでphpunit実行（下記パス指定は例です。任意に変更してください）
-composer phpunit -- -v tests\Unit\Migration\MigrationTraitTest.php
+// (windowsの場合)
+composer phpunit -- tests\Unit\Migration\MigrationTraitTest.php
+// (linuxの場合)
+composer phpunit -- tests/Unit/Migration/MigrationTraitTest.php
 ```
 
 ### artisanコマンドでphpunit実行
