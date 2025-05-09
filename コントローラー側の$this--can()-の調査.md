@@ -1,6 +1,6 @@
 2020/08/28時点の調査記事です。<br>
 
-結論：ちょっとわかりにくい動きだけど、正常に動くコントローラー側の$this->can()を使う。<br>
+結論：$this->isCan()を使う。<br>
 
 https://github.com/opensource-workshop/connect-cms/wiki/Policies（権限）
 ```php
