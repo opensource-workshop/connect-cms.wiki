@@ -10,7 +10,7 @@
 ### データベース作成
 * MySQL5.7
 * 文字コード：UTF-8(utf8mb4)
-* ユーザ名：USERNAME
+* ユーザ名：USERNAME ※（2025年8月現在）新規にDBを作ると自動的に「データベース名」がユーザ名となります。
 * データベース名：USERNAME_test01
 * データベースパスワード：*********
 ![sakura_db_new](https://user-images.githubusercontent.com/13323806/127740812-a3d72088-11c2-4245-8b2f-913ac911fdb9.png)
