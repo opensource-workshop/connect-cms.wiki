@@ -31,6 +31,12 @@ Connect-CMS(WYSIWYG)、Connect-CMS(サーバ・PHP)までは、Connect-CMS に�
   
 各外部サービスのインターフェースは、このページの下の階層にある、それぞれの外部サービスページを参照してください。
 
+## 関連ページ
+
+* [[Translate API]]
+* [[PDF Upload API]]
+* [[FACE-AI-API]]
+
 ## マニュアル＞外部サービス設定
 
 * https://manual.connect-cms.jp/manage/service/index.html
