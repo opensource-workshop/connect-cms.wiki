@@ -1,4 +1,4 @@
-### Connect-CMS から呼び出す、外部サービスについて
+# 外部サービス設定（Connect-CMS から呼び出す、外部サービス）
   
 Connect-CMS には、外部サービスを呼び出すことで実現する機能があります。  
 例えば、PDF の画像変換や、文章の翻訳です。  
@@ -31,8 +31,14 @@ Connect-CMS(WYSIWYG)、Connect-CMS(サーバ・PHP)までは、Connect-CMS に�
   
 各外部サービスのインターフェースは、このページの下の階層にある、それぞれの外部サービスページを参照してください。
 
-### Connect-CMS 自体のAPI
+## マニュアル＞外部サービス設定
 
-[オンラインマニュアルのAPIページ](https://connect-cms.jp/manual/api)を参照してください。
+* https://manual.connect-cms.jp/manage/service/index.html
+
+# 参考：Connect-CMS 自体のAPI
+
+Connect-CMS 自体にもAPIがありますが、外部サービス設定とは別物です。ご注意ください。
+
+[オンラインマニュアルのAPIページ](https://manual.connect-cms.jp/manage/api/index.html)を参照してください。
 
 
