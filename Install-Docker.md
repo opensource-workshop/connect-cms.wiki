@@ -222,6 +222,21 @@ cd /var/www/html/connect-cms
 php artisan migrate --env=dusk.local
 ```
 
+※ 参考：テストDB作成
+
+```shell
+### (コンテナ外から) dbコンテナに入る
+docker exec -it db bash
+
+### mysqlへ接続
+mysql -u root -p
+Enter password: 
+
+### `test` DB作成と確認
+MySQL> CREATE DATABASE test;
+MySQL> SHOW databases;
+```
+
 ### docker-compose.yml の修正、ビルド
 
 <details>
