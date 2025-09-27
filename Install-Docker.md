@@ -44,8 +44,8 @@ WSLのターミナルにて、Connect-CMSをgit cloneして、ソースコード
 
 以下の手順でターミナルを開きます。
 
-1. 「Remote - WSL」 をインストールする
-2. VSCの左下「><」をクリック、「New WSL Window」を選択しWSLに入る
+1. VS Codeの拡張機能で「WSL」 をインストールする
+2. VS Codeの左下「><」をクリック、「WSL への接続」を選択しWSLに入る
 3. ターミナル(T) -> 新しいターミナル でWSLのターミナルを開く
 
 ### git clone
