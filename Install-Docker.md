@@ -212,16 +212,6 @@ bash /var/www/html/connect-cms/docker/app/setup.sh
 docker exec -it app bash
 ```
 
-※ 参考：(コンテナ内) マイグレーション等を実行する例
-
-```shell
-### (connect-cmsディレクトリに移動すると)
-cd /var/www/html/connect-cms
-
-### (php artisanコマンドを実行できる)
-php artisan migrate --env=dusk.local
-```
-
 ※ 参考：テストDB作成
 
 ```shell
@@ -235,6 +225,16 @@ Enter password:
 ### `test` DB作成と確認
 MySQL> CREATE DATABASE test;
 MySQL> SHOW databases;
+```
+
+※ 参考：(コンテナ内) マイグレーション等を実行する例
+
+```shell
+### (connect-cmsディレクトリに移動すると)
+cd /var/www/html/connect-cms
+
+### (php artisanコマンドを実行できる)
+php artisan migrate --env=dusk.local
 ```
 
 ### docker-compose.yml の修正、ビルド
