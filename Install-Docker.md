@@ -198,7 +198,6 @@ bash /var/www/html/connect-cms/docker/app/setup.sh
 1. Duskの準備
 1. docker-compose.yml の修正、ビルド
 1. .env と .env.dusk.local の修正
-1. tests/DuskTestCase.php の修正
 1. Dusk実行
 
 ### Duskの準備
@@ -319,34 +318,13 @@ DB_PORT=3306
 DB_DATABASE=test               # ←追記（任意のテストDB名）
 DB_USERNAME=root               # ←追記
 DB_PASSWORD=hogehoge           # ←追記
+
+DUSK_DRIVER_URL=http://selenium:4444/wd/hub
+
+# dusk use uploads dir.
+UPLOADS_DIRECTORY_BASE=uploads_dusk/        ← これがないと、本番用uploads フォルダにテストの画像が追加されます。
 ```
 </details>
-
-### tests/DuskTestCase.php の修正
-
-<details>
-<summary>tests/DuskTestCase.php 修正内容</summary>
-
-```php
-    protected function driver()
-    {
-        $options = (new ChromeOptions)->addArguments([
-            '--disable-gpu',
-            '--headless',
-            '--window-size=1920,1080',
-        ]);
-
-        return RemoteWebDriver::create(
-            // $_ENV['DUSK_DRIVER_URL'] ?? 'http://localhost:9515',  // ← コメントアウト
-            'http://selenium:4444/wd/hub',                           // ← 追記
-            DesiredCapabilities::chrome()->setCapability(
-                ChromeOptions::CAPABILITY, $options
-            )
-        );
-    }
-```
-</details>
-
 
 ### Dusk実行
 
