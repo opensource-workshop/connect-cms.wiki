@@ -233,7 +233,9 @@ MySQL> SHOW databases;
 cd /var/www/html/connect-cms
 
 ### (php artisanコマンドを実行できる)
+php artisan config:clear
 php artisan migrate --env=dusk.local
+php artisan db:seed --env=dusk.local
 ```
 
 ### docker-compose.yml の修正、ビルド
