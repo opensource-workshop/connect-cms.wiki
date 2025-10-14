@@ -66,8 +66,7 @@ cd connect-cms
 Docker Composeを利用して、WEB、DB、メールサーバーを立ち上げます。
 
 ``` bash
-docker pull php:7-apache
-docker-compose up -d
+docker compose up -d
 ```
 
 ※ docker-composeが無い場合（`The command 'docker-compose' could not be found`エラー）、Docker Desktopを起動すれば使えるようになります。
@@ -126,9 +125,9 @@ Connect-CMSの画面が確認出来れば完了です。
         1. その環境で `Ctrl＋@` でWSLのターミナル起動
 1. WSLのターミナルで操作
     1. DockerでConnect-CMSを立ち上げる
-        * `docker-compose up -d`
+        * `docker compose up -d`
     1. コンテナに入る
-        * `docker exec -it app bash`
+        * `docker exec -it webapp bash`
 1. [localhost](http://localhost/)でConnect-CMSが見れる
 
 # 他、やっておいたほうがよいこと
@@ -183,8 +182,8 @@ FROM php:8.1-apache
 # appコンテナからログアウト後
 
 docker pull php:8.1-apache
-docker-compose build
-docker-compose up -d
+docker compose build
+docker compose up -d
 ```
 
 ### app コンテナに入ってphpのバージョン確認
