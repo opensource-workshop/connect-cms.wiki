@@ -66,6 +66,7 @@ cd connect-cms
 Docker Composeを利用して、WEB、DB、メールサーバーを立ち上げます。
 
 ``` bash
+docker compose build
 docker compose up -d
 ```
 
