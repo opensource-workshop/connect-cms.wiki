@@ -1,5 +1,5 @@
 ## 背景
-`docker-compose.yml` の更新 #2289 により、開発用データベースコンテナが MySQL 5.7 から 8.0 ベースのイメージに切り替わります。  
+`docker-compose.yml` の更新 [#2289](https://github.com/opensource-workshop/connect-cms/pull/2289)により、開発用データベースコンテナが MySQL 5.7 から 8.0 ベースのイメージに切り替わります。  
 既存の `docker/db/mysql_data` ディレクトリをそのままマウントすると MySQL 8.0 の起動時に失敗し、環境全体が立ち上がらなくなるため、事前にデータのバックアップとディレクトリの移行作業が必要です。
 
 ## 対象環境
