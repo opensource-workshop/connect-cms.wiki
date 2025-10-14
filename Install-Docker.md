@@ -74,24 +74,39 @@ docker-compose up -d
 
 ## Connect-CMSをセットアップする
 
-セットアップのシェルを用意しています。コンテナに入り、シェルを実行します。
+### Docker `webapp` コンテナのセットアップオプション
 
-``` bash
-# appコンテナにログイン
-docker exec -it app bash
+`docker/webapp/setup.sh` は Web アプリケーションコンテナの初期化時に実行され、依存パッケージのインストールや Laravel の初期設定を自動化します。  
+以下の環境変数を設定することで挙動をカスタマイズできます。
 
-# appコンテナ内
-bash /var/www/html/connect-cms/docker/app/setup.sh
-#########################
-### ※ windows以外は上記setup.sh内の下記部分でエラーが出ます。都度変更してください。
-### # WSLから編集可能にする
-### chown 1000:1000 .env
-#########################
+| 変数 | 役割 | デフォルト |
+| --- | --- | --- |
+| `SETUP_COMPOSER_FILE` | 利用する composer ファイルを明示的に指定します。 | 未指定の場合、`PHP_INI_ENV` または `APP_ENV` が `development` / `local` のとき `composer-dev.json`、それ以外は `composer.json` を使用 |
+| `SETUP_FORCE_UPDATE_ENV` | 既存の `.env` に対してもコンテナ用の値を上書きします。 | 未指定 |
+| `SETUP_RESET_DB` / `SETUP_MIGRATE_FRESH` | いずれかが `1` / `true` / `yes` の場合、`php artisan migrate:fresh --seed --force` を実行してデータベースを初期化します。 | 未指定（安全な `migrate` + `db:seed` のみ） |
+| `SETUP_SKIP_SEED` | `db:seed` の実行をスキップします。 | 未指定（`db:seed --force` を実行） |
 
-### ※ 開発環境の場合、下記コマンドも追加実行
-cd /var/www/html/connect-cms/
-COMPOSER=composer-dev.json composer install
+### 典型的な使い方
+
+#### 初回セットアップ（安全な更新）
 ```
+docker compose run --rm webapp bash docker/webapp/setup.sh
+```
+データベースには `php artisan migrate --force` および `php artisan db:seed --force` が実行されます。既存データは削除されません。
+
+#### データベースを完全に初期化したい場合
+```
+SETUP_RESET_DB=1 docker compose run --rm webapp bash docker/webapp/setup.sh
+```
+または互換性のために `SETUP_MIGRATE_FRESH=1` を利用できます。  
+この場合は **既存テーブルがすべて削除されます**。
+
+#### シードを抑止してマイグレーションだけ行う場合
+```
+SETUP_SKIP_SEED=1 docker compose run --rm webapp bash docker/webapp/setup.sh
+```
+
+これらのオプションを組み合わせることで、環境や目的に応じた初期化フローを柔軟に構成できます。
 
 # 動作確認
 
