@@ -116,6 +116,41 @@ Connect-CMSの画面が確認出来れば完了です。
 ソースコードを修正したい場合は、このままVSCのリモートウィンドウで進めると便利です。  
 もちろん、githubへpushできます。
 
+# Docker で Laravel Dusk を利用する方法
+
+`docker-compose.yml` には E2E テスト用の `dusk` サービス（Selenium Standalone Chrome）が含まれています。  
+本番開発用の `webapp` サービスとは分離されており、通常の `docker compose up` では起動しないよう `profiles` で制御しています。
+
+## Dusk サービスの起動
+```
+# Dusk プロファイルを有効にして起動
+docker compose --profile dusk up -d dusk
+
+# webapp と合わせて起動したい場合
+docker compose --profile dusk up -d webapp dusk
+```
+
+`webapp` コンテナには既定で `DUSK_DRIVER_URL=http://dusk:4444/wd/hub` が設定されているため、Dusk テストを走らせる際は上記コマンドで Selenium を起動しておけばそのまま接続できます。
+
+## Dusk サービスの停止
+```
+docker compose --profile dusk stop dusk
+```
+または本体ごと停止する場合は `docker compose down` を実行してください。
+
+## ブラウザ画面の確認（VNC/noVNC）
+- VNC クライアントで接続する場合: `localhost:${DUSK_VNC_PORT:-5900}` を指定します（パスワードなし）。  
+- ブラウザから確認したい場合: `http://localhost:${DUSK_NOVNC_PORT:-7900}` にアクセスすると noVNC 画面でブラウザ操作をライブ観察できます。
+
+> `docker-compose.yml` では各ポート番号を環境変数で上書き可能です。必要に応じて `.env` や `docker compose` 実行時に変更してください。
+
+## よくある質問
+- **なぜデフォルトで起動しなくなったのか？**  
+  Selenium イメージの取得やヘルスチェックに失敗すると webapp の起動まで阻害してしまうためです。必要なときだけ `--profile dusk` を指定することで、通常の開発フローへの影響を避けています。
+
+- **任意のブラウザ設定を追加したい**  
+  `docker-compose.override.yml` を作成し、`dusk` サービスに追加の環境変数やボリュームを上書きしてください。
+
 # 参考：１度作った環境で開発を再開する
 
 1. Docker Desktopを起動
