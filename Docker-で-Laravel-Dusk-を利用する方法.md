@@ -1,5 +1,3 @@
-# Docker で Laravel Dusk を利用する方法
-
 `docker-compose.yml` には E2E テスト用の `dusk` サービス（Selenium Standalone Chrome）が含まれています。  
 本番開発用の `webapp` サービスとは分離されており、通常の `docker compose up` では起動しないよう `profiles` で制御しています。
 
