@@ -33,7 +33,7 @@ docker compose --profile dusk stop dusk
 - **任意のブラウザ設定を追加したい**  
   `docker-compose.override.yml` を作成し、`dusk` サービスに追加の環境変数やボリュームを上書きしてください。
 
-## ブラウザテストの単独実行手順
+## 特定クラスのブラウザテストを単独実行する手順
 1. Selenium を起動  
    `docker compose --profile dusk up -d dusk`
 2. Dusk 用の環境変数を準備  
@@ -42,11 +42,10 @@ docker compose --profile dusk stop dusk
    `.env.dusk.local` に `DUSK_AUTO_MIGRATE=true` と  
    `DUSK_SEEDERS="Database\\Seeders\\DatabaseSeeder,Database\\Seeders\\DuskPagesTableSeeder"` を設定します。  
    これにより Dusk 実行前に `migrate:fresh` とページシーダーが自動で適用され、実行順依存を解消できます。
-4. ブラウザテストを実行  
-   PHP コンテナ内で `php artisan dusk` もしくは `vendor/bin/phpunit -c phpunit.dusk.xml` を実行します。
+4. 目的のテストクラスを実行  
+   `php artisan dusk --filter=FormsPluginTest`  
+   （`--filter=` にはクラス名やメソッド名のプレフィックスを指定できます。PHPUnit を直接使う場合は `vendor/bin/phpunit -c phpunit.dusk.xml --filter=FormsPluginTest` でも同様に実行可能です。）
 
-- **特定テストクラスのみ実行**  
-  `php artisan dusk --filter=FormsPluginTest`（クラス／メソッド名のプレフィックス一致）。
 - **画面を映したままデバッグしたい場合**  
   `.env.dusk.local` の `DUSK_HEADLESS=false` を設定し、Selenium コンテナの noVNC (`http://localhost:${DUSK_NOVNC_PORT:-7900}`) へアクセスしてください。
 
