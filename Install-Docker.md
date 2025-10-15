@@ -116,6 +116,8 @@ Connect-CMSの画面が確認出来れば完了です。
 ソースコードを修正したい場合は、このままVSCのリモートウィンドウで進めると便利です。  
 もちろん、githubへpushできます。
 
+***
+
 # Docker で Laravel Dusk を利用する方法
 
 [Docker で Laravel Dusk を利用する方法](https://github.com/opensource-workshop/connect-cms/wiki/Docker-%E3%81%A7-Laravel-Dusk-%E3%82%92%E5%88%A9%E7%94%A8%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
