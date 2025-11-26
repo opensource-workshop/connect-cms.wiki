@@ -11,7 +11,7 @@
   * [[install-CentOS7＋PHP7]]
   * [[Install-XAMPP]]（Windows＋XAMPP）
   * [[install-Docker]]
-  * [[install-WSL]]
+  * [[Install-WSL]]
 * Update
   * [[Update (アップデート)]]
 * Plans
