@@ -31,12 +31,25 @@ wsl --install
 ```
 
 再起動を促される場合は端末を再起動してください。
-再起動後はPowerShellを起動して、下記コマンドを実行する
+再起動後はPowerShellを起動して、下記コマンドを実行してください。
+
 ```bash
 wsl
 ```
 
+#### ⚠️ トラブルシューティング: 再起動後にUbuntuが始まらない場合
+PC再起動後に `wsl` コマンドを打っても、以下のようなエラーメッセージが出て先に進めない場合があります。
+
+> Linux 用 Windows サブシステムにインストールされているディストリビューションはありません。
+
+この場合、PowerShell（管理者）で以下のコマンドを実行して、手動でインストールしてください。
+
+```powershell
+wsl --install -d Ubuntu
+```
+
 その後、ユーザー作成を求められます。
+
 
 #### イメージ
 <img width="949" height="494" alt="image" src="https://github.com/user-attachments/assets/21322155-4487-4f7e-bad4-f9ffd852598b" />
