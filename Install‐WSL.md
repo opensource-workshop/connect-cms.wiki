@@ -261,3 +261,24 @@ sudo service apache2 restart
 
 Connect-CMSのトップページが表示されれば構築完了です。
 
+---
+
+## 補足: PC再起動後の開発再開手順
+
+Windowsをシャットダウンまたは再起動すると、WSLは停止、WSL内で動いているサーバ機能（Apache/MySQL）も自動的に停止します。
+次回、開発を再開する際は以下の手順を行ってください。
+
+1.  **WSLの起動**
+    * PowerShellを起動して、下記コマンドを実行する
+```bash
+wsl
+```
+
+2.  **サービスの起動**
+    * 開いた黒い画面（ターミナル）で、以下のコマンドを実行します。
+    * `sudo` を使っているため、パスワードの入力を求められます（入力内容は画面に表示されません）。
+
+```bash
+sudo service apache2 start
+sudo service mysql start
+```
