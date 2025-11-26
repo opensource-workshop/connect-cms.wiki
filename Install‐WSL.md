@@ -17,7 +17,7 @@
 Windows側で操作を行います。
 
 ### 1-1. WSLのインストール
-PowerShellを「管理者として実行」します
+Windowsボタンでスタートメニューを表示後、検索窓に「powershell」と入力、表示されたPowerShellを「管理者として実行」します。
 
 #### イメージ
 <img width="932" height="596" alt="image" src="https://github.com/user-attachments/assets/dc808186-5353-43bb-95bb-d8f9a02fd6f6" />
