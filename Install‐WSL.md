@@ -163,7 +163,7 @@ sudo chown -R $USER:$USER /var/www
 
 #### 3. GitHubからクローン (ディレクトリ名を cc に指定)
 ```bash
-git clone [https://github.com/opensource-workshop/connect-cms.git](https://github.com/opensource-workshop/connect-cms.git) cc
+git clone https://github.com/opensource-workshop/connect-cms.git cc
 ```
 
 #### 4. ディレクトリ移動
