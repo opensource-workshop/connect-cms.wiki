@@ -137,7 +137,7 @@ PHPのパッケージ管理ツールComposerを導入します。
 
 #### Composerのダウンロード
 ```bash
-curl -sS [https://getcomposer.org/installer](https://getcomposer.org/installer) | php
+curl -sS https://getcomposer.org/installer | php
 ```
 
 #### Composerのパス通し
