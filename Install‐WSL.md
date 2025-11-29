@@ -215,12 +215,12 @@ php artisan migrate --seed
 
 #### 9. ディレクトリ権限の設定 (Apache用その１)
 ```bash
-sudo chown -R www-data:www-data storage bootstrap/cache
+sudo chown -R www-data:www-data storage bootstrap/cache public
 ```
 
 #### 10. ディレクトリ権限の設定 (Apache用その２)
 ```bash
-sudo chmod -R 775 storage bootstrap/cache
+sudo chmod -R 775 storage bootstrap/cache public
 ```
 
 ---
