@@ -213,14 +213,14 @@ php artisan key:generate
 php artisan migrate --seed
 ```
 
-#### 9. ディレクトリ権限の設定 (Apache用その１)
+#### 9. 権限の設定 (Apache用その１)
 ```bash
-sudo chown -R www-data:www-data storage bootstrap/cache public
+sudo chown -R www-data:www-data storage bootstrap/cache public .env
 ```
 
-#### 10. ディレクトリ権限の設定 (Apache用その２)
+#### 10. 権限の設定 (Apache用その２)
 ```bash
-sudo chmod -R 775 storage bootstrap/cache public
+sudo chmod -R 775 storage bootstrap/cache public .env
 ```
 
 ---
