@@ -185,3 +185,7 @@ Connect-CMSは現在（2021-01-04）、活発に開発されているCMSです�
 適宜アップデートすることをお勧めします。  
 アップデート方法は以下のページを参考にしてください。  
 [[Update (アップデート)]]
+
+### さくらのレンタルサーバでoptionパッケージを使う場合のComposerコマンド
+$bash  
+COMPOSER=composer-option.json php composer.phar install  
